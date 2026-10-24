@@ -181,7 +181,49 @@ pool = Pool.from_default_config()
 print(pool.ask("Resume Hamlet en 20 palabras.").text)
 ```
 
-## 5. Avisos importantes
+## 5. Notas para Windows 11 (PowerShell / Terminal)
+
+**"freellmpool no se reconoce como nombre de un cmdlet":** pip lo instaló, pero la carpeta
+`Scripts` de Python no está en el PATH. Para encontrarla:
+
+```powershell
+python -c "import sysconfig; print(sysconfig.get_path('scripts'))"
+```
+
+Para añadirla al PATH de tu usuario (una sola vez; después cierra y vuelve a abrir la Terminal):
+
+```powershell
+$dir = python -c "import sysconfig; print(sysconfig.get_path('scripts'))"
+[Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path","User") + ";$dir", "User")
+```
+
+**Guardar las claves de forma permanente** (no las pegues en chats ni las subas al repo):
+
+```powershell
+$keys = "GEMINI_API_KEY","GROQ_API_KEY","OPENROUTER_API_KEY","MISTRAL_API_KEY"
+foreach ($k in $keys) {
+    $v = Read-Host "Pega tu $k (Enter para saltar)"
+    if ($v) { [Environment]::SetEnvironmentVariable($k, $v.Trim(), "User") }
+}
+```
+
+**Las líneas `export ...` que muestra el proxy son de Linux/Mac.** En PowerShell se escriben así:
+
+```powershell
+$env:OPENAI_BASE_URL = "http://127.0.0.1:8080/v1"
+$env:OPENAI_API_KEY = "anything"
+```
+
+**Cómo leer `freellmpool providers health`:**
+- `401`/`403`: la clave está mal.
+- `404 ... no longer available`: la clave funciona, pero ese modelo concreto ya no existe. Mira
+  `freellmpool models | Select-String gemini` y fija otro con `-m`.
+- `429 rate_limited`: la clave funciona, pero has llegado al límite. Espera un rato.
+- Si un proveedor falla, freellmpool pasa automáticamente al siguiente.
+
+**PowerShell ISE** no lleva bien los procesos que se quedan abiertos: usa Terminal para `freellmpool proxy`.
+
+## 6. Avisos importantes
 
 - Si expones el proxy fuera de `127.0.0.1`, ponle siempre una clave (`--api-key` o `FREELLMPOOL_PROXY_KEY`).
 - Los proveedores reciben tus prompts: no envíes datos sensibles.
