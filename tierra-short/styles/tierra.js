@@ -506,8 +506,8 @@
       const gFlags = [
         { f: flag('6', 'MESES DE DÍA', { height: 1.1, scale: 0.6 }), t: T.flagDay },
         { f: flag('6', 'MESES DE NOCHE', { height: 1.1, scale: 0.6, side: -1 }), t: T.flagNight },
-        { f: flag('', 'CALOR EXTREMO', { height: 1.2, scale: 0.66 }), t: T.flagHot },
-        { f: flag('', 'FRÍO EXTREMO', { height: 1.2, scale: 0.66, side: -1 }), t: T.flagCold },
+        { f: flag('', 'CALOR EXTREMO', { height: 1.2, scale: 0.66, side: -1 }), t: T.flagHot },
+        { f: flag('', 'FRÍO EXTREMO', { height: 1.2, scale: 0.66 }), t: T.flagCold },
       ];
       gFlags.forEach((g) => spin.add(g.f.group));
 
@@ -678,8 +678,8 @@
       const at = (t, az, el) => { const p = new THREE.Vector3(...orbitPos(t)), n = p.clone().normalize(); const side = new THREE.Vector3().crossVectors(Y, n).normalize(); const up = new THREE.Vector3().crossVectors(n, side); return n.multiplyScalar(Math.cos(az * DEG) * Math.cos(el * DEG)).addScaledVector(side, Math.sin(az * DEG) * Math.cos(el * DEG)).addScaledVector(up, Math.sin(el * DEG)); };
       standOn(gFlags[0].f.group, at(22.8, -30, 42), new THREE.Vector3(...orbitPos(22.8)));
       standOn(gFlags[1].f.group, at(26.6, 28, 44), new THREE.Vector3(...orbitPos(26.6)));
-      standOn(gFlags[2].f.group, at(36.5, -48, 12), new THREE.Vector3(...orbitPos(36.5)));
-      standOn(gFlags[3].f.group, at(36.5, 44, 22), new THREE.Vector3(...orbitPos(36.5)));
+      standOn(gFlags[2].f.group, at(36.5, -50, 8), new THREE.Vector3(...orbitPos(36.5)));
+      standOn(gFlags[3].f.group, at(36.5, 50, 10), new THREE.Vector3(...orbitPos(36.5)));
 
       return {
         update(t) {
