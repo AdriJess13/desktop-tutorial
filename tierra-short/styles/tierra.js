@@ -355,6 +355,9 @@
       const { THREE, K, scene, camera } = S;
       const N = K.noise(7), smooth = K.smooth;
       scene.add(camera);                                         // the wipes ride in front of the lens
+      // vertical (Shorts): the same long lens turned on its side, so the old frame height now spans the width
+      const PORTRAIT = S.H > S.W;
+      if (PORTRAIT) { camera.fov = 2 * Math.atan(Math.tan(15 * Math.PI / 180) * 16 / 9) * 180 / Math.PI; camera.updateProjectionMatrix(); }
 
       // ------------------------------------------------------------ light, sky and haze (shared by both sets)
       const SUN_G1 = new THREE.Vector3(-0.72, 0.32, 0.62).normalize();    // the spinning globe: lit from the front-left
@@ -678,8 +681,8 @@
       const at = (t, az, el) => { const p = new THREE.Vector3(...orbitPos(t)), n = p.clone().normalize(); const side = new THREE.Vector3().crossVectors(Y, n).normalize(); const up = new THREE.Vector3().crossVectors(n, side); return n.multiplyScalar(Math.cos(az * DEG) * Math.cos(el * DEG)).addScaledVector(side, Math.sin(az * DEG) * Math.cos(el * DEG)).addScaledVector(up, Math.sin(el * DEG)); };
       standOn(gFlags[0].f.group, at(22.8, -30, 42), new THREE.Vector3(...orbitPos(22.8)));
       standOn(gFlags[1].f.group, at(26.6, 28, 44), new THREE.Vector3(...orbitPos(26.6)));
-      standOn(gFlags[2].f.group, at(36.5, -50, 8), new THREE.Vector3(...orbitPos(36.5)));
-      standOn(gFlags[3].f.group, at(36.5, 50, 10), new THREE.Vector3(...orbitPos(36.5)));
+      standOn(gFlags[2].f.group, PORTRAIT ? at(36.5, -26, 30) : at(36.5, -50, 8), new THREE.Vector3(...orbitPos(36.5)));
+      standOn(gFlags[3].f.group, PORTRAIT ? at(36.5, 30, 32) : at(36.5, 50, 10), new THREE.Vector3(...orbitPos(36.5)));
 
       return {
         update(t) {
@@ -750,6 +753,14 @@
 
           // ---- camera
           const c = camAt(t);
+          if (PORTRAIT) {                                        // pull back along the line of sight so each set still fits across
+            const onC = t >= T.toLand && t < T.toGlobe, dv = t < T.toLand ? smooth(T.dive, T.toLand, t) : 0;
+            const k = onC ? 1.3 : t < T.toLand ? K.lerp(0.9, 1.0, dv) : 1.04;
+            c.p = c.p.map((v, i) => c.a[i] + (v - c.a[i]) * k);
+            // the subject sits above the caption: the globe in the upper half, the coast lifted so the town clears the text
+            const dy = onC ? -0.55 : t < T.toLand ? K.lerp(-1.05, 0, dv) : -1.0;
+            c.a = [c.a[0], c.a[1] + dy, c.a[2]]; c.p = [c.p[0], c.p[1] + dy, c.p[2]];
+          }
           K.look(camera, c.p, c.a);
           if (c.focusPt) K.focus(camera, c.focusPt, c.ap); else K.focus(camera, Math.hypot(...c.p) - (c.f || R * 0.7), c.ap);
           skyDome.position.copy(camera.position);
@@ -762,9 +773,9 @@
             const k = K.seg(t, a, a + 0.35, K.ease.out) * (1 - K.seg(t, b - 0.3, b, K.ease.in));
             ctx.font = '500 62px "Oswald"'; ctx.letterSpacing = '1px';
             const words = text.split(' '), lines = []; let cur = '';
-            for (const w of words) { const s = cur ? cur + ' ' + w : w; if (ctx.measureText(s).width > 1480 && cur) { lines.push(cur); cur = w; } else cur = s; }
+            for (const w of words) { const s = cur ? cur + ' ' + w : w; if (ctx.measureText(s).width > (PORTRAIT ? 860 : 1480) && cur) { lines.push(cur); cur = w; } else cur = s; }
             lines.push(cur);
-            const lh = 80, wMax = Math.max(...lines.map((l) => ctx.measureText(l).width)), bw = wMax + 76, bh = lines.length * lh + 34, x = W / 2 - bw / 2, y = H - 64 - bh + (1 - k) * 18;
+            const lh = 80, wMax = Math.max(...lines.map((l) => ctx.measureText(l).width)), bw = wMax + 76, bh = lines.length * lh + 34, x = W / 2 - bw / 2, y = (PORTRAIT ? H * 0.70 - bh / 2 : H - 64 - bh) + (1 - k) * 18;
             ctx.globalAlpha = k;
             ctx.fillStyle = 'rgba(34, 48, 60, 0.18)'; ctx.beginPath(); ctx.roundRect(x + 6, y + 8, bw, bh, 10); ctx.fill();
             ctx.fillStyle = PAL.paper; ctx.beginPath(); ctx.roundRect(x, y, bw, bh, 10); ctx.fill();

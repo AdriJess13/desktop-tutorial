@@ -2,10 +2,10 @@
 import { createRequire } from 'node:module'; import { spawn } from 'node:child_process';
 import { serve, openPage } from './serve.mjs';
 const require = createRequire(import.meta.url); const { chromium } = require('playwright');
-const [samples, out, a, b] = process.argv.slice(2); const FPS = 30;
+const [samples, out, a, b] = process.argv.slice(2); const PAGE = process.env.PAGE || 'index.html'; const FPS = 30;
 const port = 8800 + Math.floor(Math.random() * 100);
 const srv = await serve(port);
-const { browser, page } = await openPage(chromium, `http://localhost:${port}/index.html?render&samples=${samples}`);
+const { browser, page } = await openPage(chromium, `http://localhost:${port}/${PAGE}?render&samples=${samples}`);
 const D = await page.evaluate(() => window.DURATION);
 const f0 = a ? +a : 0, f1 = b ? +b : Math.round(D * FPS);
 const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'slow', '-crf', '15', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });

@@ -6,7 +6,7 @@ const [samples, out, ...times] = process.argv.slice(2);
 fs.mkdirSync(out, { recursive: true });
 const srv = await serve(8765);
 const t0 = Date.now();
-const { browser, page } = await openPage(chromium, `http://localhost:8765/dev.html?samples=${samples}`);
+const { browser, page } = await openPage(chromium, `http://localhost:8765/${process.env.PAGE || 'dev.html'}?${process.env.PAGE ? 'render&' : ''}samples=${samples}`);
 console.log('ready in', ((Date.now() - t0) / 1000).toFixed(1), 's');
 for (const t of times) {
   const s0 = Date.now();
