@@ -30,6 +30,7 @@
   <button id="play" aria-label="Reproducir">▶</button>
   <input id="scrub" type="range" min="0" max="1000" step="1" value="0" aria-label="Posición">
   <span id="time">0:00.0 / 0:50</span>
+  <button id="voz" aria-pressed="true">Voz</button>
   <button id="snd" aria-pressed="true">Sonido</button>
   <button id="loop" aria-pressed="true">Bucle</button>
 </div>
@@ -58,8 +59,8 @@ const S = await K.run(canvas, style, { samples: RENDER ? +(params.get('samples')
 const D = style.duration;
 window.seek = (t) => S.seek(t);
 window.DURATION = D;
-window.renderAudio = async () => {
-  const { inter, frames, sr } = await SOUND.renderOffline((k) => style.sound(k), D, 48000, { voiceover: false });
+window.renderAudio = async (voiceover = false) => {
+  const { inter, frames, sr } = await SOUND.renderOffline((k) => style.sound(k), D, 48000, { voiceover });
   const pcm = new Int16Array(inter.length);
   for (let i = 0; i < inter.length; i++) pcm[i] = Math.max(-32768, Math.min(32767, Math.round(inter[i] * 32767)));
   let bin = ''; const u8 = new Uint8Array(pcm.buffer);
@@ -70,12 +71,18 @@ document.getElementById('loading').remove();
 if (RENDER) { window.READY = true; }
 else {
   const playBtn = document.getElementById('play'), scrub = document.getElementById('scrub'), timeEl = document.getElementById('time');
-  const sndBtn = document.getElementById('snd'), loopBtn = document.getElementById('loop');
-  let t = 0, playing = false, t0 = 0, clock0 = 0, stopSound = null, soundOn = true, loop = true, refineTimer = 0;
+  const sndBtn = document.getElementById('snd'), loopBtn = document.getElementById('loop'), vozBtn = document.getElementById('voz');
+  // the narration: one track on the same clock as the picture; with it on, the score plays in voiceover mode (no beds or music)
+  const voice = new Audio('data:audio/mpeg;base64,/*@@VOICE@@*/'); voice.preload = 'auto';
+  let t = 0, playing = false, t0 = 0, clock0 = 0, stopSound = null, soundOn = true, voiceOn = true, loop = true, refineTimer = 0;
   const fmt = (s) => { const m = Math.floor(s / 60), r = s - m * 60; return m + ':' + (r < 10 ? '0' : '') + r.toFixed(1); };
   const show = () => { scrub.value = Math.round((t / D) * 1000); timeEl.textContent = fmt(t) + ' / ' + fmt(D).replace('.0', ''); };
-  const killSound = () => { if (stopSound) { stopSound(); stopSound = null; } };
-  const startSound = () => { killSound(); if (soundOn) stopSound = SOUND.live((k) => style.sound(k), t, { voiceover: false }); };
+  const killSound = () => { if (stopSound) { stopSound(); stopSound = null; } voice.pause(); };
+  const startSound = () => {
+    killSound(); if (!soundOn) return;
+    stopSound = SOUND.live((k) => style.sound(k), t, { voiceover: voiceOn });
+    if (voiceOn) { try { voice.currentTime = t; } catch (e) {} voice.play().catch(() => {}); }
+  };
   // a paused frame is rendered again with more samples, so depth of field and soft shadows settle
   const refine = () => { clearTimeout(refineTimer); refineTimer = setTimeout(() => { if (!playing) S.seek(t, STILL_SAMPLES); }, 180); };
   const draw = () => { S.seek(t); show(); };
@@ -90,6 +97,7 @@ else {
   playBtn.onclick = () => (playing ? pause() : play());
   scrub.oninput = () => { t = (scrub.value / 1000) * D; killSound(); if (playing) { t0 = t; clock0 = performance.now(); startSound(); } else { draw(); refine(); } };
   sndBtn.onclick = () => { soundOn = !soundOn; sndBtn.setAttribute('aria-pressed', soundOn); if (!soundOn) killSound(); else if (playing) startSound(); };
+  vozBtn.onclick = () => { voiceOn = !voiceOn; vozBtn.setAttribute('aria-pressed', voiceOn); if (playing) startSound(); };
   loopBtn.onclick = () => { loop = !loop; loopBtn.setAttribute('aria-pressed', loop); };
   window.addEventListener('keydown', (e) => { if (e.code === 'Space' && e.target === document.body) { e.preventDefault(); playBtn.click(); } });
   draw(); refine();
