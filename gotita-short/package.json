@@ -2,12 +2,14 @@
   "name": "gotita-short",
   "version": "1.0.0",
   "private": true,
-  "description": "El viaje de Gotita: short vertical de 35 s en estilo óleo pintado, y el script que lo renderiza a MP4.",
+  "description": "El sueño de Gotita: short vertical en estilo óleo pintado (y la primera versión), y el script que lo renderiza a MP4.",
   "type": "module",
   "scripts": {
     "postinstall": "playwright install chromium",
-    "render": "node render.mjs",
-    "test-render": "node render.mjs --seconds=2 --out=prueba.mp4"
+    "render": "node render.mjs --page=historia.html",
+    "render-historia": "node render.mjs --page=historia.html",
+    "render-primera": "node render.mjs --page=gotita.html",
+    "test-render": "node render.mjs --page=historia.html --seconds=2 --out=prueba.mp4"
   },
   "dependencies": {
     "ffmpeg-static": "5.2.0",

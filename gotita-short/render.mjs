@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-// Renders gotita.html into gotita.mp4: 1080 x 1920, 30 fps, H.264, with its sound mixed to about -15 LUFS.
+// Renders gotita.html (or historia.html) into an MP4: 1080 x 1920, 30 fps, H.264, with its sound mixed to about -15 LUFS.
 //
 //   npm install            (once: installs Playwright, its Chromium and ffmpeg)
 //   npm run render         (writes gotita.mp4 next to this file)
 //
-// Options: --seconds=5 renders only the first 5 seconds (a quick test), --samples=8 uses fewer samples per frame
+// Options: --page=historia.html renders the story version (writes historia.mp4), --seconds=5 renders only the first 5 seconds (a quick test), --samples=8 uses fewer samples per frame
 // (faster, a little rougher), --out=name.mp4 changes the output file, --headed opens a visible browser window.
 import { chromium } from 'playwright';
 import ffmpegPath from 'ffmpeg-static';
@@ -16,7 +16,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const arg = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, v] = a.replace(/^--/, '').split('='); return [k, v ?? true]; }));
 const FPS = 30;
-const out = path.resolve(here, arg.out || 'gotita.mp4');
+const pageFile = arg.page || 'gotita.html';   // gotita.html (first version) or historia.html (the story)
+const out = path.resolve(here, arg.out || pageFile.replace(/\.html$/, '.mp4'));
 const tmpVideo = out.replace(/\.mp4$/, '') + '.video-tmp.mp4', tmpAudio = out.replace(/\.mp4$/, '') + '.audio-tmp.f32';
 const ffmpeg = process.env.FFMPEG_PATH || ffmpegPath;
 
@@ -49,7 +50,7 @@ async function open(headed, software) {
     page.on('pageerror', (e) => { console.error('  [página] ' + e.message); if (/WebGL/i.test(e.message)) failed = e.message; });
     page.on('console', (m) => { if (m.type() === 'error' && /WebGL/i.test(m.text())) failed = m.text(); });
     if (process.env.THREE_LOCAL) await page.route('https://cdn.jsdelivr.net/npm/three@0.187.0/build/**', (r) => r.fulfill({ path: path.join(process.env.THREE_LOCAL, path.basename(new URL(r.request().url()).pathname)), contentType: 'text/javascript' }));
-    await page.goto(pathToFileURL(path.join(here, 'gotita.html')).href + '?render');
+    await page.goto(pathToFileURL(path.join(here, pageFile)).href + '?render');
     for (let waited = 0; ; waited += 250) {
       if (await page.evaluate(() => window.ready === true)) break;
       if (failed) throw new Error(failed);
