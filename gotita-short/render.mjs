@@ -4,7 +4,8 @@
 //   npm install            (once: installs Playwright, its Chromium and ffmpeg)
 //   npm run render         (writes gotita.mp4 next to this file)
 //
-// Options: --page=historia.html renders the story version (writes historia.mp4), --seconds=5 renders only the first 5 seconds (a quick test), --samples=8 uses fewer samples per frame
+// Options: --page=historia.html renders the story version (writes historia.mp4), --solo-audio writes only the sound
+// (an .m4a with music, effects and the narration from voz/, ready in a minute), --seconds=5 renders only the first 5 seconds (a quick test), --samples=8 uses fewer samples per frame
 // (faster, a little rougher), --out=name.mp4 changes the output file, --headed opens a visible browser window.
 import { chromium } from 'playwright';
 import ffmpegPath from 'ffmpeg-static';
@@ -17,8 +18,9 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const arg = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, v] = a.replace(/^--/, '').split('='); return [k, v ?? true]; }));
 const FPS = 30;
 const pageFile = arg.page || 'gotita.html';   // gotita.html (first version) or historia.html (the story)
-const out = path.resolve(here, arg.out || pageFile.replace(/\.html$/, '.mp4'));
-const tmpVideo = out.replace(/\.mp4$/, '') + '.video-tmp.mp4', tmpAudio = out.replace(/\.mp4$/, '') + '.audio-tmp.f32';
+const audioOnly = !!arg['solo-audio'];   // just the sound (music, effects and narration) as an .m4a, to check the voice quickly
+const out = path.resolve(here, arg.out || pageFile.replace(/\.html$/, audioOnly ? '-audio.m4a' : '.mp4'));
+const stem = out.replace(/\.(mp4|m4a)$/, ''), tmpVideo = stem + '.video-tmp.mp4', tmpAudio = stem + '.audio-tmp.f32';
 const ffmpeg = process.env.FFMPEG_PATH || ffmpegPath;
 
 function run(args, { input } = {}) {
@@ -89,6 +91,7 @@ const seconds = Math.min(DURATION, arg.seconds ? +arg.seconds : DURATION);
 const frames = Math.round(seconds * FPS);
 
 // ---- picture: every frame rendered on its own clock, captured from the canvas and piped into ffmpeg
+if (!audioOnly) {
 console.log(`Renderizando ${frames} fotogramas…`);
 const started = Date.now();
 await run(['-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', String(FPS), tmpVideo], {
@@ -109,6 +112,7 @@ await run(['-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '
   },
 });
 process.stdout.write('\n');
+}
 
 // ---- sound: the same score the player uses, rendered offline
 console.log('Renderizando el sonido…');
@@ -119,16 +123,38 @@ const audio = await page.evaluate(async (dur) => {
   return btoa(s);
 }, seconds);
 fs.writeFileSync(tmpAudio, Buffer.from(audio, 'base64'));
+const voiceLines = await page.evaluate(() => (window.style.voice || []).map((v) => ({ at: v.at, max: v.max, file: v.file, text: v.text })));
 await browser.close();
+
+// ---- narration: the recorded lines in voz/ (voz1.wav … .mp3 / .m4a), each placed at its moment; missing ones are skipped
+const tmpMix = stem + '.mix-tmp.f32';
+const clips = [];
+for (const v of voiceLines) {
+  const file = ['wav', 'mp3', 'm4a', 'ogg', 'flac'].map((e) => path.join(here, 'voz', `${v.file}.${e}`)).find((f) => fs.existsSync(f));
+  if (!file || v.at >= seconds) continue;
+  const info = await run(['-hide_banner', '-i', file, '-f', 'null', '-']).catch((e) => String(e));
+  const d = /Duration: (\d+):(\d+):([\d.]+)/.exec(info), dur = d ? +d[1] * 3600 + +d[2] * 60 + +d[3] : 0;
+  if (dur > v.max + 0.05) console.log(`  Aviso: ${path.basename(file)} dura ${dur.toFixed(1)} s y solo caben ${v.max} s antes de la frase siguiente. Grábala un poco más rápido.`);
+  clips.push({ ...v, path: file, dur });
+}
+if (voiceLines.length) console.log(clips.length ? `  Narración: ${clips.length} de ${voiceLines.length} frases encontradas en voz/.` : '  Sin narración (no hay archivos en voz/).');
 
 // ---- mix: measure loudness, then bring it to -15 LUFS in one clean linear step, and join it to the picture
 console.log('Uniendo imagen y sonido…');
-const raw = ['-f', 'f32le', '-ar', '48000', '-ac', '2', '-i', tmpAudio];
-const limit = 'alimiter=limit=0.33:attack=4:release=60:level=disabled';   // tame the few loud hits first, so the level can come up cleanly
+if (clips.length) {   // the voice in front: each line at its time, levelled; the score dips under it and comes back between lines
+  const ins = clips.flatMap((c) => ['-i', c.path]);
+  const graph = clips.map((c, i) => `[${i + 1}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=${Math.round(c.at * 1000)}:all=1[v${i}]`).join(';')
+    + `;${clips.map((_, i) => `[v${i}]`).join('')}amix=inputs=${clips.length}:normalize=0,apad,atrim=0:${seconds},loudnorm=I=-16:TP=-2:LRA=7,aresample=48000,asplit=2[voice][key]`
+    + `;[0:a]volume=-4dB[score];[score][key]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=600[duck];[duck][voice]amix=inputs=2:normalize=0[mix]`;
+  await run(['-y', '-f', 'f32le', '-ar', '48000', '-ac', '2', '-i', tmpAudio, ...ins, '-filter_complex', graph, '-map', '[mix]', '-f', 'f32le', '-ar', '48000', '-ac', '2', tmpMix]);
+} else fs.copyFileSync(tmpAudio, tmpMix);
+const raw = ['-f', 'f32le', '-ar', '48000', '-ac', '2', '-i', tmpMix];
+const limit = `alimiter=limit=${clips.length ? 0.6 : 0.33}:attack=4:release=60:level=disabled`;   // tame the few loud hits first, so the level can come up cleanly
 const measured = await run(['-hide_banner', ...raw, '-af', `${limit},loudnorm=I=-15:TP=-1.5:LRA=11:print_format=json`, '-f', 'null', '-']);
 const m = JSON.parse(measured.slice(measured.lastIndexOf('{'), measured.lastIndexOf('}') + 1));
 const ok = [m.input_i, m.input_tp, m.input_lra, m.input_thresh, m.target_offset].every((v) => Number.isFinite(+v)) && +m.input_i > -70;   // a clip too short to measure keeps its level
 const norm = ok ? `${limit},loudnorm=I=-15:TP=-1.5:LRA=11:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true,aresample=48000` : limit;
-await run(['-y', '-i', tmpVideo, ...raw, '-af', norm, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
-fs.rmSync(tmpVideo, { force: true }); fs.rmSync(tmpAudio, { force: true });
+if (audioOnly) await run(['-y', ...raw, '-af', norm, '-c:a', 'aac', '-b:a', '192k', out]);
+else await run(['-y', '-i', tmpVideo, ...raw, '-af', norm, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
+fs.rmSync(tmpVideo, { force: true }); fs.rmSync(tmpAudio, { force: true }); fs.rmSync(tmpMix, { force: true });
 console.log(`Listo: ${out}  (${((Date.now() - t0) / 60000).toFixed(1)} min en total)`);

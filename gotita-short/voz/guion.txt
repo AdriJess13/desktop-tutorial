@@ -1,0 +1,12 @@
+Narración de "El sueño de Gotita". Una frase por archivo, con estos nombres, dentro de esta carpeta (voz/).
+Entre paréntesis: lo máximo que puede durar cada frase antes de que empiece la siguiente.
+
+voz1.wav  (6,2 s)  Gotita vivía en el mar… y soñaba con ver la montaña.
+voz2.wav  (6,2 s)  Una tarde, el sol la calentó tanto… ¡que la hizo volar!
+voz3.wav  (6,3 s)  Allá arriba, en una nube, conoció a nuevas amigas.
+voz4.wav  (5,0 s)  Eran tantas, y pesaban tanto… ¡que empezó a llover!
+voz5.wav  (3,6 s)  Gotita cayó junto a una flor con mucha sed.
+voz6.wav  (4,7 s)  La flor bebió… ¡y despertó!
+voz7.wav  (7,2 s)  Y el río llevó a Gotita a casa, donde sus amigas la esperaban.
+
+También valen .mp3, .m4a, .ogg o .flac con el mismo nombre.

@@ -11,6 +11,8 @@ Dos shorts verticales (1080 × 1920, 9:16) en estilo óleo pintado para niños:
 | `gotita.html` | La primera versión, con su sonido. |
 | `render.mjs` | El script que convierte la animación en MP4. |
 | `historia/` | El código de la escena de la historia, por separado. |
+| `voz/` | Donde van las frases de la narración (`guion.txt` tiene el texto). |
+| `VOZ.md` | Cómo crear la voz con VoiceStudio. |
 | `package.json` | La lista de lo que necesita el script (Playwright y ffmpeg). |
 
 ## Ver la animación
@@ -45,6 +47,10 @@ Los pasos 1 a 4 solo se hacen la primera vez.
 Mientras trabaja, el script muestra cuántos fotogramas lleva y cuánto falta. El tiempo depende de tu tarjeta gráfica: con una normal, la historia completa (1.230 fotogramas) suele tardar entre 10 y 45 minutos. Si se abre una ventana del navegador, déjala abierta hasta que termine.
 
 El vídeo resultante es 1080 × 1920 a 30 fps, H.264, con el sonido normalizado a unos -15 LUFS. Está listo para subir a YouTube como Short.
+
+## Añadir la voz de la narradora
+
+El vídeo funciona sin voz, pero puedes añadir una narración de cuento: genera las 7 frases con VoiceStudio, gratis y en tu ordenador, y ponlas en la carpeta `voz/`. El render las mezcla solo. Los pasos están en **`VOZ.md`**.
 
 ## Si algo va mal
 

@@ -15,6 +15,17 @@ window.GOTITA = (() => {
     { at: 28.5, text: 'Y la flor\ndespertó.' },
     { at: 33.0, text: 'Luego, el río\nla llevó a casa.' },
   ];
+  // the narration: one recorded line per beat, placed at `at` (seconds). The files live next to the page in voz/
+  // (voz1.wav … voz7.wav, or .mp3); `max` is how long a line may run before the next one starts.
+  const VOICE = [
+    { at: 0.5, max: 6.2, file: 'voz1', text: 'Gotita vivía en el mar… y soñaba con ver la montaña.' },
+    { at: 6.9, max: 6.2, file: 'voz2', text: 'Una tarde, el sol la calentó tanto… ¡que la hizo volar!' },
+    { at: 13.3, max: 6.3, file: 'voz3', text: 'Allá arriba, en una nube, conoció a nuevas amigas.' },
+    { at: 19.8, max: 5.0, file: 'voz4', text: 'Eran tantas, y pesaban tanto… ¡que empezó a llover!' },
+    { at: 25.0, max: 3.6, file: 'voz5', text: 'Gotita cayó junto a una flor con mucha sed.' },
+    { at: 28.7, max: 4.7, file: 'voz6', text: 'La flor bebió… ¡y despertó!' },
+    { at: 33.6, max: 7.2, file: 'voz7', text: 'Y el río llevó a Gotita a casa, donde sus amigas la esperaban.' },
+  ];
   const WRITE = 0.6;                 // seconds to brush a caption on
   const DREAM = [1.8, 3.0];          // she turns to look at the far mountain
   const WARM = 6.5, LIFT = 7.3, UP = 12.8;          // the sun warms her, she lifts off, she reaches cloud height
@@ -155,6 +166,7 @@ window.GOTITA = (() => {
     duration: DURATION,
     width: W, height: H,
     beats: BEATS,
+    voice: VOICE,
     fonts: [CAP.font],
     render: { samples: 16, shutter: 0.5, tone: 'neutral', exposure: 1.0, bloom: 0.5, bloomThreshold: 1.05, vignette: 0, grain: 0, saturation: 1.12, contrast: 1.04, fov: 50, far: 900, background: '#f0a878' },
 
