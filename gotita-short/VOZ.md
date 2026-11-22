@@ -1,4 +1,13 @@
-# Añadir la voz con VoiceStudio
+# Añadir la voz de la narradora
+
+Hay dos formas de hacerlo:
+
+- **Rápida: la voz de tu ordenador.** Ejecuta `npm run voz-sistema` y en unos segundos crea las 7 frases con la voz en español que ya trae tu sistema (`say` en Mac, la voz de Windows o `espeak` en Linux). Suena más plana que una voz con IA. Para ver las voces que tienes, usa `node voz-sistema.mjs --listar`, y para elegir una, `node voz-sistema.mjs --voz="Mónica"`. En Mac suenan mucho mejor las voces "mejoradas" o "premium": descárgalas en Ajustes del Sistema → Accesibilidad → Contenido leído → Voz del sistema → Gestionar voces.
+- **Mejor: VoiceStudio.** Voces con IA mucho más naturales, gratis y también en tu ordenador. Los pasos están a continuación.
+
+Con cualquiera de las dos, sigue después con los pasos 5 y 6.
+
+## Con VoiceStudio
 
 VoiceStudio crea voces con IA en tu propio ordenador: es gratis, no necesita cuenta y funciona en español. Con él generas las 7 frases de la narradora, y el render las coloca en su momento y baja la música mientras habla.
 

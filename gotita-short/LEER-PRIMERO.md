@@ -12,7 +12,8 @@ Dos shorts verticales (1080 × 1920, 9:16) en estilo óleo pintado para niños:
 | `render.mjs` | El script que convierte la animación en MP4. |
 | `historia/` | El código de la escena de la historia, por separado. |
 | `voz/` | Donde van las frases de la narración (`guion.txt` tiene el texto). |
-| `VOZ.md` | Cómo crear la voz con VoiceStudio. |
+| `VOZ.md` | Cómo crear la voz (con la de tu ordenador o con VoiceStudio). |
+| `voz-sistema.mjs` | Crea las frases con la voz en español de tu ordenador. |
 | `package.json` | La lista de lo que necesita el script (Playwright y ffmpeg). |
 
 ## Ver la animación
@@ -50,7 +51,7 @@ El vídeo resultante es 1080 × 1920 a 30 fps, H.264, con el sonido normalizado 
 
 ## Añadir la voz de la narradora
 
-El vídeo funciona sin voz, pero puedes añadir una narración de cuento: genera las 7 frases con VoiceStudio, gratis y en tu ordenador, y ponlas en la carpeta `voz/`. El render las mezcla solo. Los pasos están en **`VOZ.md`**.
+El vídeo funciona sin voz, pero puedes añadir una narración de cuento: la forma rápida es `npm run voz-sistema`, que usa la voz en español de tu ordenador. La de mejor calidad es generar las frases con VoiceStudio, gratis y también en tu ordenador. El render las mezcla solo. Los pasos están en **`VOZ.md`**.
 
 ## Si algo va mal
 

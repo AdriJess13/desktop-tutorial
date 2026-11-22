@@ -10,7 +10,8 @@
     "render-historia": "node render.mjs --page=historia.html",
     "render-primera": "node render.mjs --page=gotita.html",
     "test-render": "node render.mjs --page=historia.html --seconds=2 --out=prueba.mp4",
-    "probar-voz": "node render.mjs --page=historia.html --solo-audio"
+    "probar-voz": "node render.mjs --page=historia.html --solo-audio",
+    "voz-sistema": "node voz-sistema.mjs"
   },
   "dependencies": {
     "ffmpeg-static": "5.2.0",
