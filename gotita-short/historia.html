@@ -18,6 +18,10 @@
   #bar button { width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--accent); color: #2a1a0a; font-size: 16px; cursor: pointer; flex: none; }
   #bar button:focus-visible, #bar input:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
   #scrub { flex: 1; min-width: 60px; accent-color: var(--accent); }
+  #diag { display: flex; align-items: center; gap: 10px; padding: 6px max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); background: var(--bar); color: var(--muted); font-size: 12px; }
+  #diag button { border: 1px solid var(--muted); background: transparent; color: var(--fg); border-radius: 999px; padding: 5px 12px; font: inherit; cursor: pointer; flex: none; }
+  #diagOut { min-width: 0; overflow-wrap: anywhere; }
+  body.render #diag { display: none; }
   #time { font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
   #bar label { display: flex; align-items: center; gap: 5px; color: var(--muted); white-space: nowrap; cursor: pointer; }
   body.render #bar, body.render #loading { display: none; }
@@ -26,6 +30,7 @@
 </head>
 <body>
 <div id="stage"><canvas id="c" width="1080" height="1920"></canvas><div id="loading">Preparando la escena…</div></div>
+<div id="diag"><button id="test">🔊 Probar sonido</button><span id="diagOut">Si no oyes nada, pulsa aquí.</span></div>
 <div id="bar">
   <button id="play" aria-label="Reproducir">▶</button>
   <input id="scrub" type="range" min="0" max="41" step="0.001" value="0" aria-label="Posición">
@@ -1829,6 +1834,28 @@ const unlock = () => {
   try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}   // iPhone: play even with the silent switch on
   try { const c = new NativeAC(), b = c.createBuffer(1, 1, 22050), s = c.createBufferSource(); s.buffer = b; s.connect(c.destination); s.start(0); setTimeout(() => c.close(), 300); } catch (e) {}
   try { if (synth && voz.checked) { synth.cancel(); const u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); synth.resume(); } } catch (e) {}
+};
+// sound check: a beep through Web Audio, a short tone through an <audio> element, and the voice, each reported on screen
+document.getElementById('test').onclick = async () => {
+  const out = document.getElementById('diagOut'), r = [];
+  try {
+    const c = new NativeAC(); await c.resume().catch(() => {});
+    const o = c.createOscillator(), g = c.createGain(); o.frequency.value = 660; g.gain.value = 0.25; o.connect(g); g.connect(c.destination); o.start(); o.stop(c.currentTime + 0.6);
+    r.push('1 pitido: ' + c.state); setTimeout(() => c.close(), 1500);
+  } catch (e) { r.push('1 pitido: error ' + e.name); }
+  try {
+    const sr = 22050, n = sr * 0.6, buf = new DataView(new ArrayBuffer(44 + n * 2)), w = (o, s) => [...s].forEach((ch, i) => buf.setUint8(o + i, ch.charCodeAt(0)));
+    w(0, 'RIFF'); buf.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); buf.setUint32(16, 16, true); buf.setUint16(20, 1, true); buf.setUint16(22, 1, true); buf.setUint32(24, sr, true); buf.setUint32(28, sr * 2, true); buf.setUint16(32, 2, true); buf.setUint16(34, 16, true); w(36, 'data'); buf.setUint32(40, n * 2, true);
+    for (let i = 0; i < n; i++) buf.setInt16(44 + i * 2, Math.sin(i / sr * 2 * Math.PI * 440) * 8000 * Math.min(1, (n - i) / 2000), true);
+    const a = new Audio(URL.createObjectURL(new Blob([buf], { type: 'audio/wav' })));
+    setTimeout(() => a.play().then(() => r.push('2 audio: ok')).catch((e) => r.push('2 audio: ' + e.name)).finally(show), 800);
+  } catch (e) { r.push('2 audio: error ' + e.name); }
+  try {
+    if (!synth) r.push('3 voz: el navegador no tiene voz');
+    else { pickVoice(); const all = synth.getVoices(), es = all.filter((v) => /^es/i.test(v.lang)).length; setTimeout(() => sayLine({ text: 'Hola, soy Gotita.' }), 1700); r.push(`3 voz: ${es} voces en español de ${all.length}`); }
+  } catch (e) { r.push('3 voz: error ' + e.name); }
+  function show() { out.textContent = r.join(' · '); }
+  show();
 };
 const play = () => { unlock(); if (t >= D - 0.01) t = 0; playing = true; last = performance.now(); playBtn.textContent = '❚❚'; playBtn.setAttribute('aria-label', 'Pausa'); soundOn(); };
 const pause = () => { playing = false; playBtn.textContent = '▶'; playBtn.setAttribute('aria-label', 'Reproducir'); soundOff(); };
