@@ -1822,7 +1822,15 @@ const voiceOn = () => voices.forEach((v) => {
 });
 const soundOff = () => { if (stopSound) { stopSound(); stopSound = null; } voiceOff(); };
 const soundOn = () => { soundOff(); if (playing && snd.checked) { stopSound = SOUND.live((k) => style.sound(k), t, { voiceover: false }); voiceOn(); } };
-const play = () => { if (t >= D - 0.01) t = 0; playing = true; last = performance.now(); playBtn.textContent = '❚❚'; playBtn.setAttribute('aria-label', 'Pausa'); soundOn(); };
+// browsers only let a page make sound from inside the tap itself: wake the audio and the voice right here
+const NativeAC = window.AudioContext || window.webkitAudioContext;
+if (NativeAC) window.AudioContext = class extends NativeAC { constructor(...a) { super(...a); if (this.state !== 'running') this.resume().catch(() => {}); } };
+const unlock = () => {
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}   // iPhone: play even with the silent switch on
+  try { const c = new NativeAC(), b = c.createBuffer(1, 1, 22050), s = c.createBufferSource(); s.buffer = b; s.connect(c.destination); s.start(0); setTimeout(() => c.close(), 300); } catch (e) {}
+  try { if (synth && voz.checked) { synth.cancel(); const u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); synth.resume(); } } catch (e) {}
+};
+const play = () => { unlock(); if (t >= D - 0.01) t = 0; playing = true; last = performance.now(); playBtn.textContent = '❚❚'; playBtn.setAttribute('aria-label', 'Pausa'); soundOn(); };
 const pause = () => { playing = false; playBtn.textContent = '▶'; playBtn.setAttribute('aria-label', 'Reproducir'); soundOff(); };
 playBtn.onclick = () => (playing ? pause() : play());
 addEventListener('keydown', (e) => { if (e.code === 'Space' && e.target.tagName !== 'INPUT') { e.preventDefault(); playBtn.click(); } });
