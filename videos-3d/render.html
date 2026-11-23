@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>@font-face{font-family:"Fredoka";src:url(fonts/fredoka.woff2) format("woff2");font-weight:300 700}html,body{margin:0;background:#111}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from 'three';
+window.THREE = THREE;
+const q = new URLSearchParams(location.search);
+const load = (src) => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error(src)); document.head.appendChild(s); });
+try {
+  for (const f of ['lib/stage.js', 'lib/sound.js', 'lib/strokefont.js', 'lib/text3d.js']) await load(f).catch(() => null);
+  await load('styles/' + q.get('style') + '.js');
+  const style = STYLES[STYLES.length - 1];
+  await document.fonts.load('600 100px "Fredoka"'); await document.fonts.load('700 100px "Fredoka"');
+  const S = await K.run(document.getElementById('c'), style, { samples: +q.get('samples') || 4, width: +q.get('w') || 1080, height: +q.get('h') || 1920 });
+  window.seek = (t) => S.seek(t); window.DURATION = style.duration; window.STYLE = style; window.ready = true;
+} catch (e) { window.failed = String(e && e.stack || e); }
+</script></body></html>
