@@ -142,16 +142,39 @@ FILMS = [
              'Siseo corto, acorde de acierto y campanita final.'),
         ],
     },
+    {
+        'key': 'painted', 'style': 'Painted', 'title': '¿Estornudas al ver el sol?', 'len': '12 s',
+        'pitch': 'Un cuento ilustrado al óleo, en un solo plano continuo a la altura de una persona: alguien sale de su casa a una tarde dorada, mira el sol bajo y estornuda (el reflejo fótico del estornudo); los pájaros del tejado salen volando. Luego sale la familia y la niña también estornuda al mirar el sol: se hereda. El rótulo se pinta a pincel en una esquina del lienzo.',
+        'beats': [
+            ('t1.00', '0,0 – 2,6 s', 'Sales de casa...',
+             'La persona del abrigo azul y el sombrero de paja sale por la puerta iluminada de la casa y echa a andar por el camino. En el tejado hay pájaros.',
+             'Cámara a la altura de los ojos, mirando a la puerta; acompaña el paseo.',
+             'Brisa, crujido de la puerta, pasos en la tierra, pájaros y acorde cálido de fondo.'),
+            ('t3.60', '2,6 – 5,2 s', '...y miras al sol.',
+             'Se para frente al sol bajo y levanta la cabeza; el sol brilla más.',
+             'Gira por detrás del hombro hasta encuadrar el sol sobre las colinas.',
+             'Trazo de pincel del rótulo y una nota luminosa que crece.'),
+            ('t6.60', '5,2 – 8,5 s', '¡Achís! Es un reflejo.',
+             'Toma aire en tres golpes (la cabeza va hacia atrás) y estornuda: sale una nube dorada, el sombrero salta y los pájaros del tejado salen volando.',
+             'Se mueve hacia delante del personaje para verle la cara de tres cuartos.',
+             'Tres inspiraciones que suben, el «¡achís!», aleteos y el sombrero que vuelve a caer.'),
+            ('t11.00', '8,5 – 12,0 s', 'Y se hereda: 1 de cada 4.',
+             'Salen de casa el padre y la niña; la niña mira el sol y también estornuda (una nube pequeña). Los tres quedan mirando la puesta. Plano final quieto.',
+             'Se aleja y sube para ver la casa, la familia y el camino.',
+             'Pasos, estornudo pequeño y acorde final que se resuelve.'),
+        ],
+    },
 ]
 
 ASSUMPTIONS = [
-    'Formato vertical 1080 × 1920 en lugar de 1920 × 1080, porque los vídeos son para TikTok, Reels y Shorts. El calambre y el efecto puerta duran 12 segundos; los dedos y la tostada, 11.',
+    'Formato vertical 1080 × 1920 en lugar de 1920 × 1080, porque los vídeos son para TikTok, Reels y Shorts. El calambre, el efecto puerta y el estornudo duran 12 segundos; los dedos y la tostada, 11; el anillo de café, 9.',
     'Calambre: las 12 bolitas amarillas representan la carga y no son un número real. La explicación es la del guion: el roce con el asiento y la ropa carga el cuerpo, el aire seco no deja que se descargue, al tocar el metal se descarga de golpe y, si se toca primero con la llave, la chispa salta por la llave y no se nota en el dedo.',
     'Anillo de café: es el «efecto mancha de café» (Deegan y otros, Nature, 1997). El borde de la gota queda fijo y se evapora más deprisa, así que el líquido fluye hacia fuera para reponerlo y arrastra las partículas hasta el borde. En el vídeo la gota es enorme y los posos son cubos: es una maqueta, no la escala real.',
+    'Estornudo al sol: es el reflejo fótico del estornudo. Lo tiene más o menos una de cada cuatro personas (las cifras de los estudios van del 18 % al 35 %) y se hereda. Mirar directamente al sol es malo para los ojos: en el vídeo el personaje mira hacia la luz del atardecer.',
     'Dedos: que el arrugado depende del nervio es un hecho conocido: un dedo con el nervio dañado no se arruga. Que sirva para agarrar mejor es una hipótesis con estudios a favor y en contra, por eso el vídeo lo cuenta con una comparación («¡como un neumático!») y no como un dato cerrado.',
     'Tostada: los datos son los del físico Robert Matthews (1995). Desde una mesa normal, de unos 75 cm, la tostada da más o menos media vuelta; para dar una vuelta entera la mesa tendría que medir unos 3 m. En pantalla las caídas duran 0,8 s y 1,6 s: van al doble de lento que en la realidad (0,39 s y 0,78 s), pero se mantiene la proporción de 1 a 2.',
     'Efecto puerta: el estudio es de Gabriel Radvansky (Universidad de Notre Dame, 2011). Cruzar una puerta funciona como un «límite de evento» y hace que se olvide más lo que se tenía en mente. El truco de volver al sitio donde se estaba viene de otros estudios sobre la memoria y el contexto; en el experimento de Radvansky volver a la habitación de origen no siempre ayudaba. Por eso el vídeo lo muestra como algo que suele pasar, sin citarlo como dato del estudio.',
-    'Los fotogramas se generaron sin GPU, con 16 muestras. En el vídeo final la profundidad de campo y las sombras saldrán algo más suaves.',
+    'Los fotogramas se generaron sin GPU, con 16 muestras (8 en el óleo). En el vídeo final la profundidad de campo y las sombras saldrán algo más suaves.',
 ]
 
 
