@@ -39,29 +39,29 @@ FILMS = [
         ],
     },
     {
-        'key': 'pencil', 'style': 'Pencil Sketch', 'title': 'Dedos en el agua', 'len': '11 s',
-        'pitch': 'Una lámina de anatomía a lápiz que se dibuja sola: la yema del dedo cortada por la mitad, con el nervio en lápiz rojo y los vasos con rotulador rojo. Cada paso tiene su nota numerada.',
+        'key': 'claydedos', 'style': 'Soft Clay', 'title': 'Dedos en el agua', 'len': '11 s',
+        'pitch': 'Una mano de plastilina grande y de primer plano, animada como stop-motion a 15 poses por segundo. Mete las yemas en un cuenco de agua, el nervio da la orden, y al sacarla las yemas se arrugan pose a pose, como si alguien las marcara con una herramienta de modelar. Las palabras se pegan letra a letra en el frente del cuenco.',
         'beats': [
-            ('t0.90', '0,0 – 2,6 s', 'DEDOS EN EL AGUA · 1 EN EL AGUA',
-             'El dedo ya está trazado en sección (uña, hueso, pliegue de la articulación). Se dibujan las ondas del agua y caen tres gotas sobre la punta que resbalan por la yema.',
-             'Casi de frente, empieza un arco lento alrededor del dedo con teleobjetivo; todo nítido.',
-             'Trazos de lápiz, un «tic» mojado por gota, ambiente de habitación.'),
-            ('t3.80', '2,6 – 5,0 s', '2 EL NERVIO AVISA',
-             'Una línea roja sube por el lado de la yema desde la base hasta la punta y se ramifica bajo la piel. Tres pulsos rojos suben por el nervio.',
-             'El arco sigue; se empieza a ver la piel redondeada del lado de la yema.',
-             'Un trazo largo de lápiz rojo y tres notas suaves.'),
-            ('t6.80', '5,0 – 7,8 s', '3 LOS VASOS SE CIERRAN',
-             'Se dibujan dos vasos sanguíneos y se colorean con rotulador rojo. Después se estrechan y aparecen las arrugas en la yema.',
-             'El arco sube y se abre un poco más.',
-             'Pasada de rotulador, tono grave que baja, garabato rápido de las arrugas.'),
-            ('t9.30', '7,8 – 9,6 s', '4 MEJOR AGARRE',
-             'Se dibuja un guijarro mojado; el dedo se inclina desde el nudillo y apoya la yema arrugada sobre él. Marcas rojas tipo dibujo de neumático.',
-             'Vista de tres cuartos; las líneas guía de las notas siguen a las piezas al girar.',
-             'Trazos, un «toc» seco y una presión suave.'),
-            ('t10.90', '9,6 – 11,0 s', 'Las cuatro notas completas',
-             'Plano final quieto con las cuatro notas y sus líneas guía.',
-             'Final del arco, unos 40° desde el frente, algo más alto y alejado.',
-             'El lápiz se deja sobre la mesa.'),
+            ('t1.80', '0,0 – 2,6 s', 'en el agua',
+             'La mano baja y mete la punta de los dedos en el cuenco; salen ondas en el agua. Las letras se aplastan una a una contra el cuenco.',
+             'Plano medio con poca profundidad de campo, a la altura de la mano.',
+             'Chapoteo suave, tres burbujas y una palmada de plastilina por letra.'),
+            ('t3.90', '2,6 – 4,6 s', 'el nervio da la orden',
+             'Aparece un rayo amarillo de plastilina en la muñeca y cuatro chispas bajan por los dedos hasta el agua. Las palabras anteriores se despegan y entran las nuevas.',
+             'Se aleja un poco.',
+             'Pequeño zumbido eléctrico y cuatro notas que bajan por los dedos.'),
+            ('t6.00', '4,6 – 6,3 s', 'la piel se arruga',
+             'La mano sale del agua, gotea y gira para enseñar las yemas a cámara.',
+             'Sube con la mano.',
+             'Agua al salir, gotas y un giro.'),
+            ('t7.60', '6,3 – 7,9 s', 'la piel se arruga',
+             'Primer plano de las yemas: en tres poses seguidas aparecen surcos cada vez más marcados, como dedos arrugados de verdad.',
+             'Se acerca hasta que las yemas llenan el cuadro.',
+             'Tres presiones de herramienta sobre la plastilina, cada una más fuerte.'),
+            ('t10.60', '7,9 – 11,0 s', '¡como un neumático!',
+             'Un neumático de plastilina llega de un salto y se queda en el borde del cuenco, junto a la mano: su dibujo se parece al de las yemas. La mano le da un toquecito.',
+             'Se aleja para ver la mano entera, el cuenco y el neumático, con un ligero acercamiento final.',
+             'Rueda, golpe al caer, «toc» y campanita final.'),
         ],
     },
     {
@@ -125,8 +125,7 @@ FILMS = [
 ASSUMPTIONS = [
     'Formato vertical 1080 × 1920 en lugar de 1920 × 1080, porque los vídeos son para TikTok, Reels y Shorts. El calambre y el efecto puerta duran 12 segundos; los dedos y la tostada, 11.',
     'Calambre: las 12 bolitas amarillas representan la carga y no son un número real. La explicación es la del guion: el roce con el asiento y la ropa carga el cuerpo, el aire seco no deja que se descargue, al tocar el metal se descarga de golpe y, si se toca primero con la llave, la chispa salta por la llave y no se nota en el dedo.',
-    'Dedos: la anatomía está simplificada (hueso, uña, nervio y dos vasos). Que el arrugado depende del nervio es un hecho conocido: un dedo con el nervio dañado no se arruga. Que sirva para agarrar mejor es una hipótesis con estudios a favor y en contra, por eso la nota dice «MEJOR AGARRE» sin presentarlo como dato cerrado.',
-    'Dedos: la fuente de trazo del estilo lápiz no tiene tildes ni «¿», así que todas las palabras de la lámina se han elegido para que no las necesiten.',
+    'Dedos: que el arrugado depende del nervio es un hecho conocido: un dedo con el nervio dañado no se arruga. Que sirva para agarrar mejor es una hipótesis con estudios a favor y en contra, por eso el vídeo lo cuenta con una comparación («¡como un neumático!») y no como un dato cerrado.',
     'Tostada: los datos son los del físico Robert Matthews (1995). Desde una mesa normal, de unos 75 cm, la tostada da más o menos media vuelta; para dar una vuelta entera la mesa tendría que medir unos 3 m. En pantalla las caídas duran 0,8 s y 1,6 s: van al doble de lento que en la realidad (0,39 s y 0,78 s), pero se mantiene la proporción de 1 a 2.',
     'Efecto puerta: el estudio es de Gabriel Radvansky (Universidad de Notre Dame, 2011). Cruzar una puerta funciona como un «límite de evento» y hace que se olvide más lo que se tenía en mente. El truco de volver al sitio donde se estaba viene de otros estudios sobre la memoria y el contexto; en el experimento de Radvansky volver a la habitación de origen no siempre ayudaba. Por eso el vídeo lo muestra como algo que suele pasar, sin citarlo como dato del estudio.',
     'Los fotogramas se generaron sin GPU, con 16 muestras. En el vídeo final la profundidad de campo y las sombras saldrán algo más suaves.',
@@ -194,7 +193,7 @@ body { background: var(--bg); color: var(--ink); font-family: var(--body); font-
 .film-head { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 6px 12px; }
 .film-head h2 { font-family: var(--display); font-weight: 600; font-size: 24px; margin: 0; }
 .chip { font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--chip-ink); border-radius: 6px; padding: 2px 8px; }
-.diorama .chip { background: var(--dio); } .stage .chip { background: #8f1d15; } .pencil .chip { background: var(--pen); } .clay .chip { background: var(--clay); }
+.diorama .chip { background: var(--dio); } .claydedos .chip { background: #2b7a86; } .stage .chip { background: #8f1d15; } .pencil .chip { background: var(--pen); } .clay .chip { background: var(--clay); }
 .len { font-family: var(--mono); font-size: 13px; color: var(--muted); }
 .pitch { grid-column: 1 / -1; margin: 0; color: var(--muted); max-width: 80ch; }
 .strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 14px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
@@ -219,7 +218,7 @@ dd { margin: 0; }
   <header class="intro">
     <h1>Storyboard: cuatro curiosidades en 3D</h1>
     <p>Un fotograma clave por tiempo, renderizado con la escena real de cada estilo. Desliza cada fila para ver los cinco tiempos. Cuando des el visto bueno, se anima y se exporta cada vídeo en MP4 vertical con sonido.</p>
-    <nav class="jump" aria-label="Ir a un vídeo"><a href="#diorama">Calambre · Tiny Diorama</a><a href="#pencil">Dedos · Pencil Sketch</a><a href="#clay">Tostada · Soft Clay</a><a href="#stage">Efecto puerta · Spotlight Stage</a></nav>
+    <nav class="jump" aria-label="Ir a un vídeo"><a href="#diorama">Calambre · Tiny Diorama</a><a href="#claydedos">Dedos · Soft Clay</a><a href="#clay">Tostada · Soft Clay</a><a href="#stage">Efecto puerta · Spotlight Stage</a></nav>
   </header>
   __FILMS__
   <section class="notes" aria-labelledby="supuestos">
