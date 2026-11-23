@@ -57,11 +57,11 @@ HISTORIAS = [
         "titulo": "Tus dedos NO absorben agua",
         "colores": ("#005c97", "#363795"),
         "segmentos": [
-            ("Te han mentido toda la vida. Los dedos no se arrugan porque absorben agua.", "🛁"),
-            ("Es tu sistema nervioso, que contrae los vasos sanguíneos bajo la piel a propósito.", "⚡"),
-            ("La prueba: si alguien tiene un nervio del dedo dañado, ese dedo no se arruga.", "☝️"),
-            ("La teoría más aceptada es que sirve para agarrar mejor las cosas mojadas, como la banda de un neumático.", "🛞"),
-            ("Tu cuerpo trae modo lluvia de fábrica. Sígueme para más.", "🌧️"),
+            ("Te han mentido toda la vida. Los dedos no se arrugan porque absorben agua.", "🛁 💧 🫧"),
+            ("Es tu sistema nervioso, que contrae los vasos sanguíneos bajo la piel a propósito.", "🧠 ⚡ 🩸"),
+            ("La prueba: si alguien tiene un nervio del dedo dañado, ese dedo no se arruga.", "☝️ ❌ 🔬"),
+            ("La teoría más aceptada es que sirve para agarrar mejor las cosas mojadas, como la banda de un neumático.", "🛞 🖐️ 🧼"),
+            ("Tu cuerpo trae modo lluvia de fábrica. Sígueme para más.", "🌧️ 😎 👉"),
         ],
     },
     {
@@ -129,11 +129,11 @@ HISTORIAS = [
         "titulo": "Por qué te da corriente el coche",
         "colores": ("#1e3c72", "#0b0f2a"),
         "segmentos": [
-            ("Si te da calambre cada vez que tocas el coche, esto te interesa.", "⚡"),
-            ("Al rozarte con el asiento, la ropa o la alfombra, tu cuerpo se carga de electricidad estática.", "🧥"),
-            ("En invierno el aire es más seco, y la carga no se escapa.", "❄️"),
-            ("Cuando tocas metal, se descarga de golpe.", "💥"),
-            ("Truco: toca el metal primero con la llave. Guárdalo para este invierno.", "🔑"),
+            ("Si te da calambre cada vez que tocas el coche, esto te interesa.", "⚡ 🚗 😖"),
+            ("Al rozarte con el asiento, la ropa o la alfombra, tu cuerpo se carga de electricidad estática.", "🧥 💺 ➕"),
+            ("En invierno el aire es más seco, y la carga no se escapa.", "❄️ 🏜️ 🔋"),
+            ("Cuando tocas metal, se descarga de golpe.", "💥 ⚡ 😱"),
+            ("Truco: toca el metal primero con la llave. Guárdalo para este invierno.", "🔑 🚗 ✅"),
         ],
     },
     {

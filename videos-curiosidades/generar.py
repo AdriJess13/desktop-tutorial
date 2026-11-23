@@ -82,6 +82,32 @@ def musica(dur):
     return out * 0.09
 
 
+def sfx_whoosh():
+    n = int(0.32 * SR)
+    t = np.arange(n) / SR
+    ruido = np.random.default_rng(1).standard_normal(n).astype(np.float32)
+    # filtro paso bajo simple que se abre (barrido)
+    out = np.zeros(n, np.float32); y = 0.0
+    for i in range(n):
+        a = 0.02 + 0.25 * (i / n)
+        y += a * (ruido[i] - y); out[i] = y
+    env = np.sin(np.pi * t / t[-1]) ** 2
+    return out / np.abs(out).max() * env * 0.22
+
+
+def sfx_zap():
+    n = int(0.45 * SR)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(2)
+    crackle = rng.standard_normal(n) * (rng.random(n) < 0.25)
+    zumbido = np.sign(np.sin(2 * np.pi * (900 - 700 * t / t[-1]) * t))
+    out = (0.6 * crackle + 0.4 * zumbido) * np.exp(-t * 7)
+    return (out / np.abs(out).max() * 0.35).astype(np.float32)
+
+
+IMPACTO = {"⚡", "💥"}
+
+
 # ---------------------------------------------------------------- tiempos
 def tiempos_palabras(texto, ini, dur):
     """Reparte la duración de la frase entre palabras según su longitud (+ pausas por puntuación)."""
@@ -198,6 +224,11 @@ def generar(h):
     voz = np.concatenate(partes + [np.zeros(int(1.0 * SR), np.float32)])
     dur = len(voz) / SR
     mezcla = voz * 0.95 + musica(dur)[: len(voz)]
+    for s in segs[1:]:  # sonido en cada cambio de escena
+        fx = sfx_zap() if s["emoji"].split()[0] in IMPACTO else sfx_whoosh()
+        a = max(0, int((s["ini"] - 0.22) * SR))
+        b = min(len(mezcla), a + len(fx))
+        mezcla[a:b] += fx[: b - a]
     mezcla = np.clip(mezcla / max(1.0, np.abs(mezcla).max()), -1, 1)
     wav = os.path.join(tmpdir, "audio.wav")
     with wave.open(wav, "wb") as w:
@@ -216,7 +247,11 @@ def generar(h):
     # 3) recursos
     fondo = degradado(*h["colores"])
     titulo = sticker_titulo(h["titulo"])
-    emojis = {s["emoji"]: emoji_img(s["emoji"], 440) for s in segs}
+    emojis, extra = {}, {}
+    for s in segs:
+        partes_e = s["emoji"].split()
+        emojis[s["emoji"]] = emoji_img(partes_e[0], 440)
+        extra[s["emoji"]] = [emoji_img(e, 170) for e in partes_e[1:]]
     f_sub = ImageFont.truetype(FONT_BOLD, 104)
     f_sub_big = ImageFont.truetype(FONT_BOLD, 100)
     f_mini = ImageFont.truetype(FONT_BOLD, 34)
@@ -258,6 +293,18 @@ def generar(h):
         emr = em.resize((ew, eh), Image.BILINEAR)
         cy = 820 + int(14 * math.sin(t * 2.2))
         img.paste(emr, ((W - ew) // 2, cy - eh // 2), emr)
+        # emojis acompañantes que orbitan alrededor
+        comp = extra[seg["emoji"]]
+        for j, ce in enumerate(comp):
+            kj = 1.0 if seg is segs[0] else ease_back((t - (seg["ini"] + 0.1 + 0.12 * j)) / 0.35)
+            if kj <= 0.02:
+                continue
+            ang = t * 0.9 + j * 2 * math.pi / len(comp) + 0.6
+            cw, ch = max(1, int(ce.width * kj)), max(1, int(ce.height * kj))
+            cer = ce.resize((cw, ch), Image.BILINEAR)
+            px = W // 2 + int(390 * math.cos(ang)) - cw // 2
+            py = cy + int(320 * math.sin(ang)) - ch // 2
+            img.paste(cer, (px, py), cer)
 
         # título (entra con pop al inicio y se queda arriba)
         kt = 1
@@ -297,6 +344,19 @@ def generar(h):
         d.rounded_rectangle((60, H - 120, 60 + (W - 120) * t / dur, H - 108), 6, fill=AMARILLO)
         d.text((W / 2, H - 180), "Curiosidades del día a día", font=f_mini, fill=(255, 255, 255), anchor="mm")
 
+        dt = t - seg["ini"] + 0.2
+        if seg is not segs[0] and 0 <= dt < 0.3:  # pequeño zoom al cambiar de escena
+            z = 1 + 0.06 * (1 - dt / 0.3) ** 2
+            cw, ch = int(W / z), int(H / z)
+            img = img.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H), Image.BILINEAR)
+        if seg["emoji"].split()[0] in IMPACTO and 0 <= dt < 0.5:  # sacudida + destello
+            amp = 26 * (1 - dt / 0.5)
+            dx, dy = int(amp * math.sin(fi * 2.7)), int(amp * math.cos(fi * 3.3))
+            base = Image.new("RGB", (W, H), (255, 255, 255))
+            base.paste(img, (dx, dy))
+            img = base
+            if dt < 0.15:
+                img = Image.blend(img, Image.new("RGB", (W, H), (255, 255, 230)), 0.55 * (1 - dt / 0.15))
         ff.stdin.write(img.tobytes())
     ff.stdin.close()
     ff.wait()
