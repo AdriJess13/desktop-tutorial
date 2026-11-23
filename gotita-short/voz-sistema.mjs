@@ -5,7 +5,7 @@
 //
 //   npm run voz-sistema                    picks a Spanish voice by itself
 //   node voz-sistema.mjs --listar          lists the Spanish voices on this computer
-//   node voz-sistema.mjs --voz="Mónica"    uses that voice
+//   node voz-sistema.mjs --voz="Jorge"    uses that voice
 //   node voz-sistema.mjs --velocidad=0.9   slower (0.7–1.2)
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';

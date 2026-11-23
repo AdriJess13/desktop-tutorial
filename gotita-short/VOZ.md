@@ -2,7 +2,7 @@
 
 Hay dos formas de hacerlo:
 
-- **Rápida: la voz de tu ordenador.** Ejecuta `npm run voz-sistema` y en unos segundos crea las 7 frases con una voz de hombre en español de tu sistema (`say` en Mac, la voz de Windows o `espeak` en Linux). Suena más plana que una voz con IA. Para ver las voces que tienes, usa `node voz-sistema.mjs --listar`, y para elegir una, `node voz-sistema.mjs --voz="Mónica"`. En Mac suenan mucho mejor las voces "mejoradas" o "premium": descárgalas en Ajustes del Sistema → Accesibilidad → Contenido leído → Voz del sistema → Gestionar voces.
+- **Rápida: la voz de tu ordenador.** Ejecuta `npm run voz-sistema` y en unos segundos crea las 7 frases con una voz de hombre en español de tu sistema (`say` en Mac, la voz de Windows o `espeak` en Linux). Suena más plana que una voz con IA. Para ver las voces que tienes, usa `node voz-sistema.mjs --listar`, y para elegir una, `node voz-sistema.mjs --voz="Jorge"`. En Mac suenan mucho mejor las voces "mejoradas" o "premium": descárgalas en Ajustes del Sistema → Accesibilidad → Contenido leído → Voz del sistema → Gestionar voces.
 - **Mejor: VoiceStudio.** Voces con IA mucho más naturales, gratis y también en tu ordenador. Los pasos están a continuación.
 
 Con cualquiera de las dos, sigue después con los pasos 5 y 6.
