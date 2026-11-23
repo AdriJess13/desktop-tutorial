@@ -1,0 +1,105 @@
+{
+ "duration": 38.84,
+ "lines": [
+  {
+   "i": 1,
+   "file": "zapatillas_01.wav",
+   "place": 0.045,
+   "speech": [
+    0.25,
+    4.945
+   ],
+   "show": "En 1990, unas 60.000 zapatillas Nike cayeron al océano."
+  },
+  {
+   "i": 2,
+   "file": "zapatillas_02.wav",
+   "place": 5.29,
+   "speech": [
+    5.495,
+    9.023
+   ],
+   "show": "Una tormenta al sur de Alaska sacudió al carguero Hansa Carrier…"
+  },
+  {
+   "i": 3,
+   "file": "zapatillas_03.wav",
+   "place": 8.968,
+   "speech": [
+    9.173,
+    11.577
+   ],
+   "show": "…y 21 contenedores cayeron al agua."
+  },
+  {
+   "i": 4,
+   "file": "zapatillas_04.wav",
+   "place": 11.898,
+   "speech": [
+    12.127,
+    15.53
+   ],
+   "show": "Cinco se abrieron, y miles de zapatillas empezaron a flotar."
+  },
+  {
+   "i": 5,
+   "file": "zapatillas_05.wav",
+   "place": 15.87,
+   "speech": [
+    16.08,
+    19.949
+   ],
+   "show": "Seis meses después, empezaron a llegar a las playas de Estados Unidos."
+  },
+  {
+   "i": 6,
+   "file": "zapatillas_06.wav",
+   "place": 20.294,
+   "speech": [
+    20.499,
+    23.337
+   ],
+   "show": "La gente las recogía, las lavaba… ¡y se las ponía!"
+  },
+  {
+   "i": 7,
+   "file": "zapatillas_07.wav",
+   "place": 23.681,
+   "speech": [
+    23.887,
+    26.278
+   ],
+   "show": "Hasta hacían quedadas para juntar las parejas."
+  },
+  {
+   "i": 8,
+   "file": "zapatillas_08.wav",
+   "place": 26.623,
+   "speech": [
+    26.828,
+    30.398
+   ],
+   "show": "Y un oceanógrafo las usó para estudiar las corrientes del océano."
+  },
+  {
+   "i": 9,
+   "file": "zapatillas_09.wav",
+   "place": 30.744,
+   "speech": [
+    30.948,
+    34.242
+   ],
+   "show": "Unas zapatillas perdidas acabaron ayudando a la ciencia."
+  },
+  {
+   "i": 10,
+   "file": "zapatillas_10.wav",
+   "place": 34.59,
+   "speech": [
+    34.792,
+    36.693
+   ],
+   "show": "Síguenos para más historias reales."
+  }
+ ]
+}
