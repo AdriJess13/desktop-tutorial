@@ -336,12 +336,12 @@
         for (const m of [grass, poppies]) { m.receiveShadow = true; m.frustumCulled = false; scene.add(m); }
         const blob = new THREE.IcosahedronGeometry(1, 1);
         const hedge = new THREE.InstancedMesh(blob, paint({ a: '#1c4440', b: '#4c7a36', c: '#9a7a30', dabs: 'upright', size: 0.6, tilt: 0.6, flatShading: true, at: 'lane' }), 120), r2 = K.rng(8);
-        for (let i = 0; i < hedge.count; i++) { const x = r2.range(-40, 40), z = Math.round(r2.range(-45, -12) / 5) * 5 + r2.range(-0.4, 0.4), s = r2.range(0.32, 0.62) * (1 - z * 0.014); if (Math.abs(x - 6) < 3) continue; K.place(hedge, i, [x, ground(x, z) + s * 0.55, z], [0, r2() * 6, 0], [s * r2.range(0.9, 1.5), s * r2.range(0.8, 1.5), s]); }
+        for (let i = 0; i < hedge.count; i++) { const x = r2.range(-40, 40), z = Math.round(r2.range(-45, -12) / 5) * 5 + r2.range(-0.4, 0.4), s = r2.range(0.32, 0.62) * (1 - z * 0.014); if (Math.abs(x - 6) < 3) { K.place(hedge, i, [0, -50, 0], null, 0.001); continue; } K.place(hedge, i, [x, ground(x, z) + s * 0.55, z], [0, r2() * 6, 0], [s * r2.range(0.9, 1.5), s * r2.range(0.8, 1.5), s]); }
         hedge.castShadow = hedge.receiveShadow = true; scene.add(hedge);
         // two trees by the cottage
         const leaf = paint({ a: '#1d4a3c', b: '#5d8f2e', c: '#c9862e', dabs: 'upright', size: 0.6, tilt: 0.7, flatShading: true, at: 'lane' });
         const bark = paint({ a: '#4a2f2a', b: '#7a4a32', dabs: 'upright', size: 0.5, at: 'lane' });
-        for (const [x, z, s] of [[-6.2, -4.5, 1.6], [3.6, -7.5, 1.3]]) {
+        for (const [x, z, s] of [[-6.2, -4.5, 1.6], [-8.5, -10, 1.4]]) {
           const g = group([x, ground(x, z), z]);
           add(new THREE.CylinderGeometry(0.06 * s, 0.1 * s, 1.0 * s, 5), bark, [0, 0.4 * s, 0], { parent: g });
           for (const [ox, oy, oz, rr] of [[0, 1.35, 0, 0.8], [-0.55, 1.0, 0.2, 0.55], [0.5, 1.05, -0.15, 0.6], [0.1, 1.8, 0.1, 0.5]]) add(blob, leaf, [ox * s, oy * s, oz * s], { parent: g, scale: [rr * s, rr * s * 0.85, rr * s] });
@@ -430,8 +430,8 @@
 
       // ---- camera: one continuous shot at walking height (portrait)
       const cam = {
-        pos: K.path([[0, [1.4, 1.5, 4.8]], [2.4, [-0.6, 1.45, 3.6]], [3.6, [-1.5, 1.35, 3.1]], [5.2, [1.2, 1.5, 3.2]], [6.6, [2.4, 1.6, 2.3]], [8.4, [2.8, 1.75, 3.6]], [10.4, [3.2, 2.3, 6.6]], [12, [3.2, 2.35, 6.9]]]),
-        aim: K.path([[0, [-1.6, 1.15, -1.3]], [2.4, [0.2, 1.4, -1.6]], [3.6, [1.4, 1.75, -4.5]], [5.2, [0.6, 1.6, -0.6]], [6.6, [0.6, 1.62, -0.2]], [8.4, [0.0, 1.45, -0.7]], [10.4, [-0.9, 1.25, -1.2]], [12, [-0.9, 1.25, -1.25]]]),
+        pos: K.path([[0, [1.4, 1.5, 4.8]], [2.4, [-0.6, 1.45, 3.6]], [3.6, [-1.5, 1.35, 3.1]], [5.2, [2.4, 1.5, 1.6]], [6.6, [3.0, 1.6, 0.1]], [8.4, [2.9, 1.75, 2.6]], [10.4, [3.2, 2.3, 6.6]], [12, [3.2, 2.35, 6.9]]]),
+        aim: K.path([[0, [-1.6, 1.15, -1.3]], [2.4, [0.2, 1.4, -1.6]], [3.6, [1.4, 1.75, -4.5]], [5.2, [0.5, 1.6, -0.5]], [6.6, [0.4, 1.6, -0.5]], [8.4, [0.0, 1.45, -0.7]], [10.4, [-0.9, 1.25, -1.2]], [12, [-0.9, 1.25, -1.25]]]),
       };
 
       return {
