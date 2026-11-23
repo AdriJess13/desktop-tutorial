@@ -15,7 +15,9 @@ export async function openPage(chromium, url, { width = 1920, height = 1080 } = 
   // GPU=1 -> usa la tarjeta gráfica del ordenador; si no, SwiftShader (CPU)
   const gpu = process.env.GPU === '1';
   const args = gpu ? ['--ignore-gpu-blocklist', '--enable-gpu-rasterization', '--autoplay-policy=no-user-gesture-required'] : ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'];
-  const browser = await chromium.launch({ args, ...(gpu ? { headless: false } : {}) });
+  // CHANNEL=msedge (o chrome) -> usa el navegador instalado si Windows bloquea el Chromium de Playwright
+  const channel = process.env.CHANNEL;
+  const browser = await chromium.launch({ args, ...(gpu ? { headless: false } : {}), ...(channel ? { channel } : {}) });
   const page = await browser.newPage({ viewport: { width, height } });
   if (THREE_DIR) await page.route('https://cdn.jsdelivr.net/npm/three@0.187.0/build/**', (route) => { const f = path.join(THREE_DIR, path.basename(new URL(route.request().url()).pathname)); route.fulfill({ status: 200, contentType: 'text/javascript', body: fs.readFileSync(f) }); });
   page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.type(), m.text().slice(0, 400)); });

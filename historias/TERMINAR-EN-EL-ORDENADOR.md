@@ -19,3 +19,7 @@ y dile: **«Termina los Shorts siguiendo historias/TERMINAR-EN-EL-ORDENADOR.md»
 3. Salen `lego-short.mp4` y `zapatillas-short.mp4` en `historias/`.
 
 Si se corta, vuelve a ejecutarlo: sigue donde lo dejó. Si la tarjeta gráfica da problemas, quita `GPU=1`.
+
+Si Windows bloquea el Chromium de Playwright (error `spawn UNKNOWN` o «Permission denied»),
+usa el Edge instalado: `GPU=1 CHANNEL=msedge node tools/terminar.mjs`
+(PowerShell: `$env:GPU=1; $env:CHANNEL='msedge'; node tools/terminar.mjs`).
