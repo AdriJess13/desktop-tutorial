@@ -90,14 +90,45 @@ FILMS = [
              'Golpe suave y seco, campanita de final.'),
         ],
     },
+    {
+        'key': 'stage', 'style': 'Spotlight Stage', 'title': 'El efecto puerta', 'len': '12 s',
+        'pitch': 'Un teatrillo de cartón de noche: telón de terciopelo, tablas que brillan, focos con haz visible y un caballete con el cartel de cada escena. Un solo decorado partido por una puerta: el salón a la izquierda, con luz cálida, y la cocina a la derecha, con luz fría. Cruzar la puerta es el cambio de escena.',
+        'beats': [
+            ('t1.80', '0,0 – 4,0 s', '1 · EL SALÓN — VA A LA COCINA A POR UN VASO DE AGUA',
+             'Ella está en el salón. Un pensamiento con un vaso de agua baja colgado de una varilla sobre su cabeza y se balancea. Luz ámbar.',
+             'Desde una butaca del patio, algo a la izquierda, con teleobjetivo; todo nítido.',
+             'Ambiente de sala, acorde suave, el pensamiento baja con un roce y un «toc» con campanita.'),
+            ('t4.45', '4,0 – 4,8 s', '(cambio de cartel)',
+             'Se desliza por su ranura y cruza la puerta. Justo en el umbral, el pensamiento sube de golpe y desaparece arriba: queda archivado. La luz pasa de ámbar a menta y el primer cartel empieza a retirarse.',
+             'La cámara se desplaza despacio hacia la derecha.',
+             'Ruedas del carril, golpe seco de focos al cambiar de color, silbido del pensamiento al subir, chasquido.'),
+            ('t5.30', '4,8 – 6,5 s', '2 · LA PUERTA — EL CEREBRO CAMBIA DE ESCENA Y LO ARCHIVA',
+             'Ya está en la cocina, sin pensamiento sobre la cabeza. Luz fría.',
+             'Sigue el desplazamiento a la derecha.',
+             'Papel del cartel al retirarse; el acorde cambia.'),
+            ('t7.30', '6,5 – 8,0 s', '3 · LA COCINA — ¿A QUÉ VENÍA YO?',
+             'Baja una interrogación roja. Ella se lleva la mano a la cabeza y mira a un lado y a otro. En la encimera, sin que se dé cuenta, hay un vaso de agua.',
+             'Quieta, en el lado de la cocina.',
+             'Dos notas de duda y pasos de cartón.'),
+            ('t9.75', '8,0 – 10,0 s', '4 · DE VUELTA AL SALÓN — ¡EL VASO DE AGUA!',
+             'Vuelve por la puerta hacia el salón. La interrogación sube y el vaso de agua vuelve a bajar. La luz recupera el tono cálido.',
+             'Regresa hacia la izquierda.',
+             'Ruedas, golpe de focos, campanita de acierto y destellos.'),
+            ('t11.60', '10,0 – 12,0 s', '4 · DE VUELTA AL SALÓN — ¡EL VASO DE AGUA!',
+             'Da un saltito: se ha acordado. Plano final quieto con el pensamiento otra vez sobre su cabeza.',
+             'Sube y se acerca un poco.',
+             'Salto y un «toc» al caer.'),
+        ],
+    },
 ]
 
 ASSUMPTIONS = [
-    'Formato vertical 1080 × 1920 en lugar de 1920 × 1080, porque los vídeos son para TikTok, Reels y Shorts. El del calambre dura 12 segundos y los otros dos, 11.',
+    'Formato vertical 1080 × 1920 en lugar de 1920 × 1080, porque los vídeos son para TikTok, Reels y Shorts. El calambre y el efecto puerta duran 12 segundos; los dedos y la tostada, 11.',
     'Calambre: las 12 bolitas amarillas representan la carga y no son un número real. La explicación es la del guion: el roce con el asiento y la ropa carga el cuerpo, el aire seco no deja que se descargue, al tocar el metal se descarga de golpe y, si se toca primero con la llave, la chispa salta por la llave y no se nota en el dedo.',
     'Dedos: la anatomía está simplificada (hueso, uña, nervio y dos vasos). Que el arrugado depende del nervio es un hecho conocido: un dedo con el nervio dañado no se arruga. Que sirva para agarrar mejor es una hipótesis con estudios a favor y en contra, por eso la nota dice «MEJOR AGARRE» sin presentarlo como dato cerrado.',
     'Dedos: la fuente de trazo del estilo lápiz no tiene tildes ni «¿», así que todas las palabras de la lámina se han elegido para que no las necesiten.',
     'Tostada: los datos son los del físico Robert Matthews (1995). Desde una mesa normal, de unos 75 cm, la tostada da más o menos media vuelta; para dar una vuelta entera la mesa tendría que medir unos 3 m. En pantalla las caídas duran 0,8 s y 1,6 s: van al doble de lento que en la realidad (0,39 s y 0,78 s), pero se mantiene la proporción de 1 a 2.',
+    'Efecto puerta: el estudio es de Gabriel Radvansky (Universidad de Notre Dame, 2011). Cruzar una puerta funciona como un «límite de evento» y hace que se olvide más lo que se tenía en mente. El truco de volver al sitio donde se estaba viene de otros estudios sobre la memoria y el contexto; en el experimento de Radvansky volver a la habitación de origen no siempre ayudaba. Por eso el vídeo lo muestra como algo que suele pasar, sin citarlo como dato del estudio.',
     'Los fotogramas se generaron sin GPU, con 16 muestras. En el vídeo final la profundidad de campo y las sombras saldrán algo más suaves.',
 ]
 
@@ -163,7 +194,7 @@ body { background: var(--bg); color: var(--ink); font-family: var(--body); font-
 .film-head { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 6px 12px; }
 .film-head h2 { font-family: var(--display); font-weight: 600; font-size: 24px; margin: 0; }
 .chip { font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--chip-ink); border-radius: 6px; padding: 2px 8px; }
-.diorama .chip { background: var(--dio); } .pencil .chip { background: var(--pen); } .clay .chip { background: var(--clay); }
+.diorama .chip { background: var(--dio); } .stage .chip { background: #8f1d15; } .pencil .chip { background: var(--pen); } .clay .chip { background: var(--clay); }
 .len { font-family: var(--mono); font-size: 13px; color: var(--muted); }
 .pitch { grid-column: 1 / -1; margin: 0; color: var(--muted); max-width: 80ch; }
 .strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 14px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
@@ -186,9 +217,9 @@ dd { margin: 0; }
 </style>
 <div class="wrap">
   <header class="intro">
-    <h1>Storyboard: tres curiosidades en 3D</h1>
+    <h1>Storyboard: cuatro curiosidades en 3D</h1>
     <p>Un fotograma clave por tiempo, renderizado con la escena real de cada estilo. Desliza cada fila para ver los cinco tiempos. Cuando des el visto bueno, se anima y se exporta cada vídeo en MP4 vertical con sonido.</p>
-    <nav class="jump" aria-label="Ir a un vídeo"><a href="#diorama">Calambre · Tiny Diorama</a><a href="#pencil">Dedos · Pencil Sketch</a><a href="#clay">Tostada · Soft Clay</a></nav>
+    <nav class="jump" aria-label="Ir a un vídeo"><a href="#diorama">Calambre · Tiny Diorama</a><a href="#pencil">Dedos · Pencil Sketch</a><a href="#clay">Tostada · Soft Clay</a><a href="#stage">Efecto puerta · Spotlight Stage</a></nav>
   </header>
   __FILMS__
   <section class="notes" aria-labelledby="supuestos">
