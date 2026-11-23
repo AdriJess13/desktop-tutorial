@@ -21,6 +21,8 @@
   #diag { display: flex; align-items: center; gap: 10px; padding: 6px max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); background: var(--bar); color: var(--muted); font-size: 12px; }
   #diag button { border: 1px solid var(--muted); background: transparent; color: var(--fg); border-radius: 999px; padding: 5px 12px; font: inherit; cursor: pointer; flex: none; }
   #diagOut { min-width: 0; overflow-wrap: anywhere; }
+  #diag { flex-wrap: wrap; }
+  #voiceSel { max-width: 46vw; background: var(--bg); color: var(--fg); border: 1px solid var(--muted); border-radius: 6px; padding: 4px; font: inherit; }
   body.render #diag { display: none; }
   #time { font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
   #bar label { display: flex; align-items: center; gap: 5px; color: var(--muted); white-space: nowrap; cursor: pointer; }
@@ -30,7 +32,7 @@
 </head>
 <body>
 <div id="stage"><canvas id="c" width="1080" height="1920"></canvas><div id="loading">Preparando la escena…</div></div>
-<div id="diag"><button id="test">🔊 Probar sonido</button><span id="diagOut">Si no oyes nada, pulsa aquí.</span></div>
+<div id="diag"><button id="test">🔊 Probar sonido</button><label for="voiceSel">Voz:</label><select id="voiceSel" aria-label="Voz del narrador"></select><span id="diagOut"></span></div>
 <div id="bar">
   <button id="play" aria-label="Reproducir">▶</button>
   <input id="scrub" type="range" min="0" max="41" step="0.001" value="0" aria-label="Posición">
@@ -1814,12 +1816,30 @@ if (!voices.length) document.getElementById('vozLabel').hidden = true;
 let esVoice = null;
 // a man's voice first (voices do not say their gender, so known male names decide), then the better quality ones
 const MALE = /jorge|diego|juan|pablo|carlos|[aá]lvaro|ra[uú]l|enrique|tom[aá]s|jos[eé]|gonzalo|dar[ií]o|eddy|reed|rocko|grandpa|abuelo|andr[eé]s|gerardo|jaime|federico|antonio|sergio|francisco|mateo|alonso|emilio|male|hombre/i;
+// the viewer can pick any voice; a man's voice is chosen first. A woman's voice is read a little deeper.
+const voiceSel = document.getElementById('voiceSel');
+let deeper = false;
+const store = { get: () => { try { return localStorage.getItem('gotita-voz'); } catch (e) { return null; } }, set: (v) => { try { localStorage.setItem('gotita-voz', v); } catch (e) {} } };
 const pickVoice = () => {
   const rank = (v) => (MALE.test(v.name) ? -4 : 0) + (/natural|neural|premium|enhanced|mejorad|online/i.test(v.name) ? -2 : 0) + (/^es[-_](ES|MX|US)/i.test(v.lang) ? -1 : 0);
-  esVoice = (synth ? synth.getVoices().filter((v) => /^es/i.test(v.lang)) : []).sort((a, b) => rank(a) - rank(b))[0] || null;
+  const all = synth ? synth.getVoices() : [], es = all.filter((v) => /^es/i.test(v.lang)).sort((a, b) => rank(a) - rank(b));
+  const list = es.length ? es : all;
+  voiceSel.innerHTML = '';
+  list.forEach((v, i) => { const o = document.createElement('option'); o.value = v.name; o.textContent = (MALE.test(v.name) ? '♂ ' : '') + v.name.replace(/^Microsoft |^Google /, '') + ' · ' + v.lang; voiceSel.appendChild(o); });
+  const deep = document.createElement('option'); deep.value = '__deep'; deep.textContent = 'La primera, más grave'; if (list.length && !list.some((v) => MALE.test(v.name))) voiceSel.appendChild(deep);
+  const saved = store.get(), want = [...voiceSel.options].find((o) => o.value === saved);
+  voiceSel.value = want ? saved : (list.some((v) => MALE.test(v.name)) || !list.length ? (list[0] || {}).name || '' : '__deep');
+  applyVoice();
+  voiceSel.hidden = !list.length; voiceSel.previousElementSibling.hidden = !list.length;
 };
+const applyVoice = () => {
+  const all = synth ? synth.getVoices() : [];
+  deeper = voiceSel.value === '__deep';
+  esVoice = deeper ? all.find((v) => v.name === voiceSel.options[0]?.value) || null : all.find((v) => v.name === voiceSel.value) || null;
+};
+voiceSel.onchange = () => { applyVoice(); store.set(voiceSel.value); if (synth) { synth.cancel(); sayLine({ text: 'Hola, soy Gotita.' }); } };
 if (synth) { pickVoice(); synth.addEventListener?.('voiceschanged', pickVoice); }
-const sayLine = (v) => { const u = new SpeechSynthesisUtterance(v.text); u.lang = esVoice ? esVoice.lang : 'es-ES'; if (esVoice) u.voice = esVoice; u.rate = 0.95; u.pitch = esVoice && MALE.test(esVoice.name) ? 0.95 : 0.85; synth.speak(u); };
+const sayLine = (v) => { const u = new SpeechSynthesisUtterance(v.text); u.lang = esVoice ? esVoice.lang : 'es-ES'; if (esVoice) u.voice = esVoice; u.rate = 0.95; u.pitch = deeper ? 0.55 : esVoice && MALE.test(esVoice.name) ? 0.95 : 0.85; synth.speak(u); };
 const voiceOff = () => { voices.forEach((v) => { clearTimeout(v.timer); v.a.pause(); }); if (synth) synth.cancel(); };
 const voiceOn = () => voices.forEach((v) => {
   if (!voz.checked) return;
@@ -1860,7 +1880,7 @@ document.getElementById('test').onclick = async () => {
   } catch (e) { r.push('2 audio: error ' + e.name); }
   try {
     if (!synth) r.push('3 voz: el navegador no tiene voz');
-    else { pickVoice(); const all = synth.getVoices(), es = all.filter((v) => /^es/i.test(v.lang)).length; setTimeout(() => sayLine({ text: 'Hola, soy Gotita.' }), 1700); r.push(`3 voz: ${esVoice ? esVoice.name : 'ninguna en español'} (${es} en español)`); }
+    else { const all = synth.getVoices(), es = all.filter((v) => /^es/i.test(v.lang)).length; setTimeout(() => sayLine({ text: 'Hola, soy Gotita.' }), 1700); r.push(`3 voz: ${esVoice ? esVoice.name : 'ninguna'} · ${es} voces en español, ${all.filter((v) => /^es/i.test(v.lang) && MALE.test(v.name)).length} de hombre`); }
   } catch (e) { r.push('3 voz: error ' + e.name); }
   function show() { out.textContent = r.join(' · '); }
   show();
