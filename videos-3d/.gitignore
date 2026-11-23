@@ -4,3 +4,6 @@ out/storyboard/pencil/
 out/storyboard/clay/
 out/storyboard/claydedos/
 out/storyboard/stage/
+out/mp4/*.log
+out/mp4/*.wav
+out/mp4/*.video.mp4
