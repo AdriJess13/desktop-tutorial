@@ -1,23 +1,25 @@
 {
   // ---------------------------------------------------------------- content (change this block for a new topic)
-  // "Por qué te da calambre el coche": a winter evening on one tile. The car (the thing the story follows) drives
-  // home and parks, the driver slides out across the seat and picks up charge, the dry winter air keeps it on them,
-  // and when they touch the door it all jumps across in one spark. Three stops, three signs.
+  // "Por qué te da calambre el coche": a winter evening on one tile. The person in the red coat is the thing the story
+  // follows; the car is only the parked prop. They rub against the seat and pick up charge, slide out, the dry winter
+  // air keeps the charge on them, and when they touch the door it all jumps across in one spark. Then the trick from
+  // the script: touch the metal with the key first, and the spark jumps from the key instead of the finger.
   const SIGNS = [
     { word: 'ROCE', at: [0.3, 0.3], h: 1.3 },        // behind the parked car: rubbing on the seat
-    { word: 'AIRE SECO', at: [-1.25, -2.75], h: 1.15 },    // on the snowy hill
+    { word: 'AIRE SECO', at: [-0.8, -2.85], h: 1.1 },    // on the snowy hill
     { word: '¡ZAS!', at: [1.7, 0.5], h: 2.5 },        // beside the car door
   ];
-  const CAPTIONS = [                                   // [from, to, text] small words at the top of the frame
-    [0.0, 3.1, '¿Por qué te da calambre\nel coche?'],
-    [3.25, 5.7, 'Al rozar el asiento,\ntu cuerpo se carga'],
-    [5.8, 7.75, 'El aire seco del invierno\nno deja escapar la carga'],
-    [7.9, 11.0, 'Tocas el metal…\n¡y se descarga de golpe!'],
+  const CAPTIONS = [                                   // [from, to, text] the words of the script, at the bottom of the frame
+    [0.0, 2.5, '¿Por qué te da calambre\nel coche?'],
+    [2.6, 4.9, 'Al rozar el asiento y la ropa,\ntu cuerpo se carga'],
+    [5.0, 6.85, 'El aire seco del invierno\nno deja escapar la carga'],
+    [6.95, 8.7, 'Tocas el metal…\n¡y se descarga de golpe!'],
+    [8.8, 12.0, 'Truco: toca el metal\nprimero con la llave'],
   ];
   const TILE = { w: 7.2, d: 9.2, r: 0.95 }, FLOOR = -3.5;
   // the road leaves the back left corner, snakes forward and runs along the front past the parking spot
   const ROAD = [[-3.7, -1.6], [-2.6, -1.5], [-1.55, -1.1], [-1.05, -0.25], [-1.35, 0.7], [-0.9, 1.55], [0.2, 1.75], [1.3, 1.75], [2.4, 1.75], [3.7, 1.75]];
-  const CAR_START_X = -2.5, CAR_STOP_X = 0.55;
+  const CAR_STOP_X = 0.55;                    // the car is parked here the whole time
   const HOME = { x: 1.9, z: -2.5, w: 2.2, d: 1.9, h: 1.3 };
   const CHARGES = 12;                                  // little glowing beads: the charge the driver picks up
 
@@ -25,26 +27,28 @@
     backdrop: '#b9cde0', evening: '#8696c2', grass: '#b7c79c', leaf: ['#5f9c78', '#3e7d68', '#8fb48a'], trunk: '#8b5b3e',
     earth: ['#5c4135', '#8f6248', '#c9955f', '#7c7f8e'], stone: ['#a9a9b0', '#d9cdb8', '#8d8f9c'], snow: '#f3f6fb',
     cream: '#f6ebd8', slate: '#44718a', mustard: '#f0b040', accent: '#e9573f', glass: '#2c4658', dark: '#272b36',
-    road: '#6e7080', skin: '#f2c8a2', smoke: '#ffffff', lampGlow: '#ffc56e', charge: '#ffd23f', spark: '#d8ecff', coat: '#4f6bb0',
+    road: '#6e7080', skin: '#f2c8a2', smoke: '#ffffff', lampGlow: '#ffc56e', charge: '#ffd23f', spark: '#d8ecff', carBody: '#7f9cc8', key: '#e6b84a',
   };
   const FONT = '600 160px "Fredoka"';
 
   // ---------------------------------------------------------------- one schedule for picture and sound
   const T = {
-    go: 0.35, arrive: 3.0,               // the drive home
-    door: 3.2,                           // the driver's door swings open
-    slide: [3.45, 4.55],                 // the driver slides out across the seat, charge piling up
-    stand: 4.7,                          // feet on the snow
-    breath: [5.4, 5.95, 6.5],            // little clouds of breath in the cold, dry air
-    tug: [6.0, 6.7],                     // two beads try to leave and are pulled back: the air does not take them
-    reach: [7.35, 8.0],                  // the hand goes out to the door
-    zap: 8.05,                           // the spark
-    hop: 8.25,                           // the driver jumps
-    lamp: 8.75, lights: 8.95,
+    rub: [0.3, 2.4],                     // sitting in the open car, wriggling on the seat: charge piles up
+    slide: [2.55, 3.5],                  // slides out across the seat
+    stand: 3.7,                          // feet on the snow
+    breath: [5.1, 5.6, 6.1],             // little clouds of breath in the cold, dry air
+    tug: [5.4, 6.2],                     // two beads try to leave and are pulled back: the air does not take them
+    reach: [6.9, 7.45],                  // the bare hand goes out to the door
+    zap: 7.5,                            // the spark
+    hop: 7.7,                            // and the jump
+    recharge: 8.45,                      // next time: charged again
+    key: 8.8,                            // out comes the key
+    reach2: [9.2, 9.8], keyZap: 9.85,    // the key touches the metal first: the spark jumps to the key, not the finger
+    lamp: 10.3, lights: 10.5,
   };
-  const FLIPS = [4.75, 6.75, T.zap + 0.15];
-  const DURATION = 11;
-
+  const FLIPS = [3.75, 6.3, T.zap + 0.15];
+  const RECHARGE = 6;                                  // beads picked up again before the trick
+  const DURATION = 12;
   // ---------------------------------------------------------------- the diorama kit (from the reference style)
   const D2R = Math.PI / 180;
   const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
@@ -156,7 +160,7 @@
     const g = new THREE.Group(); parent.add(g);
     const body = new THREE.LatheGeometry([[0, 0], [0.15, 0], [0.185, 0.04], [0.17, 0.3], [0.12, 0.43], [0, 0.46]].map(([x, y]) => new THREE.Vector2(x, y)), 20);
     put(g, body, color); put(g, new THREE.SphereGeometry(0.15, 20, 14), PAL.skin, [0, 0.58, 0]);
-    if (hat === 'beanie') { put(g, new THREE.SphereGeometry(0.158, 20, 10, 0, 7, 0, 1.35), PAL.accent, [0, 0.6, 0]); put(g, new THREE.SphereGeometry(0.05, 12, 8), PAL.cream, [0, 0.765, 0]); box(g, 0.3, 0.06, 0.3, PAL.cream, [0, 0.43, 0], 0.03); }
+    if (hat === 'beanie') { put(g, new THREE.SphereGeometry(0.158, 20, 10, 0, 7, 0, 1.35), PAL.mustard, [0, 0.6, 0]); put(g, new THREE.SphereGeometry(0.05, 12, 8), PAL.cream, [0, 0.765, 0]); box(g, 0.3, 0.06, 0.3, PAL.cream, [0, 0.43, 0], 0.03); }
     if (hat === 'hair') put(g, new THREE.SphereGeometry(0.162, 20, 10, 0, 7, 0, 1.75), PAL.trunk, [0, 0.59, -0.012], [-0.35, 0, 0]);
     return g;
   }
@@ -277,7 +281,7 @@
       roadTex.wrapS = THREE.RepeatWrapping;
       const road = ribbon(land, ROAD, { width: 1.1, texture: roadTex, period: 0.8 });
       const distAtX = (x, from, to) => { let a = from, b = to; for (let i = 0; i < 40; i++) { const m = (a + b) / 2; if (road.getPointAt(m / road.len).x < x) a = m; else b = m; } return a; };
-      const S0 = distAtX(CAR_START_X, 0, 2.5), S1 = distAtX(CAR_STOP_X, road.len - 4.5, road.len);
+      const S1 = distAtX(CAR_STOP_X, road.len - 4.5, road.len);
 
       // ---- the house at the back right, snow on its roof, a chimney that smokes
       const home = new THREE.Group(); home.position.set(HOME.x, 0, HOME.z); land.add(home);
@@ -298,7 +302,7 @@
       const hill = put(land, new THREE.SphereGeometry(1, 40, 20), paint(PAL.snow, 0.9), [-2.0, -0.8, -3.2]); hill.scale.set(1.9, 1.5, 1.3);
       const hillY = (x, z) => -0.8 + 1.5 * Math.sqrt(Math.max(0, 1 - ((x + 2.0) / 1.9) ** 2 - ((z + 3.2) / 1.3) ** 2));
       for (const [x, z, s, kind] of [[-2.9, -3.3, 1.0, 'fir'], [-1.2, -3.6, 1.1, 'fir'], [0.2, -3.4, 0.85, 'fir'], [3.0, -3.6, 0.9, 'fir'], [3.05, -1.2, 0.75, 'round'],
-        [-2.95, 0.6, 0.95, 'fir'], [-2.8, 2.9, 0.85, 'round'], [-0.3, 3.4, 0.8, 'fir'], [3.0, 3.3, 0.9, 'fir'], [0.35, -0.6, 0.7, 'pale']]) tree(land, x, z, s, kind, Math.max(0, hillY(x, z) - 0.05));
+        [-2.95, 0.6, 0.95, 'fir'], [-2.8, 2.9, 0.85, 'round'], [-2.0, 3.6, 0.8, 'fir'], [3.0, 3.3, 0.9, 'fir'], [0.35, -0.6, 0.7, 'pale']]) tree(land, x, z, s, kind, Math.max(0, hillY(x, z) - 0.05));
       const drifts = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 18, 10), paint(PAL.snow, 0.92), 26), dr = K.rng(31); drifts.castShadow = drifts.receiveShadow = true; land.add(drifts);
       for (let i = 0; i < drifts.count; i++) {
         let x, z; do { x = dr.range(-3.3, 3.3); z = dr.range(-4.2, 4.2); } while (Math.abs(z - 1.75) < 0.8 || (Math.abs(x - HOME.x) < 1.5 && Math.abs(z - HOME.z) < 1.3));
@@ -308,10 +312,14 @@
       put(snowman, new THREE.SphereGeometry(0.32, 20, 14), PAL.snow, [0, 0.28, 0]); put(snowman, new THREE.SphereGeometry(0.22, 20, 14), PAL.snow, [0, 0.7, 0]); put(snowman, new THREE.SphereGeometry(0.15, 18, 12), PAL.snow, [0, 1.0, 0]);
       put(snowman, new THREE.ConeGeometry(0.035, 0.18, 10), PAL.mustard, [0, 1.0, 0.18], [Math.PI / 2, 0, 0]); box(snowman, 0.36, 0.07, 0.36, PAL.accent, [0, 0.86, 0], 0.03);
 
-      // ---- the traveller: the car, its driver, and the charge the driver picks up
-      const auto = car(land, PAL.accent), driver = peg(land, PAL.coat, 'beanie');
+      // ---- the person the story follows (red coat), the parked car, the key, and the charge
+      const auto = car(land, PAL.carBody), driver = peg(land, PAL.accent, 'beanie');
+      const key = new THREE.Group(); land.add(key);
+      const keyMat = new THREE.MeshStandardMaterial({ color: PAL.key, roughness: 0.3, metalness: 0.8 });
+      put(key, new THREE.TorusGeometry(0.06, 0.022, 10, 20), keyMat, [0, 0, 0]); box(key, 0.2, 0.04, 0.03, PAL.key, [0.15, 0, 0], 0.012).material = keyMat;
+      box(key, 0.03, 0.05, 0.03, PAL.key, [0.2, -0.04, 0], 0.01).material = keyMat;
       const chargeMat = new THREE.MeshStandardMaterial({ color: PAL.charge, emissive: PAL.charge, emissiveIntensity: 2.2, roughness: 0.4 });
-      const charges = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 12, 8), chargeMat, CHARGES); charges.frustumCulled = false; land.add(charges);
+      const charges = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 12, 8), chargeMat, CHARGES + RECHARGE); charges.frustumCulled = false; land.add(charges);
       const sparkMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(PAL.spark).multiplyScalar(14) });
       const spark = new THREE.Mesh(new THREE.BufferGeometry(), sparkMat); land.add(spark);
       const flash = new THREE.PointLight('#cfe4ff', 0, 4, 2); land.add(flash);
@@ -319,16 +327,15 @@
       const signs = SIGNS.map((s, i) => { const o = sign(land, s.word, i + 1); o.g.position.set(s.at[0], Math.max(0, hillY(s.at[0], s.at[1])), s.at[1]); o.setHeight(s.h); return o; });
 
       // ---- where things are at time t
-      const carDist = (t) => S0 + (S1 - S0) * trap((t - T.go) / (T.arrive - T.go), 0.25, 0.32);
-      const carAt = (t) => { const u = carDist(t) / road.len, p = road.getPointAt(u), tg = road.getTangentAt(u); return { p, tg, yaw: Math.atan2(-tg.z, tg.x) }; };
+      const parked = (() => { const u = S1 / road.len, p = road.getPointAt(u), tg = road.getTangentAt(u); return { p, tg, yaw: Math.atan2(-tg.z, tg.x) }; })();
       const turn = (t) => { const u = t / DURATION; return (-12 + 18 * u * (1.3 - 0.3 * u)) * D2R; };
       const toWorld = (p, th) => [p[0] * Math.cos(th) + p[2] * Math.sin(th), p[1], -p[0] * Math.sin(th) + p[2] * Math.cos(th)];
       const cam = {
-        orbit: K.path([[0, [-6, 31, 25.5]], [4.0, [-2, 34, 23]], [6.6, [-1, 36, 22.5]], [8.3, [1, 37, 21.5]], [DURATION, [3, 39, 20.5]]]),
-        aim: K.path([[0, [-0.5, 0.2, 0.2]], [4.0, [0.2, 0.15, 1.0]], [6.6, [-0.25, 0.3, 0.4]], [8.3, [0.55, 0.3, 1.2]], [DURATION, [0.5, 0.35, 1.4]]]),
+        orbit: K.path([[0, [-4, 30, 19.5]], [3.6, [-2, 32, 19]], [6.0, [-1, 34, 19.5]], [7.6, [1, 35, 18.5]], [DURATION, [3, 37, 17.5]]]),
+        aim: K.path([[0, [0.35, 0.2, 1.1]], [3.6, [0.35, 0.15, 1.3]], [6.0, [-0.2, 0.3, 0.3]], [7.6, [0.5, 0.25, 1.4]], [DURATION, [0.5, 0.3, 1.6]]]),
       };
       const sunCol = new THREE.Color(), cA = new THREE.Color('#ffe6c6'), cB = new THREE.Color('#ffc08a'), skyA = new THREE.Color('#c4d6ff'), skyB = new THREE.Color('#a4b0f0'), paperA = new THREE.Color(PAL.backdrop), paperB = new THREE.Color(PAL.evening);
-      const SEAT = [CAR_STOP_X + 0.02, 0.32, 1.75], OUT = [CAR_STOP_X - 0.05, 0.0, 2.55], HAND = new THREE.Vector3();
+      const SEAT = [CAR_STOP_X + 0.05, 0.3, 2.22], OUT = [CAR_STOP_X - 0.05, 0.0, 2.75], HAND = new THREE.Vector3();
       const rng = K.rng(5), orbit = Array.from({ length: CHARGES }, () => [rng.range(0, 6.28), rng.range(0.22, 0.34), rng.range(0.15, 0.62), rng.range(1.2, 2.4)]);
 
       return {
@@ -339,51 +346,60 @@
           sun.position.set(-9 - 2 * dusk, 13 - 4 * dusk, 9); sun.intensity = 3.2 - 0.6 * dusk; paper.color.copy(paperA).lerp(paperB, dusk); sun.color.copy(sunCol.copy(cA).lerp(cB, dusk));
           sky.color.copy(sunCol.copy(skyA).lerp(skyB, dusk));
 
-          // the drive, with weight: nose up pulling away, nose down braking, a lean in bends
-          const v = carAt(t), w = 0.14, acc = (carDist(t + w) - 2 * carDist(t) + carDist(t - w)) / (w * w), speed = (carDist(t + 0.02) - carDist(t - 0.02)) / 0.04;
-          const bend = (carAt(t + 0.08).yaw - carAt(t - 0.08).yaw) / 0.16, stopRock = t > T.arrive ? Math.exp(-(t - T.arrive) * 7) * Math.sin((t - T.arrive) * 19) * 0.03 : 0;
+          // the car just stands there with its driver's door open
+          const v = parked;
           auto.g.position.set(v.p.x, 0.045, v.p.z); auto.g.rotation.y = v.yaw;
-          auto.body.position.y = Math.abs(Math.sin(carDist(t) * 5.3)) * 0.008 * K.clamp(speed);
-          auto.body.rotation.set(K.clamp(bend * speed * 0.012, -0.1, 0.1), 0, K.clamp(acc * 0.011, -0.085, 0.085) - stopRock);
-          auto.wheels.forEach((wh) => { wh.rotation.z = -carDist(t) / 0.2; });
-          auto.lamps.emissiveIntensity = 2.6 * K.seg(t, T.go - 0.12, T.go - 0.04);
-          auto.door.rotation.y = 1.25 * K.spring(t - T.door, 2.0, 0.55);
+          auto.body.position.y = 0; auto.body.rotation.set(0, 0, 0); auto.wheels.forEach((wh) => { wh.rotation.z = 0; });
+          auto.lamps.emissiveIntensity = 0; auto.door.rotation.y = 1.25;
 
-          // the driver: slides out across the seat, stands in the snow, breathes, reaches for the door, jumps
+          // the person: wriggles on the seat, slides out, stands in the snow, touches the door bare-handed and jumps;
+          // then, charged again, touches it with the key and stays put
+          const rubK = K.smooth(T.rub[0], T.rub[0] + 0.3, t) * (1 - K.smooth(T.rub[1] - 0.2, T.rub[1], t)), wig = Math.sin(t * 17) * rubK;
           const slide = K.seg(t, T.slide[0], T.slide[1], K.ease.inOut);
-          driver.visible = t >= T.slide[0];
-          const standK = K.seg(t, T.slide[1], T.stand, K.ease.out), reach = K.seg(t, T.reach[0], T.reach[1], K.ease.inOut), back = K.seg(t, T.zap, T.zap + 0.3, K.ease.out);
-          const jump = hop(t, T.hop, 0.32, [0, 0], [0, 0], 0.32)[1];
-          const dx = K.lerp(0, 0.22, reach) - 0.3 * back;
-          driver.position.set(K.lerp(SEAT[0], OUT[0], slide) + dx, K.lerp(SEAT[1], OUT[1], standK) + jump, K.lerp(SEAT[2], OUT[2], slide) - 0.22 * reach + 0.2 * back);
-          driver.rotation.set(-0.35 * reach * (1 - back) + 0.15 * Math.sin(Math.PI * slide), Math.PI / 2 * (1 - standK) + Math.PI * standK, 0);
-          driver.scale.setScalar(K.lerp(0.75, 1, K.seg(t, T.slide[0], T.slide[1])));
-          HAND.set(driver.position.x + 0.0, driver.position.y + 0.38, driver.position.z - 0.26);
+          const standK = K.seg(t, T.slide[1], T.stand, K.ease.out);
+          const reach = K.seg(t, T.reach[0], T.reach[1], K.ease.inOut) * (1 - K.seg(t, T.zap, T.zap + 0.3, K.ease.out));
+          const reach2 = K.seg(t, T.reach2[0], T.reach2[1], K.ease.inOut) * (1 - K.seg(t, T.keyZap + 0.35, T.keyZap + 0.8, K.ease.inOut));
+          const back = K.seg(t, T.zap, T.zap + 0.3, K.ease.out) * (1 - K.seg(t, T.recharge, T.key, K.ease.inOut));
+          const jump = hop(t, T.hop, 0.32, [0, 0], [0, 0], 0.32)[1] + hop(t, T.keyZap + 0.5, 0.26, [0, 0], [0, 0], 0.12)[1];   // a jolt, then later a happy little hop
+          const lean = Math.max(reach, reach2);
+          driver.position.set(K.lerp(SEAT[0], OUT[0], slide) + 0.05 * wig + 0.2 * lean - 0.3 * back, K.lerp(SEAT[1], OUT[1], standK) + jump, K.lerp(SEAT[2], OUT[2], slide) - 0.22 * lean + 0.2 * back);
+          driver.rotation.set(-0.35 * lean + 0.15 * Math.sin(Math.PI * slide), Math.PI / 2 * (1 - standK) + Math.PI * standK, 0.12 * wig);
+          driver.scale.setScalar(1.2);
+          HAND.set(driver.position.x, driver.position.y + 0.46, driver.position.z - 0.31);
 
-          // the charge: beads pile up while the seat is rubbed, cling while the air is dry, and all jump at once
-          const door = auto.door, handleW = new THREE.Vector3(); auto.handle.getWorldPosition(handleW); land.worldToLocal(handleW);
-          for (let i = 0; i < CHARGES; i++) {
-            const o = orbit[i], born = T.slide[0] + 0.15 + i * (T.slide[1] - T.slide[0]) / CHARGES, age = t - born;
-            let s = age > 0 ? K.ease.outBack(K.seg(age, 0, 0.18)) : 0, a = o[0] + t * o[3], r = o[1], y = o[2];
+          // the key: appears in the hand, is held out to the door
+          key.visible = t >= T.key;
+          const ks = 1.9 * K.ease.outBack(K.seg(t, T.key, T.key + 0.25));
+          const show = [driver.position.x + 0.42, driver.position.y + 0.95, driver.position.z + 0.2], held = [HAND.x + 0.02, HAND.y + 0.02, HAND.z - 0.05], kp = mix(show, held, reach2);
+          key.position.set(kp[0], kp[1], kp[2]);   // held up beside the head first, so it reads, then out to the door key.rotation.set(0, Math.PI / 2, -0.4 + 0.5 * reach2); key.scale.setScalar(Math.max(1e-3, ks));
+          const KEYTIP = new THREE.Vector3(0.21, -0.04, 0).applyEuler(key.rotation).multiplyScalar(Math.max(ks, 1e-3)).add(key.position);
+
+          // the charge: beads pile up while the seat is rubbed, cling while the air is dry, and all jump at once;
+          // a second, smaller batch for the trick goes out through the key
+          const handleW = new THREE.Vector3(); auto.handle.getWorldPosition(handleW); land.worldToLocal(handleW);
+          for (let i = 0; i < CHARGES + RECHARGE; i++) {
+            const second = i >= CHARGES, o = orbit[i % CHARGES], born = second ? T.recharge + (i - CHARGES) * 0.06 : T.rub[0] + 0.25 + i * (T.rub[1] - T.rub[0]) / CHARGES, age = t - born;
+            let s = age > 0 ? K.ease.outBack(K.seg(age, 0, 0.18)) : 0, a = o[0] + t * o[3] + (second ? 1.3 : 0), r = o[1], y = o[2];
             const tug = (i === 2 || i === 7) ? T.tug[i === 2 ? 0 : 1] : -9, tg = t - tug;
-            if (tg > 0 && tg < 0.6) r += 0.35 * Math.sin(Math.PI * tg / 0.6) * Math.exp(-tg * 2);    // tries to leave, gets pulled back
+            if (tg > 0 && tg < 0.6) r += 0.35 * Math.sin(Math.PI * tg / 0.6) * Math.exp(-tg * 2);
             let p = [driver.position.x + Math.cos(a) * r, driver.position.y + y + 0.05 * Math.sin(t * 5 + i), driver.position.z + Math.sin(a) * r];
-            const go = K.seg(t, T.zap - 0.06 + i * 0.006, T.zap + 0.05 + i * 0.006, K.ease.in);
-            if (go > 0) { p = mix(p, [handleW.x, handleW.y, handleW.z], go); if (go >= 1) s = 0; }
+            const t0 = second ? T.keyZap : T.zap, via = second ? KEYTIP : null;
+            const go = K.seg(t, t0 - 0.06 + (i % CHARGES) * 0.006, t0 + 0.05 + (i % CHARGES) * 0.006, K.ease.in);
+            if (go > 0) { p = mix(p, via ? [via.x, via.y, via.z] : [handleW.x, handleW.y, handleW.z], go); if (go >= 1) s = 0; }
             K.place(charges, i, p, null, Math.max(1e-4, s));
           }
           charges.instanceMatrix.needsUpdate = true;
           chargeMat.emissiveIntensity = 2.2 + 0.8 * Math.sin(t * 14);
 
-          // the spark: a short zigzag from fingertip to handle that flickers for a few frames
-          const zk = t - T.zap, on = zk >= 0 && zk < 0.2;
-          spark.visible = on;
-          if (on) {
-            const a = HAND.clone(), b = handleW.clone(), r = K.rng(Math.floor(zk * 60) + 3), pts = [];
-            for (let i = 0; i <= 7; i++) { const u = i / 7, q = a.clone().lerp(b, u); if (i > 0 && i < 7) q.add(new THREE.Vector3(r.range(-0.07, 0.07), r.range(-0.07, 0.07), r.range(-0.05, 0.05))); pts.push([q.x, q.y, q.z]); }
-            spark.geometry.dispose(); spark.geometry = K.tube(pts, 0.03 * (1 - zk * 3), { segments: 28, radial: 6 });
+          // the sparks: a big zigzag from the fingertip, later a small one from the key tip
+          const z1 = t - T.zap, z2 = t - T.keyZap, on1 = z1 >= 0 && z1 < 0.2, on2 = z2 >= 0 && z2 < 0.16;
+          spark.visible = on1 || on2;
+          if (spark.visible) {
+            const zk = on1 ? z1 : z2, a = on1 ? HAND.clone() : KEYTIP.clone(), b = handleW.clone(), r = K.rng(Math.floor(zk * 60) + (on1 ? 3 : 11)), pts = [], amp = on1 ? 0.07 : 0.035;
+            for (let i = 0; i <= 7; i++) { const u = i / 7, q = a.clone().lerp(b, u); if (i > 0 && i < 7) q.add(new THREE.Vector3(r.range(-amp, amp), r.range(-amp, amp), r.range(-amp * 0.7, amp * 0.7))); pts.push([q.x, q.y, q.z]); }
+            spark.geometry.dispose(); spark.geometry = K.tube(pts, (on1 ? 0.03 : 0.016) * (1 - zk * 3), { segments: 28, radial: 6 });
           }
-          flash.position.copy(handleW); flash.intensity = on ? 9 * (1 - zk / 0.2) : 0;
+          flash.position.copy(handleW); flash.intensity = on1 ? 9 * (1 - z1 / 0.2) : on2 ? 3 * (1 - z2 / 0.16) : 0;
 
           // dusk: the street lamp and the windows come on
           const blink = (t0) => (t < t0 ? 0 : t < t0 + 0.05 ? 0.7 : t < t0 + 0.1 ? 0.25 : 1);
@@ -398,8 +414,8 @@
 
           // camera and lens: one slow rise and push-in; the sharp band follows the car, then the driver's hand
           const [az, el, dist] = cam.orbit(t), ca = cam.aim(t), cp = [ca[0] + dist * Math.sin(az * D2R) * Math.cos(el * D2R), ca[1] + dist * Math.sin(el * D2R), ca[2] + dist * Math.cos(az * D2R) * Math.cos(el * D2R)];
-          const subject = mix([v.p.x, 0.5, v.p.z], [handleW.x, 0.6, handleW.z], K.seg(t, T.arrive, T.arrive + 1.0, K.ease.inOut));
-          K.look(camera, cp, ca); K.focus(camera, toWorld(subject, th), K.lerp(0.42, 0.3, K.seg(t, 8.5, 10, K.ease.inOut)));
+          const subject = [handleW.x, 0.6, handleW.z];
+          K.look(camera, cp, ca); K.focus(camera, toWorld(subject, th), K.lerp(0.42, 0.3, K.seg(t, 10, 11.5, K.ease.inOut)));
 
           signs.forEach((s, i) => {
             const wp = toWorld([s.g.position.x, 0, s.g.position.z], th), f = t - FLIPS[i];
@@ -415,14 +431,10 @@
       k.bed('room', 0, DURATION, { gain: 0.6 });
       k.bed('hiss', 0, DURATION, { gain: 1.2 });                                   // a cold, still evening
       k.music('pad', 0, DURATION, { bpm: 110, gain: 0.55, chords: [['A3', 'C4', 'E4', 'G4'], ['F3', 'A3', 'C4', 'E4'], ['C4', 'E4', 'G4', 'B4'], ['G3', 'B3', 'D4', 'G4']] });
-      const d = T.arrive - T.go;                                                    // the little engine
-      for (const [f, g] of [[1, 0.04], [2.02, 0.018]]) k.tone(T.go - 0.1, { f: [[0, 58 * f], [d * 0.3, 118 * f], [d * 0.7, 105 * f], [d + 0.15, 52 * f]], type: 'sawtooth', dur: d + 0.3, a: 0.12, hold: d - 0.2, gain: g, filter: 'lowpass', f2: 520, q: 2, pan: -0.2 });
-      k.noise(T.go, { dur: d, color: 'brown', filter: 'bandpass', f: 300, q: 0.8, gain: 0.06, a: 0.5, hold: d - 1.2 });
-      k.play('swish', T.arrive - 0.35, { gain: 0.25, dur: 0.3 });
-      k.play('click', T.door, { gain: 0.6, pan: 0.1 }); k.play('tock', T.door + 0.05, { gain: 0.35, f: 380 });
-      // the seat being rubbed: fabric, and a rising crackle for every bead of charge
-      k.noise(T.slide[0], { dur: T.slide[1] - T.slide[0], color: 'pink', filter: 'bandpass', f: [[0, 900], [T.slide[1] - T.slide[0], 1800]], q: 0.8, gain: 0.12, a: 0.1 });
-      k.withMinor(() => { for (let i = 0; i < CHARGES; i++) k.play('tick', T.slide[0] + 0.15 + i * (T.slide[1] - T.slide[0]) / CHARGES, { gain: 0.35, f: 3000 + i * 260, pan: 0.15 }); });
+      // wriggling on the seat: fabric rubbing, and a rising crackle for every bead of charge
+      k.noise(T.rub[0], { dur: T.rub[1] - T.rub[0], color: 'pink', filter: 'bandpass', f: [[0, 900], [T.rub[1] - T.rub[0], 1800]], q: 0.8, gain: 0.12, a: 0.15 });
+      k.withMinor(() => { for (let i = 0; i < CHARGES; i++) k.play('tick', T.rub[0] + 0.25 + i * (T.rub[1] - T.rub[0]) / CHARGES, { gain: 0.35, f: 3000 + i * 260, pan: 0.15 }); });
+      k.play('swish', T.slide[0], { gain: 0.3, dur: T.slide[1] - T.slide[0] });
       k.play('tock', T.stand, { gain: 0.3, f: 300 });
       T.breath.forEach((t0) => k.noise(t0, { dur: 0.35, color: 'pink', filter: 'lowpass', f: 1400, gain: 0.05, a: 0.1 }));
       T.tug.forEach((t0) => { k.play('blip', t0, { gain: 0.25, f: 'A6', type: 'sine' }); k.play('blip', t0 + 0.18, { gain: 0.2, f: 'E6', type: 'sine' }); });
@@ -431,8 +443,12 @@
       k.play('riser', T.reach[0], { gain: 0.25, dur: T.reach[1] - T.reach[0] + 0.05 });
       k.play('glitch', T.zap, { gain: 0.9 }); k.noise(T.zap, { dur: 0.12, filter: 'highpass', f: 2500, gain: 0.5, a: 0.001 }); k.play('thud', T.zap, { gain: 0.35, f: 180 });
       k.play('jump', T.hop, { gain: 0.6 }); k.play('tock', T.hop + 0.32, { gain: 0.3, f: 520 });
+      // the trick: charged again, the key comes out with a jingle, touches the metal: a small harmless tick, a happy hop
+      k.withMinor(() => { for (let i = 0; i < RECHARGE; i++) k.play('tick', T.recharge + i * 0.06, { gain: 0.25, f: 3400 + i * 300, pan: 0.15 }); });
+      k.play('sparkle', T.key, { gain: 0.6, n: 5 }); k.play('click', T.key + 0.05, { gain: 0.4 });
+      k.noise(T.keyZap, { dur: 0.05, filter: 'highpass', f: 4000, gain: 0.25, a: 0.001 }); k.play('tick', T.keyZap, { gain: 0.5, f: 5200 });
+      k.play('success', T.keyZap + 0.4, { gain: 0.5, f: 'C6' });
       k.play('click', T.lamp, { gain: 0.35, pan: 0.4 }); k.play('blip', T.lights, { gain: 0.3, f: 'E6', type: 'sine', pan: 0.5 }); k.play('blip', T.lights + 0.12, { gain: 0.3, f: 'G6', type: 'sine', pan: 0.5 });
-      k.play('success', FLIPS[2] + 0.5, { gain: 0.45, f: 'C6' });
-    },
+          },
   });
 }
