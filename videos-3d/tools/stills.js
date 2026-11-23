@@ -21,7 +21,7 @@ async function serve(page) {
   p.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.text().slice(0, 300)); });
   p.on('pageerror', (e) => console.log('[pageerror]', e.message));
   await serve(p);
-  await p.goto(`http://diorama.local/render.html?style=${style}&samples=${samples}`);
+  await p.goto(`http://diorama.local/render.html?style=${style}&samples=${samples}&w=${process.env.W || 1080}&h=${process.env.H || 1920}`);
   await p.waitForFunction(() => window.ready || window.failed, null, { timeout: 600000 });
   const f = await p.evaluate(() => window.failed);
   if (f) { console.log('FAILED', f); process.exit(1); }

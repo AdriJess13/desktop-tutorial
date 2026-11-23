@@ -120,7 +120,9 @@
       const { THREE, K, scene, camera } = S;
       const V = (x, y, z) => new THREE.Vector3(x, y, z), lin = (hex) => new THREE.Color(hex);
       const rnd = K.rng(21), nz = K.noise(3);
-      S.addFilter(BRUSH, { radius: { value: 9 } });
+      const f = S.W / 1080;   // the brush and the caption are sized for a 1080-wide canvas; scale them with the canvas
+      const CAP = { font: `700 ${Math.round(84 * f)}px "Caveat"`, x: 48 * f, y: 40 * f, row: Math.round(120 * f), width: Math.round(1040 * f) };
+      S.addFilter(BRUSH, { radius: { value: 9 * f } });
 
       // ---- the caption corner (as the reference)
       const words = lettering(), meas = document.createElement('canvas').getContext('2d'); meas.font = CAP.font;
@@ -432,7 +434,7 @@
       // ---- camera: one continuous shot at walking height (portrait)
       const cam = {
         pos: K.path([[0, [1.4, 1.5, 4.8]], [2.4, [-0.6, 1.45, 3.6]], [3.6, [-1.5, 1.35, 3.1]], [5.2, [2.0, 1.5, 1.8]], [6.6, [3.0, 1.55, -0.7]], [8.4, [1.0, 1.8, 3.0]], [10.4, [3.2, 2.3, 6.6]], [12, [3.2, 2.35, 6.9]]]),
-        aim: K.path([[0, [-1.6, 1.15, -1.3]], [2.4, [0.2, 1.4, -1.6]], [3.6, [1.4, 1.75, -4.5]], [5.2, [0.4, 1.6, 0.0]], [6.6, [0.6, 1.6, -0.3]], [8.4, [-0.2, 1.4, -0.6]], [10.4, [-0.9, 1.25, -1.2]], [12, [-0.9, 1.25, -1.25]]]),
+        aim: K.path([[0, [-1.6, 1.15, -1.3]], [2.4, [0.2, 1.4, -1.6]], [3.6, [1.4, 1.75, -4.5]], [5.2, [0.4, 1.6, 0.0]], [6.6, [0.35, 1.6, 0.3]], [8.4, [-0.2, 1.4, -0.6]], [10.4, [-0.9, 1.25, -1.2]], [12, [-0.9, 1.25, -1.25]]]),
       };
 
       return {
