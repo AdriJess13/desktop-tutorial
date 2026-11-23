@@ -1,4 +1,4 @@
-Narración de "El sueño de Gotita". Una frase por archivo, con estos nombres, dentro de esta carpeta (voz/).
+Narración de "El sueño de Gotita" (voz de hombre). Son las mismas frases que aparecen escritas en pantalla. Una frase por archivo, con estos nombres, dentro de esta carpeta (voz/).
 Entre paréntesis: lo máximo que puede durar cada frase antes de que empiece la siguiente.
 
 voz1.wav  (6,2 s)  Gotita vivía en el mar… y soñaba con ver la montaña.

@@ -865,14 +865,14 @@ window.GOTITA = (() => {
   // waiting. Vertical (9:16) for YouTube Shorts.
   const W = 1080, H = 1920;
   const DURATION = 41;
-  const BEATS = [
-    { at: 0.0, text: 'Gotita soñaba con\nver la montaña.' },
-    { at: 6.5, text: 'Un día, el sol\nla hizo volar.' },
-    { at: 13.0, text: 'En la nube hizo\nnuevas amigas.' },
-    { at: 19.5, text: 'Pesaban tanto…\n¡que llovió!' },
-    { at: 24.8, text: 'Cayó junto a una\nflor con sed.' },
-    { at: 28.5, text: 'Y la flor\ndespertó.' },
-    { at: 33.0, text: 'Luego, el río\nla llevó a casa.' },
+  const BEATS = [                   // the caption on screen is the narrator's whole sentence
+    { at: 0.0, text: 'Gotita vivía en el mar…\ny soñaba con ver la montaña.' },
+    { at: 6.5, text: 'Una tarde, el sol la calentó\ntanto… ¡que la hizo volar!' },
+    { at: 13.0, text: 'Allá arriba, en una nube,\nconoció a nuevas amigas.' },
+    { at: 19.5, text: 'Eran tantas, y pesaban tanto…\n¡que empezó a llover!' },
+    { at: 24.8, text: 'Gotita cayó junto a una flor\ncon mucha sed.' },
+    { at: 28.5, text: 'La flor bebió…\n¡y despertó!' },
+    { at: 33.0, text: 'Y el río llevó a Gotita a casa,\ndonde sus amigas la esperaban.' },
   ];
   // the narration: one recorded line per beat, placed at `at` (seconds). The files live next to the page in voz/
   // (voz1.wav … voz7.wav, or .mp3); `max` is how long a line may run before the next one starts.
@@ -1036,7 +1036,13 @@ window.GOTITA = (() => {
       S.brush = S.addFilter(BRUSH, { radius: { value: 9 } });
 
       // ---- caption corner
-      const meas = document.createElement('canvas').getContext('2d'); meas.font = CAP.font;
+      const meas = document.createElement('canvas').getContext('2d');
+      {   // shrink the lettering until the widest caption line fits the canvas
+        let px = 86; const widest = () => { meas.font = `700 ${px}px "Caveat"`; return Math.max(...BEATS.flatMap((b) => b.text.split('\n').map((l) => meas.measureText(l).width))); };
+        while (px > 56 && widest() > W - CAP.x - 90) px -= 2;
+        CAP.font = `700 ${px}px "Caveat"`; CAP.row = Math.round(px * 1.14);
+      }
+      meas.font = CAP.font;
       const words = lettering((s) => meas.measureText(s).width);
       let capWidth = 0;
       BEATS.forEach((b) => b.text.split('\n').forEach((l) => { capWidth = Math.max(capWidth, meas.measureText(l).width); }));
@@ -1806,12 +1812,14 @@ const voices = (style.voice || []).map((v) => {
 const synth = window.speechSynthesis || null, voz = document.getElementById('voz');
 if (!voices.length) document.getElementById('vozLabel').hidden = true;
 let esVoice = null;
+// a man's voice first (voices do not say their gender, so known male names decide), then the better quality ones
+const MALE = /jorge|diego|juan|pablo|carlos|[aá]lvaro|ra[uú]l|enrique|tom[aá]s|jos[eé]|gonzalo|dar[ií]o|eddy|reed|rocko|grandpa|abuelo|andr[eé]s|gerardo|jaime|federico|antonio|sergio|francisco|mateo|alonso|emilio|male|hombre/i;
 const pickVoice = () => {
-  const rank = (v) => (/natural|neural|premium|enhanced|mejorad|google|online/i.test(v.name) ? -2 : 0) + (/^es[-_](ES|MX|US)/i.test(v.lang) ? -1 : 0);
+  const rank = (v) => (MALE.test(v.name) ? -4 : 0) + (/natural|neural|premium|enhanced|mejorad|online/i.test(v.name) ? -2 : 0) + (/^es[-_](ES|MX|US)/i.test(v.lang) ? -1 : 0);
   esVoice = (synth ? synth.getVoices().filter((v) => /^es/i.test(v.lang)) : []).sort((a, b) => rank(a) - rank(b))[0] || null;
 };
 if (synth) { pickVoice(); synth.addEventListener?.('voiceschanged', pickVoice); }
-const sayLine = (v) => { const u = new SpeechSynthesisUtterance(v.text); u.lang = esVoice ? esVoice.lang : 'es-ES'; if (esVoice) u.voice = esVoice; u.rate = 0.95; u.pitch = 1.05; synth.speak(u); };
+const sayLine = (v) => { const u = new SpeechSynthesisUtterance(v.text); u.lang = esVoice ? esVoice.lang : 'es-ES'; if (esVoice) u.voice = esVoice; u.rate = 0.95; u.pitch = esVoice && MALE.test(esVoice.name) ? 0.95 : 0.85; synth.speak(u); };
 const voiceOff = () => { voices.forEach((v) => { clearTimeout(v.timer); v.a.pause(); }); if (synth) synth.cancel(); };
 const voiceOn = () => voices.forEach((v) => {
   if (!voz.checked) return;
@@ -1852,7 +1860,7 @@ document.getElementById('test').onclick = async () => {
   } catch (e) { r.push('2 audio: error ' + e.name); }
   try {
     if (!synth) r.push('3 voz: el navegador no tiene voz');
-    else { pickVoice(); const all = synth.getVoices(), es = all.filter((v) => /^es/i.test(v.lang)).length; setTimeout(() => sayLine({ text: 'Hola, soy Gotita.' }), 1700); r.push(`3 voz: ${es} voces en español de ${all.length}`); }
+    else { pickVoice(); const all = synth.getVoices(), es = all.filter((v) => /^es/i.test(v.lang)).length; setTimeout(() => sayLine({ text: 'Hola, soy Gotita.' }), 1700); r.push(`3 voz: ${esVoice ? esVoice.name : 'ninguna en español'} (${es} en español)`); }
   } catch (e) { r.push('3 voz: error ' + e.name); }
   function show() { out.textContent = r.join(' · '); }
   show();

@@ -40,7 +40,7 @@ if (platform === 'darwin') {
   const q = (x) => `'${String(x).replace(/'/g, "''")}'`;
   speakTo = (v, text, out) => ps(`Add-Type -AssemblyName System.Speech; $s = New-Object System.Speech.Synthesis.SpeechSynthesizer; $s.SelectVoice(${q(v.name)}); $s.Rate = ${Math.round((speed - 1) * 10)}; $s.SetOutputToWaveFile(${q(out)}); $s.Speak(${q(text)}); $s.Dispose()`);
 } else {
-  voices = [{ name: 'es', lang: 'es' }, { name: 'es-419', lang: 'es-419' }];
+  voices = [{ name: 'es+m3', lang: 'es' }, { name: 'es', lang: 'es' }, { name: 'es-419', lang: 'es-419' }];
   speakTo = (v, text, out) => sh('espeak-ng', ['-v', v.name, '-s', String(Math.round(150 * speed)), '-w', out, text]);
 }
 
@@ -52,8 +52,10 @@ if (!voices.length) {
 }
 if (arg.listar) { voices.forEach((v) => console.log(`${v.name}  (${v.lang})`)); process.exit(0); }
 
-// by default prefer a Spain or Mexico voice, and on a Mac the better "enhanced/premium" ones if installed
-const rank = (v) => (/premium|mejorad|enhanced/i.test(v.name) ? -2 : 0) + (/es[_-](ES|MX)/i.test(v.lang) ? -1 : 0);
+// by default a man's voice (known male names: Jorge, Diego, Juan on a Mac; Pablo, Raúl on Windows), then the better
+// "enhanced/premium" ones, then Spain or Mexico
+const MALE = /jorge|diego|juan|pablo|carlos|[aá]lvaro|ra[uú]l|enrique|tom[aá]s|jos[eé]|gonzalo|dar[ií]o|eddy|reed|rocko|grandpa|andr[eé]s|gerardo|jaime|federico|antonio|sergio|francisco|mateo|alonso|emilio/i;
+const rank = (v) => (v.name === 'es+m3' ? -4 : 0) + (MALE.test(v.name) ? -4 : 0) + (/premium|mejorad|enhanced/i.test(v.name) ? -2 : 0) + (/es[_-](ES|MX)/i.test(v.lang) ? -1 : 0);
 const voice = arg.voz ? voices.find((v) => v.name.toLowerCase().includes(String(arg.voz).toLowerCase())) : [...voices].sort((a, b) => rank(a) - rank(b))[0];
 if (!voice) { console.log(`No encuentro la voz "${arg.voz}". Estas son las que hay:`); voices.forEach((v) => console.log(`  ${v.name}  (${v.lang})`)); process.exit(1); }
 

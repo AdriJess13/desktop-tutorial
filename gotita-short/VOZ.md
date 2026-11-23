@@ -1,29 +1,29 @@
-# Añadir la voz de la narradora
+# Añadir la voz del narrador
 
 Hay dos formas de hacerlo:
 
-- **Rápida: la voz de tu ordenador.** Ejecuta `npm run voz-sistema` y en unos segundos crea las 7 frases con la voz en español que ya trae tu sistema (`say` en Mac, la voz de Windows o `espeak` en Linux). Suena más plana que una voz con IA. Para ver las voces que tienes, usa `node voz-sistema.mjs --listar`, y para elegir una, `node voz-sistema.mjs --voz="Mónica"`. En Mac suenan mucho mejor las voces "mejoradas" o "premium": descárgalas en Ajustes del Sistema → Accesibilidad → Contenido leído → Voz del sistema → Gestionar voces.
+- **Rápida: la voz de tu ordenador.** Ejecuta `npm run voz-sistema` y en unos segundos crea las 7 frases con una voz de hombre en español de tu sistema (`say` en Mac, la voz de Windows o `espeak` en Linux). Suena más plana que una voz con IA. Para ver las voces que tienes, usa `node voz-sistema.mjs --listar`, y para elegir una, `node voz-sistema.mjs --voz="Mónica"`. En Mac suenan mucho mejor las voces "mejoradas" o "premium": descárgalas en Ajustes del Sistema → Accesibilidad → Contenido leído → Voz del sistema → Gestionar voces.
 - **Mejor: VoiceStudio.** Voces con IA mucho más naturales, gratis y también en tu ordenador. Los pasos están a continuación.
 
 Con cualquiera de las dos, sigue después con los pasos 5 y 6.
 
 ## Con VoiceStudio
 
-VoiceStudio crea voces con IA en tu propio ordenador: es gratis, no necesita cuenta y funciona en español. Con él generas las 7 frases de la narradora, y el render las coloca en su momento y baja la música mientras habla.
+VoiceStudio crea voces con IA en tu propio ordenador: es gratis, no necesita cuenta y funciona en español. Con él generas las 7 frases del narrador, y el render las coloca en su momento y baja la música mientras habla.
 
 ## 1. Instala VoiceStudio
 
 Descárgalo de https://voicestudio.sh o de https://github.com/debpalash/VoiceStudio/releases/latest e instálalo. La primera vez que generes una voz, te pedirá permiso para descargar el modelo (varios GB) y aceptar su licencia. Revísala y acéptala tú.
 
-## 2. Crea la voz de la narradora
+## 2. Crea la voz del narrador
 
 En **Voice Design** (diseño de voz), elige estos rasgos:
 
-- **female** (mujer)
-- **middle-aged** (adulta)
-- **moderate pitch** (tono medio)
+- **male** (hombre)
+- **middle-aged** (adulto)
+- **low pitch** (tono grave)
 
-Guárdala, por ejemplo, como "Narradora Gotita". Si te gusta más otra (más grave, más joven, un hombre…), cambia los rasgos. Usa siempre la misma voz para las 7 frases.
+Guárdala, por ejemplo, como "Narrador Gotita". Si prefieres otra (más joven, menos grave, una mujer…), cambia los rasgos. Usa siempre la misma voz para las 7 frases.
 
 > VoiceStudio también puede clonar voces reales. Hazlo solo con tu propia voz o con la de alguien que te dé permiso.
 

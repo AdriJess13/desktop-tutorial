@@ -6,14 +6,14 @@ window.GOTITA = (() => {
   // waiting. Vertical (9:16) for YouTube Shorts.
   const W = 1080, H = 1920;
   const DURATION = 41;
-  const BEATS = [
-    { at: 0.0, text: 'Gotita soñaba con\nver la montaña.' },
-    { at: 6.5, text: 'Un día, el sol\nla hizo volar.' },
-    { at: 13.0, text: 'En la nube hizo\nnuevas amigas.' },
-    { at: 19.5, text: 'Pesaban tanto…\n¡que llovió!' },
-    { at: 24.8, text: 'Cayó junto a una\nflor con sed.' },
-    { at: 28.5, text: 'Y la flor\ndespertó.' },
-    { at: 33.0, text: 'Luego, el río\nla llevó a casa.' },
+  const BEATS = [                   // the caption on screen is the narrator's whole sentence
+    { at: 0.0, text: 'Gotita vivía en el mar…\ny soñaba con ver la montaña.' },
+    { at: 6.5, text: 'Una tarde, el sol la calentó\ntanto… ¡que la hizo volar!' },
+    { at: 13.0, text: 'Allá arriba, en una nube,\nconoció a nuevas amigas.' },
+    { at: 19.5, text: 'Eran tantas, y pesaban tanto…\n¡que empezó a llover!' },
+    { at: 24.8, text: 'Gotita cayó junto a una flor\ncon mucha sed.' },
+    { at: 28.5, text: 'La flor bebió…\n¡y despertó!' },
+    { at: 33.0, text: 'Y el río llevó a Gotita a casa,\ndonde sus amigas la esperaban.' },
   ];
   // the narration: one recorded line per beat, placed at `at` (seconds). The files live next to the page in voz/
   // (voz1.wav … voz7.wav, or .mp3); `max` is how long a line may run before the next one starts.
@@ -177,7 +177,13 @@ window.GOTITA = (() => {
       S.brush = S.addFilter(BRUSH, { radius: { value: 9 } });
 
       // ---- caption corner
-      const meas = document.createElement('canvas').getContext('2d'); meas.font = CAP.font;
+      const meas = document.createElement('canvas').getContext('2d');
+      {   // shrink the lettering until the widest caption line fits the canvas
+        let px = 86; const widest = () => { meas.font = `700 ${px}px "Caveat"`; return Math.max(...BEATS.flatMap((b) => b.text.split('\n').map((l) => meas.measureText(l).width))); };
+        while (px > 56 && widest() > W - CAP.x - 90) px -= 2;
+        CAP.font = `700 ${px}px "Caveat"`; CAP.row = Math.round(px * 1.14);
+      }
+      meas.font = CAP.font;
       const words = lettering((s) => meas.measureText(s).width);
       let capWidth = 0;
       BEATS.forEach((b) => b.text.split('\n').forEach((l) => { capWidth = Math.max(capWidth, meas.measureText(l).width); }));

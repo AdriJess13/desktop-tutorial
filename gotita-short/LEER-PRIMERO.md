@@ -49,7 +49,7 @@ Mientras trabaja, el script muestra cuántos fotogramas lleva y cuánto falta. E
 
 El vídeo resultante es 1080 × 1920 a 30 fps, H.264, con el sonido normalizado a unos -15 LUFS. Está listo para subir a YouTube como Short.
 
-## Añadir la voz de la narradora
+## Añadir la voz del narrador
 
 El vídeo funciona sin voz, pero puedes añadir una narración de cuento: la forma rápida es `npm run voz-sistema`, que usa la voz en español de tu ordenador. La de mejor calidad es generar las frases con VoiceStudio, gratis y también en tu ordenador. El render las mezcla solo. Los pasos están en **`VOZ.md`**.
 
