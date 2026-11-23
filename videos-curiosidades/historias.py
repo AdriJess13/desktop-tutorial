@@ -1,0 +1,151 @@
+# Guiones de los vídeos. Cada historia: título (sticker fijo arriba), colores de fondo
+# y segmentos (frase que dice la voz, emoji grande que aparece en pantalla).
+
+HISTORIAS = [
+    {
+        "id": "01-efecto-puerta",
+        "titulo": "¿Por qué olvidas a qué ibas?",
+        "colores": ("#1b1464", "#6a11cb"),
+        "segmentos": [
+            ("Si alguna vez entraste a la cocina y se te olvidó a qué ibas...", "🚪"),
+            ("no estás perdiendo la memoria. La culpa es de la puerta.", "🤯"),
+            ("Científicos de la Universidad de Notre Dame descubrieron que el cerebro usa las puertas como un cambio de escena.", "🧠"),
+            ("Al cruzarla, archiva lo que estabas pensando para prepararse para lo nuevo. Por eso se te borra.", "🗂️"),
+            ("Truco: vuelve al sitio donde estabas y lo vas a recordar.", "💡"),
+            ("Comenta me pasa, si te pasa todos los días.", "💬"),
+        ],
+    },
+    {
+        "id": "02-pensar-en-alguien",
+        "titulo": "¿Telepatía o casualidad?",
+        "colores": ("#0f2027", "#2c5364"),
+        "segmentos": [
+            ("Piensas en alguien, y a los cinco minutos te escribe.", "📱"),
+            ("¿Telepatía? Te explico lo que de verdad está pasando.", "🔮"),
+            ("Piensas en decenas de personas al día, y recibes muchos mensajes. A veces coinciden por pura estadística.", "🎲"),
+            ("Tu cerebro guarda solo esas veces, y olvida las miles en que no pasó nada.", "🧠"),
+            ("Se llama sesgo de confirmación.", "🔍"),
+            ("¿En quién pensaste hoy? Te leo en comentarios.", "💬"),
+        ],
+    },
+    {
+        "id": "03-baader-meinhof",
+        "titulo": "Ahora lo ves en todas partes",
+        "colores": ("#8e0e00", "#1f1c18"),
+        "segmentos": [
+            ("Te compras un coche rojo, y de repente todo el mundo tiene uno.", "🚗"),
+            ("No te están copiando.", "🙅"),
+            ("Se llama fenómeno Baader Meinhof. Esos coches siempre estuvieron ahí.", "👀"),
+            ("Tu cerebro descarta casi todo lo que ves. Pero ahora ese coche le parece importante, y deja de filtrarlo.", "🧠"),
+            ("Y ahora que conoces el nombre... lo vas a oír por todas partes. Ya verás.", "😏"),
+        ],
+    },
+    {
+        "id": "04-sacudida-al-dormir",
+        "titulo": "Ese salto en la cama tiene nombre",
+        "colores": ("#141e30", "#243b55"),
+        "segmentos": [
+            ("¿Alguna vez te estabas durmiendo y sentiste que te caías por un precipicio?", "😴"),
+            ("Esto es lo que hace tu cerebro.", "🧠"),
+            ("Se llama sacudida hipnagógica. Al dormirte, tus músculos se relajan de golpe.", "🛏️"),
+            ("Una teoría dice que una parte muy antigua del cerebro lo confunde con una caída real, y te despierta para que te agarres.", "🐒"),
+            ("Le pasa a casi todo el mundo. Etiqueta a alguien que da saltos en la cama.", "💬"),
+        ],
+    },
+    {
+        "id": "05-dedos-arrugados",
+        "titulo": "Tus dedos NO absorben agua",
+        "colores": ("#005c97", "#363795"),
+        "segmentos": [
+            ("Te han mentido toda la vida. Los dedos no se arrugan porque absorben agua.", "🛁"),
+            ("Es tu sistema nervioso, que contrae los vasos sanguíneos bajo la piel a propósito.", "⚡"),
+            ("La prueba: si alguien tiene un nervio del dedo dañado, ese dedo no se arruga.", "☝️"),
+            ("La teoría más aceptada es que sirve para agarrar mejor las cosas mojadas, como la banda de un neumático.", "🛞"),
+            ("Tu cuerpo trae modo lluvia de fábrica. Sígueme para más.", "🌧️"),
+        ],
+    },
+    {
+        "id": "06-cables-enredados",
+        "titulo": "Por qué tus cables se hacen nudos",
+        "colores": ("#232526", "#414345"),
+        "segmentos": [
+            ("Guardas los cables perfectos, y al sacarlos están hechos un nudo.", "🎧"),
+            ("Hay un estudio científico sobre esto.", "🔬"),
+            ("Unos físicos de California metieron cuerdas en una caja que giraba. A los pocos segundos ya había nudos.", "📦"),
+            ("Cuanto más larga y flexible es la cuerda, más se enreda. No es mala suerte, son matemáticas.", "🪢"),
+            ("Truco: enróllalos en forma de ocho, o con una pinza. Guarda el vídeo.", "💡"),
+        ],
+    },
+    {
+        "id": "07-estornudo-sol",
+        "titulo": "¿Estornudas al ver el sol?",
+        "colores": ("#f7971e", "#c0392b"),
+        "segmentos": [
+            ("Si estornudas cuando miras al sol, eres parte de un grupo muy curioso.", "☀️"),
+            ("Se llama reflejo fótico del estornudo, y lo tiene más o menos una de cada cuatro personas.", "🤧"),
+            ("Se hereda.", "🧬"),
+            ("Los nervios de la vista y los del estornudo pasan muy cerca, y la luz fuerte cruza los cables.", "🔌"),
+            ("Pregunta en tu familia: seguro que alguien más lo tiene.", "👪"),
+        ],
+    },
+    {
+        "id": "08-fila-de-al-lado",
+        "titulo": "La otra fila SIEMPRE va más rápido",
+        "colores": ("#11998e", "#0b3d3a"),
+        "segmentos": [
+            ("¿Por qué cuando eliges una fila en el súper, la de al lado siempre avanza más rápido?", "🛒"),
+            ("Tiene explicación matemática.", "🧮"),
+            ("Si hay tres filas, lo más probable, dos de cada tres veces, es que alguna vaya más rápido que la tuya.", "🎲"),
+            ("Y encima tu cerebro recuerda mucho más las veces que perdiste que las que ganaste.", "🧠"),
+            ("No es mala suerte, es probabilidad. ¿En qué fila te toca siempre la peor?", "💬"),
+        ],
+    },
+    {
+        "id": "09-cancion-pegada",
+        "titulo": "Por qué no te sacas esa canción",
+        "colores": ("#c31432", "#240b36"),
+        "segmentos": [
+            ("Hay una canción que llevas todo el día repitiendo en tu cabeza, y probablemente ni te gusta.", "🎵"),
+            ("Se llaman gusanos musicales.", "🐛"),
+            ("Suelen ser trozos cortos y repetitivos. Tu cerebro trata el fragmento como una tarea sin terminar, y lo repite en bucle.", "🔁"),
+            ("Se llama efecto Zeigarnik.", "🧠"),
+            ("Se suele recomendar escuchar la canción entera, o masticar chicle. Comenta cuál tienes pegada ahora.", "💬"),
+        ],
+    },
+    {
+        "id": "10-la-tostada",
+        "titulo": "No es mala suerte, es física",
+        "colores": ("#e65c00", "#5a2a00"),
+        "segmentos": [
+            ("La tostada siempre cae del lado de la mantequilla.", "🍞"),
+            ("Y un científico ganó un premio por demostrar por qué.", "🏆"),
+            ("El físico Robert Matthews lo calculó. Con la altura normal de una mesa, la tostada solo tiene tiempo de dar media vuelta antes de tocar el suelo.", "🔄"),
+            ("Para que cayera del lado bueno, la mesa tendría que medir unos tres metros.", "📏"),
+            ("O sea, la culpa es de tu mesa. Sígueme para más física absurda.", "😂"),
+        ],
+    },
+    {
+        "id": "11-calambre-coche",
+        "titulo": "Por qué te da corriente el coche",
+        "colores": ("#1e3c72", "#0b0f2a"),
+        "segmentos": [
+            ("Si te da calambre cada vez que tocas el coche, esto te interesa.", "⚡"),
+            ("Al rozarte con el asiento, la ropa o la alfombra, tu cuerpo se carga de electricidad estática.", "🧥"),
+            ("En invierno el aire es más seco, y la carga no se escapa.", "❄️"),
+            ("Cuando tocas metal, se descarga de golpe.", "💥"),
+            ("Truco: toca el metal primero con la llave. Guárdalo para este invierno.", "🔑"),
+        ],
+    },
+    {
+        "id": "12-anillo-cafe",
+        "titulo": "El misterio de la mancha de café",
+        "colores": ("#603813", "#1c0f05"),
+        "segmentos": [
+            ("¿Te has fijado en que el café al secarse deja un anillo, y no una mancha pareja?", "☕"),
+            ("Los científicos lo usan hasta para fabricar circuitos.", "🔬"),
+            ("Los bordes de la gota se secan antes que el centro. Eso crea una corriente diminuta que empuja las partículas hacia afuera.", "💧"),
+            ("Y ahí se quedan. Se llama efecto mancha de café.", "⭕"),
+            ("La próxima vez que manches la mesa, di que es ciencia.", "🧪"),
+        ],
+    },
+]
