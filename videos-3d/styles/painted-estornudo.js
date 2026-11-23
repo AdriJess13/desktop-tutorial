@@ -386,6 +386,7 @@
         const head = group([0, 1.42 * s, 0], body);
         add(new THREE.SphereGeometry(0.17 * s, 20, 14), skin, [0, 0.14 * s, 0], { parent: head, scale: [1, 1.08, 1] });
         add(new THREE.SphereGeometry(0.035 * s, 8, 6), skin, [0, 0.12 * s, 0.17 * s], { parent: head });   // nose
+        for (const x of [-1, 1]) add(new THREE.SphereGeometry(0.028 * s, 8, 6), dark, [x * 0.065 * s, 0.18 * s, 0.15 * s], { parent: head, cast: false });   // eyes
         const hat = group([0, 0.27 * s, 0], head);
         if (o.hat) { add(new THREE.CylinderGeometry(0.3 * s, 0.3 * s, 0.025 * s, 20), paint({ a: o.hat[0], b: o.hat[1], size: 0.35, at: 'face', moving: true }), [0, 0, 0], { parent: hat }); add(new THREE.CylinderGeometry(0.14 * s, 0.16 * s, 0.15 * s, 16), paint({ a: o.hat[0], b: o.hat[1], size: 0.35, at: 'face', moving: true }), [0, 0.08 * s, 0], { parent: hat }); }
         else add(new THREE.SphereGeometry(0.18 * s, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), dark, [0, -0.1 * s, -0.02 * s], { parent: hat });   // hair
@@ -430,8 +431,8 @@
 
       // ---- camera: one continuous shot at walking height (portrait)
       const cam = {
-        pos: K.path([[0, [1.4, 1.5, 4.8]], [2.4, [-0.6, 1.45, 3.6]], [3.6, [-1.5, 1.35, 3.1]], [5.2, [2.4, 1.5, 1.6]], [6.6, [3.0, 1.6, 0.1]], [8.4, [2.9, 1.75, 2.6]], [10.4, [3.2, 2.3, 6.6]], [12, [3.2, 2.35, 6.9]]]),
-        aim: K.path([[0, [-1.6, 1.15, -1.3]], [2.4, [0.2, 1.4, -1.6]], [3.6, [1.4, 1.75, -4.5]], [5.2, [0.5, 1.6, -0.5]], [6.6, [0.4, 1.6, -0.5]], [8.4, [0.0, 1.45, -0.7]], [10.4, [-0.9, 1.25, -1.2]], [12, [-0.9, 1.25, -1.25]]]),
+        pos: K.path([[0, [1.4, 1.5, 4.8]], [2.4, [-0.6, 1.45, 3.6]], [3.6, [-1.5, 1.35, 3.1]], [5.2, [-1.4, 1.45, 0.6]], [6.6, [-1.5, 1.5, -2.7]], [8.4, [1.0, 1.8, 3.0]], [10.4, [3.2, 2.3, 6.6]], [12, [3.2, 2.35, 6.9]]]),
+        aim: K.path([[0, [-1.6, 1.15, -1.3]], [2.4, [0.2, 1.4, -1.6]], [3.6, [1.4, 1.75, -4.5]], [5.2, [0.4, 1.6, 0.0]], [6.6, [0.9, 1.6, -0.5]], [8.4, [-0.2, 1.4, -0.6]], [10.4, [-0.9, 1.25, -1.2]], [12, [-0.9, 1.25, -1.25]]]),
       };
 
       return {
