@@ -1,0 +1,105 @@
+{
+ "duration": 43.57,
+ "lines": [
+  {
+   "i": 1,
+   "file": "postit_01.wav",
+   "place": 0.041,
+   "speech": [
+    0.25,
+    4.184
+   ],
+   "show": "¿Sabías que las notas adhesivas nacieron de un pegamento que salió mal?"
+  },
+  {
+   "i": 2,
+   "file": "postit_02.wav",
+   "place": 4.527,
+   "speech": [
+    4.734,
+    10.573
+   ],
+   "show": "En 1968, un químico de 3M intentaba crear un pegamento súper fuerte."
+  },
+  {
+   "i": 3,
+   "file": "postit_03.wav",
+   "place": 10.899,
+   "speech": [
+    11.123,
+    14.965
+   ],
+   "show": "Pero le salió uno flojísimo: pegaba… y se despegaba sin dejar marca."
+  },
+  {
+   "i": 4,
+   "file": "postit_04.wav",
+   "place": 15.305,
+   "speech": [
+    15.515,
+    18.002
+   ],
+   "show": "Durante años, nadie supo para qué servía."
+  },
+  {
+   "i": 5,
+   "file": "postit_05.wav",
+   "place": 18.347,
+   "speech": [
+    18.552,
+    22.871
+   ],
+   "show": "Hasta que un compañero suyo, que cantaba en el coro de su iglesia, tuvo un problema:"
+  },
+  {
+   "i": 6,
+   "file": "postit_06.wav",
+   "place": 22.814,
+   "speech": [
+    23.021,
+    26.517
+   ],
+   "show": "los papelitos que marcaban las canciones se le caían del libro."
+  },
+  {
+   "i": 7,
+   "file": "postit_07.wav",
+   "place": 26.86,
+   "speech": [
+    27.067,
+    30.532
+   ],
+   "show": "Les puso un poco de ese pegamento… y se quedaban en su sitio."
+  },
+  {
+   "i": 8,
+   "file": "postit_08.wav",
+   "place": 30.875,
+   "speech": [
+    31.082,
+    35.223
+   ],
+   "show": "En 1980 empezaron a venderse en todo Estados Unidos."
+  },
+  {
+   "i": 9,
+   "file": "postit_09.wav",
+   "place": 35.567,
+   "speech": [
+    35.773,
+    38.543
+   ],
+   "show": "Hoy están en casi todas las oficinas del mundo."
+  },
+  {
+   "i": 10,
+   "file": "postit_10.wav",
+   "place": 38.884,
+   "speech": [
+    39.093,
+    41.969
+   ],
+   "show": "Síguenos para más cosas de cada día que no sabías."
+  }
+ ]
+}
