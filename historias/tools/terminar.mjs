@@ -5,7 +5,7 @@
 // En un ordenador con tarjeta gráfica: GPU=1 node tools/terminar.mjs  (abre una ventana de Chromium; no la cierres)
 import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const STORIES = { lego: { page: 'lego.html', vo: 'voz/lego.json' }, zapatillas: { page: 'zapatillas.html', vo: 'voz/zapatillas.json' }, burbujas: { page: 'burbujas.html', vo: 'voz/burbujas.json' } };
+const STORIES = { lego: { page: 'lego.html', vo: 'voz/lego.json' }, zapatillas: { page: 'zapatillas.html', vo: 'voz/zapatillas.json' }, burbujas: { page: 'burbujas.html', vo: 'voz/burbujas.json' }, postit: { page: 'postit.html', vo: 'voz/postit.json' } };
 const only = process.argv[2]; const CH = 150, FPS = 30, SAMPLES = process.env.SAMPLES || '6';
 const run = (cmd, args, env = {}) => { const r = spawnSync(cmd, args, { cwd: ROOT, stdio: 'inherit', env: { ...process.env, ...env } }); if (r.status !== 0) throw new Error(`${cmd} ${args.join(' ')} falló`); };
 for (const [id, s] of Object.entries(STORIES)) {
