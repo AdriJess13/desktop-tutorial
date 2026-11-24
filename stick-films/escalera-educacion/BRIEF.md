@@ -7,7 +7,7 @@ Tienes quince años... y una decisión. / Tu amigo deja la escuela. Hoy ya gana 
 ElevenLabs `eleven_v4`, voz Brian (`nPczCjzI2devNBz1zQrb`), toma A (28,9 s), entra en el fotograma 15.
 
 ## Sonido
-Música y efectos sintetizados localmente (la clave de ElevenLabs solo tiene permiso de texto a voz): `music_hope`, `amb_city_night` (0,45), efectos sfx_book / sfx_coin / sfx_cash / sfx_heart_chime / sfx_reveal_hit / sfx_whoosh. Mezcla final −16 LUFS.
+v2: efectos de ElevenLabs (moneda, billetes, campanita, golpe, whoosh); golpe de libro y música sintetizados localmente (la API de música requiere plan de pago): `music_hope`, `amb_city_night` (0,45), efectos sfx_book / sfx_coin / sfx_cash / sfx_heart_chime / sfx_reveal_hit / sfx_whoosh. Mezcla final −16 LUFS.
 
 ## Cómo se actúa el dato
 - Cada año de estudio = un libro que se convierte en escalón; cada escalón trae una moneda.
