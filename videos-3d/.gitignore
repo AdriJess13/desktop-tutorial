@@ -7,3 +7,5 @@ out/storyboard/stage/
 out/mp4/*.log
 out/mp4/*.wav
 out/mp4/*.video.mp4
+out/mp4/*.frames/
+out/mp4/*.done

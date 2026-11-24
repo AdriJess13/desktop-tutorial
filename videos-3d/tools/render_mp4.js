@@ -38,17 +38,19 @@ const FPS = 30;
   hdr.writeUInt32LE(48000, 24); hdr.writeUInt32LE(48000 * 8, 28); hdr.writeUInt16LE(8, 32); hdr.writeUInt16LE(32, 34); hdr.write('data', 36); hdr.writeUInt32LE(pcm.length, 40);
   fs.writeFileSync(tmp + '.wav', Buffer.concat([hdr, pcm]));
 
-  // picture
-  const n = Math.round(D * FPS);
-  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-    '-vf', 'scale=1080:1920:flags=lanczos', '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', tmp + '.video.mp4'], { stdio: ['pipe', 'inherit', 'inherit'] });
-  const t0 = Date.now();
+  // picture: every frame is kept on disk as a JPEG, so a render that is cut off resumes where it stopped
+  const n = Math.round(D * FPS), dir = tmp + '.frames';
+  fs.mkdirSync(dir, { recursive: true });
+  const t0 = Date.now(); let made = 0;
   for (let i = 0; i < n; i++) {
+    const f = path.join(dir, String(i).padStart(5, '0') + '.jpg');
+    if (fs.existsSync(f) && fs.statSync(f).size > 1000) continue;
     const url = await p.evaluate((t) => { window.seek(t); return document.getElementById('c').toDataURL('image/jpeg', 0.95); }, i / FPS);
-    if (!ff.stdin.write(Buffer.from(url.split(',')[1], 'base64'))) await new Promise((r) => ff.stdin.once('drain', r));
-    if (i % 15 === 0) console.log(`${style} ${i}/${n} ${((Date.now() - t0) / 1000 / (i + 1)).toFixed(1)}s/frame`);
+    fs.writeFileSync(f + '.part', Buffer.from(url.split(',')[1], 'base64')); fs.renameSync(f + '.part', f); made++;
+    if (i % 15 === 0) console.log(`${style} ${i}/${n} ${((Date.now() - t0) / 1000 / made).toFixed(1)}s/frame`);
   }
-  ff.stdin.end(); await new Promise((r) => ff.on('close', r));
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(dir, '%05d.jpg'),
+    '-vf', 'scale=1080:1920:flags=lanczos', '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-pix_fmt', 'yuv420p', tmp + '.video.mp4']);
   await b.close();
 
   // mux, with the sound brought to about -15 LUFS
@@ -58,6 +60,6 @@ const FPS = 30;
       '[2:a]aresample=48000,pan=stereo|c0=c0|c1=c0,loudnorm=I=-16:TP=-2[v];[1:a]volume=-5dB[f];[v][f]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-15:TP=-1.5:LRA=11,alimiter=limit=0.89:level=false[a]',
       '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out]);
   } else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp + '.video.mp4', '-i', tmp + '.wav', '-af', 'loudnorm=I=-15:TP=-1:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out]);
-  fs.unlinkSync(tmp + '.video.mp4'); fs.unlinkSync(tmp + '.wav');
+  fs.unlinkSync(tmp + '.video.mp4'); fs.unlinkSync(tmp + '.wav'); fs.rmSync(dir, { recursive: true, force: true });
   console.log('done', out);
 })();
