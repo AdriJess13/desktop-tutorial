@@ -1,0 +1,18 @@
+# Levanta la mano — atreverse a preguntar en clase (16:9, español)
+
+## Guion
+Estás en clase. El profe explica... y tú no entiendes nada. / Quieres preguntar. Pero... ¿y si se ríen? / Miras alrededor. Todos parecen entenderlo. / Te quedas callado... otra vez. / Hoy, respiras... y levantas la mano. / Haces la pregunta. / Silencio... / Y entonces, otra mano se levanta. Y otra. Y otra. / Nadie lo entendía. Solo faltaba alguien valiente. / Entonces... ¿qué pregunta te estás guardando?
+
+## Voz y sonido
+ElevenLabs `eleven_v4`, voz Brian (`nPczCjzI2devNBz1zQrb`), toma A (32,4 s). Efectos de ElevenLabs: tiza, risitas (en la burbuja de pensamiento), respiración, mano que se levanta, reloj, campanita, whoosh. Música `music_hope` (sintetizada), ambiente `amb_room_tone`. Mezcla −16 LUFS.
+
+## Cómo se actúa
+- La profe (cárdigan morado, gafas) llena la pizarra de garabatos; tú sudas.
+- Tu mano casi sube y baja; una burbuja muestra a la clase riéndose (lo que imaginas).
+- Miras alrededor: todos asienten. Te hundes en la silla y la luz baja.
+- Respiras, levantas la mano y la luz de la ventana te encuentra. Silencio con el reloj.
+- Otras manos suben una a una. La profe borra los garabatos y lo dibuja simple (círculo → flecha → rombo).
+- Al final levantas la mano hacia el espectador. Sin texto en escena.
+
+## Datos
+Historia sin estadísticas: no hay cifras que verificar.
