@@ -25,10 +25,11 @@ const FPS = 30;
   const failed = await p.evaluate(() => window.failed);
   if (failed) { console.log('FAILED', failed); process.exit(1); }
   const D = await p.evaluate(() => window.DURATION);
+  const voice = await p.evaluate(() => window.STYLE.voice || null);   // a film with a voiceover: { file, lines }
 
   // sound: the score rendered offline, written as 32-bit float WAV
   const snd = await p.evaluate(async (D) => {
-    const r = await SOUND.renderOffline((k) => window.STYLE.sound(k), D, 48000, { voiceover: false });
+    const r = await SOUND.renderOffline((k) => window.STYLE.sound(k), D, 48000, { voiceover: !!window.STYLE.voice });
     let s = ''; const u8 = new Uint8Array(r.inter.buffer); for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
     return btoa(s);
   }, D);
@@ -51,7 +52,12 @@ const FPS = 30;
   await b.close();
 
   // mux, with the sound brought to about -15 LUFS
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp + '.video.mp4', '-i', tmp + '.wav', '-af', 'loudnorm=I=-15:TP=-1:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out]);
+  if (voice) {
+    // the voice on top (levelled on its own), the effects score under it, then the whole mix to about -15 LUFS
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp + '.video.mp4', '-i', tmp + '.wav', '-i', path.join(ROOT, voice.file), '-filter_complex',
+      '[2:a]aresample=48000,pan=stereo|c0=c0|c1=c0,loudnorm=I=-16:TP=-2[v];[1:a]volume=-5dB[f];[v][f]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-15:TP=-1.5:LRA=11,alimiter=limit=0.89:level=false[a]',
+      '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out]);
+  } else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp + '.video.mp4', '-i', tmp + '.wav', '-af', 'loudnorm=I=-15:TP=-1:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out]);
   fs.unlinkSync(tmp + '.video.mp4'); fs.unlinkSync(tmp + '.wav');
   console.log('done', out);
 })();
