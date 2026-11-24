@@ -11,9 +11,23 @@ const load = (src) => new Promise((ok, no) => { const s = document.createElement
 try {
   for (const f of ['lib/stage.js', 'lib/sound.js', 'lib/strokefont.js', 'lib/text3d.js']) await load(f).catch(() => null);
   await load('styles/' + q.get('style') + '.js');
+  // a long voiced version (styles/<base>-voz.js) only sets window.VOZWRAP: load its film and slow it down stretch by
+  // stretch along the warp keys [video time, film time], sound included
+  const W = window.VOZWRAP;
+  if (W) await load('styles/' + W.base + '.js');
   const style = STYLES[STYLES.length - 1];
   await document.fonts.load('600 100px "Fredoka"'); await document.fonts.load('700 100px "Fredoka"');
   const S = await K.run(document.getElementById('c'), style, { samples: +q.get('samples') || 4, width: +q.get('w') || 1080, height: +q.get('h') || 1920 });
-  window.seek = (t) => S.seek(t); window.DURATION = style.duration; window.STYLE = style; window.ready = true;
+  let warp = (t) => t, wrapped = style;
+  if (W) {
+    const lin = (keys, a, b) => (x) => { if (x <= keys[0][a]) return keys[0][b]; for (let i = 1; i < keys.length; i++) if (x <= keys[i][a]) { const [p, q2] = [keys[i - 1], keys[i]]; return p[b] + (q2[b] - p[b]) * (x - p[a]) / (q2[a] - p[a]); } return keys[keys.length - 1][b]; };
+    warp = lin(W.warp, 0, 1); const back = lin(W.warp, 1, 0);
+    const proxy = (k) => Object.assign({}, k, {
+      play: (n, t, o) => k.play(n, back(t), o), tone: (t, p) => k.tone(back(t), p), noise: (t, p) => k.noise(back(t), p),
+      bed: (n, a, b, p) => k.bed(n, back(a), back(b), p), music: (n, a, b, p) => k.music(n, back(a), back(b), p),
+    });
+    wrapped = Object.assign({}, style, { duration: W.duration, voice: W.voice, sound: (k) => style.sound(proxy(k)) });
+  }
+  window.seek = (t) => S.seek(warp(t)); window.DURATION = wrapped.duration; window.STYLE = wrapped; window.ready = true;
 } catch (e) { window.failed = String(e && e.stack || e); }
 </script></body></html>
