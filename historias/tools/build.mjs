@@ -6,6 +6,7 @@ const esc = (s) => s.replace(/<\/script/gi, '<\\/script');
 const STORIES = [
   { id: 'lego', title: 'Las piezas perdidas en el mar', file: 'estilo/lego.js', key: 'VO_LEGO' },
   { id: 'zapatillas', title: 'Las zapatillas perdidas', file: 'estilo/zapatillas.js', key: 'VO_ZAP' },
+  { id: 'burbujas', title: 'El plástico de burbujas', file: 'estilo/burbujas.js', key: 'VO_BURBUJAS' },
 ];
 const only = process.argv[2];
 for (const st of STORIES) {

@@ -1,4 +1,4 @@
-# Terminar los dos Shorts en tu ordenador
+# Terminar los Shorts en tu ordenador (LEGO, zapatillas y burbujas)
 
 Ya está hecho: el audio de los dos vídeos (voz + música) y los primeros trozos de imagen
 (LEGO 0–20 s, zapatillas 0–5 s) en `render/`. Falta renderizar el resto de la imagen.
@@ -13,7 +13,7 @@ y dile: **«Termina los Shorts siguiendo historias/TERMINAR-EN-EL-ORDENADOR.md»
    ```
    npm i playwright
    npx playwright install chromium
-   GPU=1 node tools/terminar.mjs
+   GPU=1 node tools/terminar.mjs   (o solo uno: node tools/terminar.mjs burbujas)
    ```
    (En Windows PowerShell: `$env:GPU=1; node tools/terminar.mjs`.) Se abre una ventana de Chromium: no la cierres.
 3. Salen `lego-short.mp4` y `zapatillas-short.mp4` en `historias/`.

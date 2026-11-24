@@ -1,26 +1,128 @@
 {
   "lego": [
-    {"show": "En 1997 cayeron al mar casi 5 millones de piezas de LEGO.", "say": "En mil novecientos noventa y siete, cayeron al mar casi cinco millones de piezas de Lego."},
-    {"show": "Pasó el 13 de febrero, frente a la costa de Inglaterra.", "say": "Pasó el trece de febrero, frente a la costa de Inglaterra."},
-    {"show": "Una ola gigante golpeó al carguero Tokio Express…", "say": "Una ola gigante golpeó al carguero Tokio Express..."},
-    {"show": "…y lanzó 62 contenedores al agua.", "say": "y lanzó sesenta y dos contenedores al agua."},
-    {"show": "Uno de ellos llevaba exactamente 4.756.940 piezas de LEGO.", "say": "Uno de ellos llevaba exactamente cuatro millones setecientas cincuenta y seis mil novecientas cuarenta piezas de Lego."},
-    {"show": "Y muchas eran del mar: pulpos, algas, aletas de buceo… ¡y dragones!", "say": "Y muchas eran del mar: pulpos, algas, aletas de buceo... ¡y dragones!"},
-    {"show": "Más de 3 millones flotaban, y el océano las fue repartiendo.", "say": "Más de tres millones flotaban, y el océano las fue repartiendo."},
-    {"show": "Hoy, más de 25 años después, siguen apareciendo en playas de medio mundo.", "say": "Hoy, más de veinticinco años después, siguen apareciendo en playas de medio mundo."},
-    {"show": "¿Te imaginas encontrar un dragón en la arena?", "say": "¿Te imaginas encontrar un dragón en la arena?"},
-    {"show": "Síguenos para más historias reales.", "say": "Síguenos para más historias reales."}
+    {
+      "show": "En 1997 cayeron al mar casi 5 millones de piezas de LEGO.",
+      "say": "En mil novecientos noventa y siete, cayeron al mar casi cinco millones de piezas de Lego."
+    },
+    {
+      "show": "Pasó el 13 de febrero, frente a la costa de Inglaterra.",
+      "say": "Pasó el trece de febrero, frente a la costa de Inglaterra."
+    },
+    {
+      "show": "Una ola gigante golpeó al carguero Tokio Express…",
+      "say": "Una ola gigante golpeó al carguero Tokio Express..."
+    },
+    {
+      "show": "…y lanzó 62 contenedores al agua.",
+      "say": "y lanzó sesenta y dos contenedores al agua."
+    },
+    {
+      "show": "Uno de ellos llevaba exactamente 4.756.940 piezas de LEGO.",
+      "say": "Uno de ellos llevaba exactamente cuatro millones setecientas cincuenta y seis mil novecientas cuarenta piezas de Lego."
+    },
+    {
+      "show": "Y muchas eran del mar: pulpos, algas, aletas de buceo… ¡y dragones!",
+      "say": "Y muchas eran del mar: pulpos, algas, aletas de buceo... ¡y dragones!"
+    },
+    {
+      "show": "Más de 3 millones flotaban, y el océano las fue repartiendo.",
+      "say": "Más de tres millones flotaban, y el océano las fue repartiendo."
+    },
+    {
+      "show": "Hoy, más de 25 años después, siguen apareciendo en playas de medio mundo.",
+      "say": "Hoy, más de veinticinco años después, siguen apareciendo en playas de medio mundo."
+    },
+    {
+      "show": "¿Te imaginas encontrar un dragón en la arena?",
+      "say": "¿Te imaginas encontrar un dragón en la arena?"
+    },
+    {
+      "show": "Síguenos para más historias reales.",
+      "say": "Síguenos para más historias reales."
+    }
   ],
   "zapatillas": [
-    {"show": "En 1990, unas 60.000 zapatillas Nike cayeron al océano.", "say": "En mil novecientos noventa, unas sesenta mil zapatillas Nike cayeron al océano."},
-    {"show": "Una tormenta al sur de Alaska sacudió al carguero Hansa Carrier…", "say": "Una tormenta al sur de Alaska sacudió al carguero Hansa Carrier..."},
-    {"show": "…y 21 contenedores cayeron al agua.", "say": "y veintiún contenedores cayeron al agua."},
-    {"show": "Cinco se abrieron, y miles de zapatillas empezaron a flotar.", "say": "Cinco se abrieron, y miles de zapatillas empezaron a flotar."},
-    {"show": "Seis meses después, empezaron a llegar a las playas de Estados Unidos.", "say": "Seis meses después, empezaron a llegar a las playas de Estados Unidos."},
-    {"show": "La gente las recogía, las lavaba… ¡y se las ponía!", "say": "La gente las recogía, las lavaba... ¡y se las ponía!"},
-    {"show": "Hasta hacían quedadas para juntar las parejas.", "say": "Hasta hacían quedadas para juntar las parejas."},
-    {"show": "Y un oceanógrafo las usó para estudiar las corrientes del océano.", "say": "Y un oceanógrafo las usó para estudiar las corrientes del océano."},
-    {"show": "Unas zapatillas perdidas acabaron ayudando a la ciencia.", "say": "Unas zapatillas perdidas acabaron ayudando a la ciencia."},
-    {"show": "Síguenos para más historias reales.", "say": "Síguenos para más historias reales."}
+    {
+      "show": "En 1990, unas 60.000 zapatillas Nike cayeron al océano.",
+      "say": "En mil novecientos noventa, unas sesenta mil zapatillas Nike cayeron al océano."
+    },
+    {
+      "show": "Una tormenta al sur de Alaska sacudió al carguero Hansa Carrier…",
+      "say": "Una tormenta al sur de Alaska sacudió al carguero Hansa Carrier..."
+    },
+    {
+      "show": "…y 21 contenedores cayeron al agua.",
+      "say": "y veintiún contenedores cayeron al agua."
+    },
+    {
+      "show": "Cinco se abrieron, y miles de zapatillas empezaron a flotar.",
+      "say": "Cinco se abrieron, y miles de zapatillas empezaron a flotar."
+    },
+    {
+      "show": "Seis meses después, empezaron a llegar a las playas de Estados Unidos.",
+      "say": "Seis meses después, empezaron a llegar a las playas de Estados Unidos."
+    },
+    {
+      "show": "La gente las recogía, las lavaba… ¡y se las ponía!",
+      "say": "La gente las recogía, las lavaba... ¡y se las ponía!"
+    },
+    {
+      "show": "Hasta hacían quedadas para juntar las parejas.",
+      "say": "Hasta hacían quedadas para juntar las parejas."
+    },
+    {
+      "show": "Y un oceanógrafo las usó para estudiar las corrientes del océano.",
+      "say": "Y un oceanógrafo las usó para estudiar las corrientes del océano."
+    },
+    {
+      "show": "Unas zapatillas perdidas acabaron ayudando a la ciencia.",
+      "say": "Unas zapatillas perdidas acabaron ayudando a la ciencia."
+    },
+    {
+      "show": "Síguenos para más historias reales.",
+      "say": "Síguenos para más historias reales."
+    }
+  ],
+  "burbujas": [
+    {
+      "show": "¿Sabías que el plástico de burbujas no se inventó para embalar?",
+      "say": "¿Sabías que el plástico de burbujas no se inventó para embalar?"
+    },
+    {
+      "show": "En 1957, dos ingenieros querían inventar un papel pintado moderno.",
+      "say": "En mil novecientos cincuenta y siete, dos ingenieros querían inventar un papel pintado moderno."
+    },
+    {
+      "show": "Pegaron dos cortinas de ducha… con burbujas de aire dentro.",
+      "say": "Pegaron dos cortinas de ducha... con burbujas de aire dentro."
+    },
+    {
+      "show": "Pero nadie quería burbujas en sus paredes.",
+      "say": "Pero nadie quería burbujas en sus paredes."
+    },
+    {
+      "show": "Probaron a venderlo para aislar invernaderos…",
+      "say": "Probaron a venderlo para aislar invernaderos..."
+    },
+    {
+      "show": "…y tampoco funcionó.",
+      "say": "y tampoco funcionó."
+    },
+    {
+      "show": "Hasta que vieron que era perfecto para proteger cosas frágiles.",
+      "say": "Hasta que vieron que era perfecto para proteger cosas frágiles."
+    },
+    {
+      "show": "Uno de sus primeros clientes fue IBM, para enviar sus ordenadores.",
+      "say": "Uno de sus primeros clientes fue I B M, para enviar sus ordenadores."
+    },
+    {
+      "show": "Un invento fallido que hoy está en todo el mundo.",
+      "say": "Un invento fallido que hoy está en todo el mundo."
+    },
+    {
+      "show": "Síguenos para más cosas de cada día que no sabías.",
+      "say": "Síguenos para más cosas de cada día que no sabías."
+    }
   ]
 }

@@ -1,0 +1,105 @@
+{
+ "duration": 38.09,
+ "lines": [
+  {
+   "i": 1,
+   "file": "burbujas_01.wav",
+   "place": 0.042,
+   "speech": [
+    0.25,
+    3.566
+   ],
+   "show": "¿Sabías que el plástico de burbujas no se inventó para embalar?"
+  },
+  {
+   "i": 2,
+   "file": "burbujas_02.wav",
+   "place": 3.911,
+   "speech": [
+    4.116,
+    9.511
+   ],
+   "show": "En 1957, dos ingenieros querían inventar un papel pintado moderno."
+  },
+  {
+   "i": 3,
+   "file": "burbujas_03.wav",
+   "place": 9.848,
+   "speech": [
+    10.061,
+    13.434
+   ],
+   "show": "Pegaron dos cortinas de ducha… con burbujas de aire dentro."
+  },
+  {
+   "i": 4,
+   "file": "burbujas_04.wav",
+   "place": 13.766,
+   "speech": [
+    13.984,
+    16.399
+   ],
+   "show": "Pero nadie quería burbujas en sus paredes."
+  },
+  {
+   "i": 5,
+   "file": "burbujas_05.wav",
+   "place": 16.731,
+   "speech": [
+    16.949,
+    19.588
+   ],
+   "show": "Probaron a venderlo para aislar invernaderos…"
+  },
+  {
+   "i": 6,
+   "file": "burbujas_06.wav",
+   "place": 19.558,
+   "speech": [
+    19.738,
+    21.028
+   ],
+   "show": "…y tampoco funcionó."
+  },
+  {
+   "i": 7,
+   "file": "burbujas_07.wav",
+   "place": 21.373,
+   "speech": [
+    21.578,
+    25.131
+   ],
+   "show": "Hasta que vieron que era perfecto para proteger cosas frágiles."
+  },
+  {
+   "i": 8,
+   "file": "burbujas_08.wav",
+   "place": 25.476,
+   "speech": [
+    25.681,
+    29.375
+   ],
+   "show": "Uno de sus primeros clientes fue IBM, para enviar sus ordenadores."
+  },
+  {
+   "i": 9,
+   "file": "burbujas_09.wav",
+   "place": 29.719,
+   "speech": [
+    29.925,
+    32.494
+   ],
+   "show": "Un invento fallido que hoy está en todo el mundo."
+  },
+  {
+   "i": 10,
+   "file": "burbujas_10.wav",
+   "place": 32.836,
+   "speech": [
+    33.044,
+    35.936
+   ],
+   "show": "Síguenos para más cosas de cada día que no sabías."
+  }
+ ]
+}
