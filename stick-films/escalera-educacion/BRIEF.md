@@ -20,3 +20,6 @@ Psacharopoulos, G. y Patrinos, H. A. (2018). *Returns to Investment in Education
 
 ## Fotogramas clave
 años 41 · decisión 80 · escuela 140 · Hoy 169 · dinero 193 · bolsillos 277 · perdiendo 349 · Pero 382 · escalón 437 · promedio 471 · sube 526 · sueldo 538 · nueve 580 · Año tras año 627–646 · crece 685 · aprendes 721 · nadie 753 · quitar 773 · Entonces 806 · escalón 843 · hoy 869 · fin de voz 881 · total 981.
+
+## Versión con voz gratuita (`escalera-educacion_voz-alex.mp4`)
+Narración: Kokoro `em_alex` (kokoro-onnx v1.0, licencia Apache 2.0, gratis y con uso comercial), generada frase por frase con pausas de 0,5 s tras "..." y 0,6 s tras cada punto. Tiempos de palabra estimados por longitud dentro de cada frase. Las escenas se reajustan a la nueva narración con `warp.ts` (los planos siguen escritos en los tiempos de la toma de ElevenLabs, guardada en `words_elevenlabs.ts`). Los efectos de sonido siguen siendo los mismos.

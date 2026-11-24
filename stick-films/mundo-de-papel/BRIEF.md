@@ -17,3 +17,6 @@ ElevenLabs `eleven_v4`, voz Brian (`nPczCjzI2devNBz1zQrb`), toma A (31,8 s). Efe
 ## Fuente
 Anderson, R. C., Wilson, P. T. y Fielding, L. G. (1988). *Growth in reading and how children spend their time outside of school*. Reading Research Quarterly, 23(3), 285–303. 155 niños de quinto grado registraron su tiempo fuera de la escuela.
 Nota de verificación: no se pudo abrir el original desde este entorno, y las reproducciones de su tabla difieren en las cifras exactas por percentil. El guion usa solo lo que coincide en todas: 155 niños; los que más leían leían millones de palabras al año; cerca de uno de cada cinco leía libros menos de un minuto al día. Conviene revisar el artículo original antes de publicar.
+
+## Versión con voz gratuita (`mundo-de-papel_voz-alex.mp4`)
+Narración: Kokoro `em_alex` (kokoro-onnx v1.0, licencia Apache 2.0, gratis y con uso comercial), generada frase por frase con pausas de 0,5 s tras "..." y 0,6 s tras cada punto. Tiempos de palabra estimados por longitud dentro de cada frase. Las escenas se reajustan a la nueva narración con `warp.ts` (los planos siguen escritos en los tiempos de la toma de ElevenLabs, guardada en `words_elevenlabs.ts`). Los efectos de sonido siguen siendo los mismos.

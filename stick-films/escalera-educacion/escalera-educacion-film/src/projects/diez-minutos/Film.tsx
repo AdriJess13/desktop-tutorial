@@ -1,7 +1,8 @@
 import React from "react";
 import { AbsoluteFill, staticFile, useCurrentFrame } from "remotion";
 import { Captions, eio, eout, Figure, FigureProps, Glint, INK, keys, lerp, mix, pop, ramp, rnd, ShotDef, Shots, Sfx, Soundtrack, VH, VW, blinkAt, clamp01 } from "./kit";
-import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { CHUNKS, VOICE_END, WORDS, OLD_VOICE_END } from "./words";
+import { unwarp, warp } from "./warp";
 
 // "Diez minutos" (16:9, Spanish): the phone or the notebook, acted out. Same cast: you (teal + tuft).
 // Ten free minutes; the phone buzzes; videos scroll in your face's blue glow; the wall clock spins, the window goes dark: an hour gone.
@@ -14,7 +15,8 @@ import { CHUNKS, VOICE_END, WORDS } from "./words";
 // "Mañana" f317 · "Pero" f375 · "boca abajo" f425–433 · "cuaderno" f473 · "Solo diez minutos" f505–524 · "cuesta" f574 ·
 // "Mucho" f601 · "diez minutos al día" f634–661 · "sesenta horas" f704–718 · "año" f731 · "Sesenta horas" f757 · "sabes hacer" f812–821 ·
 // "Entonces" f854 · "diez minutos" f913–917 · voice ends f941.
-export const FILM_FRAMES = VOICE_END + 100; // 1041
+export const FILM_FRAMES = OLD_VOICE_END + 100; // shot time (the ElevenLabs timing)
+export const COMP_FRAMES = VOICE_END + 100; // composition length with the current narration
 
 const SFX: Sfx[] = [
   [88, "sfx_phone_buzz", 0.4],
@@ -328,11 +330,12 @@ const SHOTS: ShotDef[] = [
 
 export const DiezFilm: React.FC = () => {
   const f = useCurrentFrame();
-  const fade = Math.max(1 - ramp(f, 0, 9), ramp(f, FILM_FRAMES - 18, FILM_FRAMES - 1));
+  const g = warp(f);
+  const fade = Math.max(1 - ramp(f, 0, 9), ramp(f, COMP_FRAMES - 18, COMP_FRAMES - 1));
   return (
     <AbsoluteFill style={{ backgroundColor: "#1b1724" }}>
-      <Soundtrack total={FILM_FRAMES} voice={staticFile("projects/diez-minutos/narration.wav")} voiceEnd={VOICE_END}
-        music="music_hope" musicLen={FILM_FRAMES} amb="amb_room_tone" ambVol={0.5} sfx={SFX} />
+      <Soundtrack total={COMP_FRAMES} voice={staticFile("projects/diez-minutos/narration.wav")} voiceEnd={VOICE_END}
+        music="music_hope" musicLen={COMP_FRAMES} amb="amb_room_tone" ambVol={0.5} sfx={SFX.map(([a, n, v]) => [unwarp(a), n, v] as Sfx)} />
       <svg width={0} height={0} style={{ position: "absolute" }}>
         <defs>
           <linearGradient id="dayCone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#dbe8ff" stopOpacity="0.35" /><stop offset="1" stopColor="#dbe8ff" stopOpacity="0.04" /></linearGradient>
@@ -342,7 +345,7 @@ export const DiezFilm: React.FC = () => {
           <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.55" stopColor="#05070d" stopOpacity="0" /><stop offset="1" stopColor="#05070d" stopOpacity="0.6" /></radialGradient>
         </defs>
       </svg>
-      <Shots f={f} shots={SHOTS} />
+      <Shots f={g} shots={SHOTS} />
       <svg width={VW} height={VH} style={{ position: "absolute", inset: 0 }}><rect width={VW} height={VH} fill="url(#vig)" /></svg>
       <Captions f={f} words={WORDS} chunks={CHUNKS} />
       <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />

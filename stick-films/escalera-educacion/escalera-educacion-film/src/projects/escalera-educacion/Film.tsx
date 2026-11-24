@@ -1,7 +1,8 @@
 import React from "react";
 import { AbsoluteFill, staticFile, useCurrentFrame } from "remotion";
 import { Captions, CAPTION_FONT, eio, eout, Figure, FigureProps, Glint, INK, keys, lerp, mix, pop, ramp, rnd, ShotDef, Shots, Sfx, Soundtrack, VH, VW, blinkAt, clamp01 } from "./kit";
-import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { CHUNKS, VOICE_END, WORDS, OLD_VOICE_END } from "./words";
+import { unwarp, warp } from "./warp";
 
 // "La escalera" (16:9, Spanish): la importancia de la educación, acted out.
 // You (teal hoodie + backpack) and your friend (orange jacket + bun). The friend leaves school and counts bills on flat ground;
@@ -15,7 +16,8 @@ import { CHUNKS, VOICE_END, WORDS } from "./words";
 // "escalón" f437 · "promedio" f471 · "cada año extra" f497–514 · "sube" f526 · "sueldo" f538 · "nueve" f580 ·
 // "Año tras año" f627–646 · "escalera" f670 · "crece" f685 · "aprendes" f721 · "nadie" f753 · "quitar" f773 ·
 // "Entonces" f806 · "qué escalón" f837–843 · "subir" f860 · "hoy" f869 · voice ends f881.
-export const FILM_FRAMES = VOICE_END + 100; // 981
+export const FILM_FRAMES = OLD_VOICE_END + 100; // shot time (the ElevenLabs timing)
+export const COMP_FRAMES = VOICE_END + 100; // composition length with the current narration
 
 const SFX: Sfx[] = [
   [74, "sfx_whoosh", 0.18],
@@ -394,9 +396,10 @@ const SHOTS: ShotDef[] = [
         <You x={hx} y={hy + 300 - 3 * BH * s} s={s} facing={1} blink={blinkAt(F, 1)} pack={!grabbed}
           mood={F < 762 ? "happy" : F < 784 ? "surprised" : "happy"} look={F > 750 ? [12, -2] : [6, -10]}
           armR={F > 784 ? keys(F, [[784, 10], [792, 150]]) : 10} elbowR={F > 784 ? keys(F, [[784, 0], [792, 40]]) : 0} />
+        {grabbed && <Backpack x={tx} y={hy + 300 - 3 * BH * s} s={s} facing={-1} />}
         <Figure x={tx} y={hy + 300 - 3 * BH * s} s={s} facing={-1} coat={THIEF} hair="none" mood={F < 778 ? "sly" : "surprised"} blink={blinkAt(F, 5)}
           walk={(F > 742 && F < 760) || F > 786 ? F * 0.45 : 0} armR={reach} elbowR={-10}
-          holdR={grabbed ? <g transform="translate(40 30) scale(0.9)"><Backpack x={0} y={300} s={1} facing={-1} /></g> : undefined} />
+          />
         <Glint x={hx + 80} y={hy + 300 - 3 * BH * s - 560} t={ramp(F, 774, 792)} r={50} />
       </g>
     );
@@ -422,11 +425,12 @@ const SHOTS: ShotDef[] = [
 
 export const EscaleraFilm: React.FC = () => {
   const f = useCurrentFrame();
-  const fade = Math.max(1 - ramp(f, 0, 9), ramp(f, FILM_FRAMES - 18, FILM_FRAMES - 1));
+  const g = warp(f);
+  const fade = Math.max(1 - ramp(f, 0, 9), ramp(f, COMP_FRAMES - 18, COMP_FRAMES - 1));
   return (
     <AbsoluteFill style={{ backgroundColor: "#0d1226" }}>
-      <Soundtrack total={FILM_FRAMES} voice={staticFile("projects/escalera-educacion/narration.wav")} voiceEnd={VOICE_END}
-        music="music_hope" musicLen={FILM_FRAMES} amb="amb_city_night" ambVol={0.45} sfx={SFX} />
+      <Soundtrack total={COMP_FRAMES} voice={staticFile("projects/escalera-educacion/narration.wav")} voiceEnd={VOICE_END}
+        music="music_hope" musicLen={COMP_FRAMES} amb="amb_city_night" ambVol={0.45} sfx={SFX.map(([a, n, v]) => [unwarp(a), n, v] as Sfx)} />
       <svg width={0} height={0} style={{ position: "absolute" }}>
         <defs>
           <filter id="dof"><feGaussianBlur stdDeviation="7" /></filter>
@@ -442,7 +446,7 @@ export const EscaleraFilm: React.FC = () => {
           <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.55" stopColor="#05070d" stopOpacity="0" /><stop offset="1" stopColor="#05070d" stopOpacity="0.6" /></radialGradient>
         </defs>
       </svg>
-      <Shots f={f} shots={SHOTS} />
+      <Shots f={g} shots={SHOTS} />
       <svg width={VW} height={VH} style={{ position: "absolute", inset: 0 }}><rect width={VW} height={VH} fill="url(#vig)" /></svg>
       <Captions f={f} words={WORDS} chunks={CHUNKS} />
       <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />
