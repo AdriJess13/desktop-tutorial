@@ -1,0 +1,8 @@
+file '/home/user/desktop-tutorial/historias/render/burbujas/c00000.mp4'
+file '/home/user/desktop-tutorial/historias/render/burbujas/c00150.mp4'
+file '/home/user/desktop-tutorial/historias/render/burbujas/c00300.mp4'
+file '/home/user/desktop-tutorial/historias/render/burbujas/c00450.mp4'
+file '/home/user/desktop-tutorial/historias/render/burbujas/c00600.mp4'
+file '/home/user/desktop-tutorial/historias/render/burbujas/c00750.mp4'
+file '/home/user/desktop-tutorial/historias/render/burbujas/c00900.mp4'
+file '/home/user/desktop-tutorial/historias/render/burbujas/c01050.mp4'

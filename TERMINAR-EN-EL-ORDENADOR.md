@@ -1,11 +1,11 @@
 # Terminar los vídeos en tu ordenador
 
-Quedan dos vídeos por renderizar. El sonido de los dos (voz y música) ya está hecho; solo falta la imagen.
+Los dos vídeos ya están terminados. Esto solo hace falta para volver a renderizarlos (por ejemplo, con más calidad).
 
 | Vídeo | Carpeta | Qué falta | Sale |
 |---|---|---|---|
 | Ventanas del avión (vertical, 39 s) | `ventanas` | nada: ya está hecho (8 muestras) | `ventanas/ventanas-short.mp4` |
-| Plástico de burbujas (38 s) | `historias` | la segunda mitad (trozos 600 en adelante) | `historias/burbujas-short.mp4` |
+| Plástico de burbujas (38 s) | `historias` | nada: ya está hecho | `historias/burbujas-short.mp4` |
 
 ## Lo más fácil
 Abre Claude Code en tu ordenador dentro de la carpeta del repositorio, en la rama `claude/lucid-maxwell-k4gox1`, y dile:
