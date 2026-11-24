@@ -4,7 +4,7 @@ Quedan dos vídeos por renderizar. El sonido de los dos (voz y música) ya está
 
 | Vídeo | Carpeta | Qué falta | Sale |
 |---|---|---|---|
-| Ventanas del avión (vertical, 39 s) | `ventanas` | toda la imagen (o lo que no haya acabado la nube) | `ventanas/ventanas-short.mp4` |
+| Ventanas del avión (vertical, 39 s) | `ventanas` | nada: ya está hecho (8 muestras) | `ventanas/ventanas-short.mp4` |
 | Plástico de burbujas (38 s) | `historias` | la segunda mitad (trozos 600 en adelante) | `historias/burbujas-short.mp4` |
 
 ## Lo más fácil
