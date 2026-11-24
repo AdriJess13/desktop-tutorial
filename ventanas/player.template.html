@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ventanas redondas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@500&display=block">
+<style>
+  :root { --bg: #0a0c0f; --bar: #050607; --fg: #e6eef5; --muted: #8fa3b5; --accent: #ff9a22; color-scheme: dark; }
+  html, body { height: 100%; margin: 0; background: var(--bg); color: var(--fg); font: 500 14px/1 "Space Grotesk", system-ui, sans-serif; }
+  body { display: flex; flex-direction: column; overflow: hidden; }
+  #stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 12px max(12px, env(safe-area-inset-right, 0px)) 8px max(12px, env(safe-area-inset-left, 0px)); }
+  canvas { display: block; aspect-ratio: /*@@W@@*/ / /*@@H@@*/; max-width: 100%; max-height: 100%; width: auto; height: auto; background: #050607; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35); }
+  #bar { display: flex; align-items: center; gap: 14px; padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: var(--bar); }
+  button { appearance: none; border: 1px solid #36434b; background: transparent; color: var(--fg); font: inherit; letter-spacing: 0.06em; text-transform: uppercase; padding: 8px 12px; border-radius: 6px; cursor: pointer; min-width: 44px; }
+  button:hover { border-color: var(--accent); }
+  button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  input[type="range"] { flex: 1; min-width: 60px; accent-color: var(--accent); }
+  #time { font-variant-numeric: tabular-nums; color: var(--muted); min-width: 92px; text-align: right; }
+  #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); pointer-events: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js" } }</script>
+</head>
+<body>
+<div id="stage"><canvas id="c" width="/*@@W@@*/" height="/*@@H@@*/"></canvas></div>
+<div id="bar">
+  <button id="play" aria-label="Reproducir">▶</button>
+  <input id="scrub" type="range" min="0" max="1000" step="1" value="0" aria-label="Posición">
+  <span id="time">0:00.0 / 0:14</span>
+  <button id="snd" aria-pressed="true">Sonido</button>
+  <button id="loop" aria-pressed="true">Bucle</button>
+</div>
+<div id="loading">Cargando…</div>
+
+<script type="module">
+import * as THREE from 'three';
+window.THREE = THREE;
+</script>
+<script type="module">
+/*@@STAGE@@*/
+</script>
+<script type="module">
+/*@@SOUND@@*/
+</script>
+<script type="module">
+/*@@STYLE@@*/
+</script>
+<script type="module">
+const style = window.STYLES[window.STYLES.length - 1];
+const canvas = document.getElementById('c');
+const params = new URLSearchParams(location.search);
+const RENDER = params.has('render');
+const LIVE_SAMPLES = 3, STILL_SAMPLES = 16;
+const S = await K.run(canvas, style, { width: /*@@W@@*/, height: /*@@H@@*/, samples: RENDER ? +(params.get('samples') || style.render.samples) : LIVE_SAMPLES });
+const D = style.duration;
+window.seek = (t) => S.seek(t);
+window.DURATION = D;
+window.renderAudio = async (voiceover = false) => {
+  const { inter, frames, sr } = await SOUND.renderOffline((k) => style.sound(k), D, 48000, { voiceover });
+  const pcm = new Int16Array(inter.length);
+  for (let i = 0; i < inter.length; i++) pcm[i] = Math.max(-32768, Math.min(32767, Math.round(inter[i] * 32767)));
+  let bin = ''; const u8 = new Uint8Array(pcm.buffer);
+  for (let i = 0; i < u8.length; i += 0x8000) bin += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
+  return { b64: btoa(bin), frames, sr };
+};
+document.getElementById('loading').remove();
+if (RENDER) { window.READY = true; }
+else {
+  const playBtn = document.getElementById('play'), scrub = document.getElementById('scrub'), timeEl = document.getElementById('time');
+  const sndBtn = document.getElementById('snd'), loopBtn = document.getElementById('loop');
+  let t = 0, playing = false, t0 = 0, clock0 = 0, stopSound = null, soundOn = true, loop = true, refineTimer = 0;
+  const fmt = (s) => { const m = Math.floor(s / 60), r = s - m * 60; return m + ':' + (r < 10 ? '0' : '') + r.toFixed(1); };
+  const show = () => { scrub.value = Math.round((t / D) * 1000); timeEl.textContent = fmt(t) + ' / ' + fmt(D).replace('.0', ''); };
+  const killSound = () => { if (stopSound) { stopSound(); stopSound = null; } };
+  const startSound = () => {
+    killSound(); if (!soundOn) return;
+    stopSound = SOUND.live((k) => style.sound(k), t, { voiceover: false });
+  };
+  // a paused frame is rendered again with more samples, so depth of field and soft shadows settle
+  const refine = () => { clearTimeout(refineTimer); refineTimer = setTimeout(() => { if (!playing) S.seek(t, STILL_SAMPLES); }, 180); };
+  const draw = () => { S.seek(t); show(); };
+  const play = () => { if (t >= D - 0.01) t = 0; playing = true; t0 = t; clock0 = performance.now(); playBtn.textContent = '❚❚'; playBtn.setAttribute('aria-label', 'Pausa'); startSound(); requestAnimationFrame(tick); };
+  const pause = () => { playing = false; playBtn.textContent = '▶'; playBtn.setAttribute('aria-label', 'Reproducir'); killSound(); refine(); };
+  function tick(now) {
+    if (!playing) return;
+    t = t0 + (now - clock0) / 1000;
+    if (t >= D) { if (loop) { t = 0; t0 = 0; clock0 = now; startSound(); } else { t = D; draw(); pause(); return; } }
+    draw(); requestAnimationFrame(tick);
+  }
+  playBtn.onclick = () => (playing ? pause() : play());
+  scrub.oninput = () => { t = (scrub.value / 1000) * D; killSound(); if (playing) { t0 = t; clock0 = performance.now(); startSound(); } else { draw(); refine(); } };
+  sndBtn.onclick = () => { soundOn = !soundOn; sndBtn.setAttribute('aria-pressed', soundOn); if (!soundOn) killSound(); else if (playing) startSound(); };
+  loopBtn.onclick = () => { loop = !loop; loopBtn.setAttribute('aria-pressed', loop); };
+  window.addEventListener('keydown', (e) => { if (e.code === 'Space' && e.target === document.body) { e.preventDefault(); playBtn.click(); } });
+  draw(); refine();
+  window.READY = true;
+}
+</script>
+</body>
+</html>

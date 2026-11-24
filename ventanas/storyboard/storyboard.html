@@ -1,0 +1,91 @@
+<title>Ventanas redondas, storyboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+  /* Una placa de rayos X: fondo de escáner, fotogramas en rejilla, y debajo de cada uno la ficha del momento. Estilo oscuro a propósito. */
+  :root { --bed: #07090c; --plate: #0e1218; --line: #1f2a36; --film: #d6e8f7; --muted: #8fa9bf; --accent: #ff9a22;
+    --display: "Space Grotesk", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace; color-scheme: dark; }
+  body { background: var(--bed); color: var(--film); font: 500 15px/1.5 var(--display); }
+  .wrap { max-width: 1320px; margin: 0 auto; padding-block: 32px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .over { font: 500 12px/1 var(--mono); letter-spacing: 0.22em; color: var(--accent); text-transform: uppercase; margin: 0 0 10px; }
+  h1 { font: 700 clamp(26px, 4vw, 44px)/1.08 var(--display); margin: 0 0 10px; text-wrap: balance; }
+  .lead { color: var(--muted); max-width: 72ch; margin: 0 0 30px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 18px; }
+  .beat { background: var(--plate); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .beat img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
+  .info { padding: 14px 16px 16px; display: grid; gap: 8px; min-width: 0; }
+  .head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .n { font: 500 12px/1 var(--mono); color: var(--accent); letter-spacing: 0.12em; }
+  .head h2 { font: 700 19px/1.2 var(--display); margin: 0; }
+  .time { margin-left: auto; font: 500 12px/1 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+  dl { margin: 0; display: grid; grid-template-columns: 84px 1fr; gap: 5px 10px; font-size: 14px; line-height: 1.4; }
+  dt { font: 500 11px/1.6 var(--mono); color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+  dd { margin: 0; min-width: 0; }
+  q { quotes: none; color: #fff; font-weight: 700; }
+  .notes { margin-top: 30px; background: var(--plate); border: 1px solid var(--line); border-radius: 6px; padding: 18px 20px; max-width: 86ch; }
+  .notes h3 { font: 500 12px/1 var(--mono); letter-spacing: 0.2em; color: var(--accent); text-transform: uppercase; margin: 0 0 12px; }
+  .notes ul { margin: 0; padding-left: 20px; display: grid; gap: 7px; }
+</style>
+
+<div class="wrap">
+  <p class="over">Rayos X  /  panel del fuselaje  ·  14 s  ·  1920×1080</p>
+  <h1>¿Por qué las ventanas de los aviones son redondas?</h1>
+  <p class="lead">Un panel de chapa de un avión de los años 50 pasa por el escáner: la tensión se acumula en las esquinas de la ventana cuadrada, la chapa se agrieta tras miles de vuelos, y la ventana ovalada reparte la tensión. Fotogramas renderizados con la escena real a 16 muestras.</p>
+
+  <div class="grid">
+    <article class="beat"><img src="s1.20.jpg" alt="Panel metálico sólido con una ventana cuadrada y el plano de escaneo entrando por la izquierda">
+      <div class="info"><div class="head"><span class="n">BEAT 1</span><h2>El escaneo</h2><span class="time">0,0 – 2,8 s</span></div>
+        <dl><dt>Texto</dt><dd><q>RAYOS X / PANEL DEL FUSELAJE</q> · <q>¿Por qué las ventanas de los aviones son redondas?</q> · lectura <q>SCAN 000–100 %</q></dd>
+        <dt>Cambia</dt><dd>El panel empieza sólido (aluminio cepillado, remaches, refuerzo y cristal). El plano de escaneo lo recorre; la cara cortada brilla y lo que queda atrás se vuelve placa de rayos X.</dd>
+        <dt>Cámara</dt><dd>Teleobjetivo, desde tres cuartos bajo; empieza la grúa hacia arriba.</dd>
+        <dt>Sonido</dt><dd>Clic de arranque, motor que sube, un tic cada 10 %, golpe seco al terminar.</dd></dl></div></article>
+
+    <article class="beat"><img src="s2.30.jpg" alt="El plano de escaneo casi al final; el panel ya es una placa de rayos X">
+      <div class="info"><div class="head"><span class="n">BEAT 1 · FINAL</span><h2>La placa</h2><span class="time">2,3 s</span></div>
+        <dl><dt>Cambia</dt><dd>La sala se oscurece: solo queda luz emitida. Se ven a través de la chapa las cuadernas y los largueros como bandas claras.</dd>
+        <dt>Cámara</dt><dd>La grúa sigue subiendo hacia la vista en planta.</dd></dl></div></article>
+
+    <article class="beat"><img src="s4.10.jpg" alt="Flechas tirando de los dos bordes del panel y líneas de tensión que rodean la ventana">
+      <div class="info"><div class="head"><span class="n">BEAT 2</span><h2>La presión de la cabina</h2><span class="time">2,8 – 6,0 s</span></div>
+        <dl><dt>Texto</dt><dd><q>PRESIÓN DE CABINA</q> · <q>estira la chapa</q></dd>
+        <dt>Cambia</dt><dd>Flechas en los dos bordes tiran de la chapa (3,1 s). Las líneas de tensión se dibujan de izquierda a derecha y tienen que rodear la ventana (3,4–4,5 s).</dd>
+        <dt>Cámara</dt><dd>Llega casi a planta, como una radiografía.</dd>
+        <dt>Sonido</dt><dd>Soplido grave de presurización, crujido de chapa, barrido al dibujarse las líneas.</dd></dl></div></article>
+
+    <article class="beat"><img src="s5.60.jpg" alt="Las cuatro esquinas de la ventana brillan en naranja y aparece el rótulo ESQUINA">
+      <div class="info"><div class="head"><span class="n">BEAT 2 · CLAVE</span><h2>Las esquinas se calientan</h2><span class="time">4,7 s</span></div>
+        <dl><dt>Texto</dt><dd><q>ESQUINA</q> · <q>la tensión se acumula aquí</q></dd>
+        <dt>Cambia</dt><dd>Las líneas se aprietan en las cuatro esquinas, que se encienden en el color de acento.</dd>
+        <dt>Sonido</dt><dd>Chasquido metálico agudo y un tono grave.</dd></dl></div></article>
+
+    <article class="beat"><img src="s8.60.jpg" alt="Contador de ciclos de presurización y una grieta que sale de una esquina">
+      <div class="info"><div class="head"><span class="n">BEAT 3</span><h2>Fatiga del metal</h2><span class="time">6,0 – 9,3 s</span></div>
+        <dl><dt>Texto</dt><dd><q>1954 · ENSAYO DEL DH.106 COMET</q> · contador <q>0 → 3.057</q> <q>CICLOS DE PRESURIZACIÓN</q> · <q>GRIETA</q> <q>fatiga del metal</q></dd>
+        <dt>Cambia</dt><dd>El panel se presuriza y despresuriza cada vez más rápido (la chapa y las flechas laten). Desde la esquina de arriba a la derecha crece una grieta quebrada.</dd>
+        <dt>Cámara</dt><dd>Empuje lento sin parar.</dd>
+        <dt>Sonido</dt><dd>Golpes sordos que se aceleran, crujidos metálicos, impacto cuando aparece el rótulo.</dd></dl></div></article>
+
+    <article class="beat"><img src="s9.75.jpg" alt="El panel con la grieta sale por la izquierda y entra otro por la derecha">
+      <div class="info"><div class="head"><span class="n">BEAT 4</span><h2>El cambio</h2><span class="time">9,3 – 10,4 s</span></div>
+        <dl><dt>Cambia</dt><dd>El panel agrietado sale deslizándose por la izquierda y el nuevo entra por la derecha sobre la cama del escáner (cortinilla, sin corte).</dd>
+        <dt>Sonido</dt><dd>Barrido largo y un golpe al encajar.</dd></dl></div></article>
+
+    <article class="beat"><img src="s13.20.jpg" alt="Panel con ventana ovalada; las líneas de tensión la rodean suavemente">
+      <div class="info"><div class="head"><span class="n">BEAT 5</span><h2>Esquinas redondeadas</h2><span class="time">10,4 – 14,0 s</span></div>
+        <dl><dt>Texto</dt><dd><q>DESPUÉS</q> · <q>esquinas redondeadas</q> · <q>BORDE CURVO</q> <q>la tensión se reparte</q></dd>
+        <dt>Cambia</dt><dd>La presión tira otra vez; las líneas rodean la ventana ovalada sin amontonarse y apenas se calientan. Final: la placa tranquila.</dd>
+        <dt>Cámara</dt><dd>Sigue empujando muy despacio hasta el último fotograma.</dd>
+        <dt>Sonido</dt><dd>Clic del rótulo y dos campanillas limpias.</dd></dl></div></article>
+  </div>
+
+  <div class="notes"><h3>Datos y supuestos</h3>
+    <ul>
+      <li>El panel es genérico: no tiene las medidas reales del Comet. La ventana cuadrada (con un radio de esquina muy pequeño) y la ovalada son esquemáticas.</li>
+      <li>Las líneas de tensión son una ilustración del flujo de la carga, no un cálculo de elementos finitos.</li>
+      <li>3.057 ciclos: el fuselaje G-ALYU se rompió en el tanque de agua el 24 de junio de 1954 tras 1.221 vuelos reales y 1.836 simulados. Algunas fuentes dan 3.060.</li>
+      <li>En ese ensayo la rotura empezó en la esquina de una abertura (una escotilla), y también aparecieron grietas en las esquinas de las ventanas. En el accidente de Elba (enero de 1954) la rotura empezó en otra abertura con esquinas, en el techo. El vídeo habla de esquinas, no de una ventana concreta.</li>
+      <li>Formato 16:9 como pide la plantilla y sin voz. Para un Short se puede hacer una versión vertical con la voz de Alex.</li>
+    </ul>
+  </div>
+</div>
