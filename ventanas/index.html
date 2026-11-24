@@ -1080,7 +1080,7 @@ window.THREE = THREE;
       for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const m = new THREE.Mesh(new THREE.CircleGeometry(0.14, 32).rotateX(-Math.PI / 2), cornerMat); m.position.set(sx * WA, LY - 0.01, sz * WA); m.renderOrder = 4; SQ.g.add(m); corners.push(m); }
 
       // ---- cámara: [azimut, elevación, distancia, objetivo x, y, z]. Un solo movimiento que no se para.
-      const camPath = K.path([[0, [-58, 18, 21, -0.6, 0.2, 0]], [1.4, [-63, 27, 21.5, -0.4, 0.2, 0]], [3.4, [-80, 58, 24.5, -0.2, 0.2, 0]], [6.5, [-88, 74, 26.5, -0.3, 0.2, 0]], [14, [-90, 80, 26, -0.3, 0.2, 0]], [26, [-90, 82, 24.5, -0.3, 0.2, 0]], [DUR + 0.5, [-90, 84, 22, -0.25, 0.2, 0]]]);
+      const camPath = K.path([[0, [-58, 18, 23, -0.6, 0.2, 0]], [1.4, [-63, 27, 24, -0.3, 0.2, 0]], [3.4, [-80, 58, 29, 0.2, 0.2, 0]], [6.5, [-88, 74, 34, 0.45, 0.2, 0]], [14, [-90, 80, 33.5, 0.45, 0.2, 0]], [26, [-90, 82, 32, 0.4, 0.2, 0]], [DUR + 0.5, [-90, 84, 29, 0.3, 0.2, 0]]]);
       const camAt = (t) => { const [az, el, d, tx, ty, tz] = camPath(t), a = az * Math.PI / 180, e = el * Math.PI / 180; return { pos: [tx + d * Math.cos(e) * Math.sin(a), ty + d * Math.sin(e), tz + d * Math.cos(e) * Math.cos(a)], aim: [tx, ty, tz] }; };
 
       const scanX = (t) => { const k = K.seg(t, SCAN[0], SCAN[1]); return K.lerp(-PW / 2 - 0.4, PW / 2 + 0.4, 0.45 * k + 0.55 * k * k * (3 - 2 * k)); };
@@ -1159,8 +1159,8 @@ window.THREE = THREE;
           const ck = fade(CYCLES[0], SWAP[0] + 0.2);
           if (ck > 0) {
             const n = Math.round(3057 * K.ease.inOut(K.seg(t, CYCLES[0], CYCLES[1]))), nn = n >= 1000 ? Math.floor(n / 1000) + '.' + String(n % 1000).padStart(3, '0') : String(n);
-            ctx.globalAlpha = ck; shade(16); ctx.fillStyle = '#f4f8fb'; ctx.font = `700 ${120 * s}px "Space Grotesk"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText(nn, L - 4 * s, TOP + 124 * s);
-            ctx.fillStyle = '#a9c7df'; ctx.font = `500 ${30 * s}px "IBM Plex Mono"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText('CICLOS DE PRESURIZACIÓN', L, TOP + 172 * s);
+            ctx.globalAlpha = ck; shade(16); ctx.textAlign = 'right'; ctx.fillStyle = '#f4f8fb'; ctx.font = `700 ${110 * s}px "Space Grotesk"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText(nn, W - L, TOP + 124 * s);
+            ctx.fillStyle = '#a9c7df'; ctx.font = `500 ${30 * s}px "IBM Plex Mono"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText('CICLOS DE PRESURIZACIÓN', W - L, TOP + 172 * s); ctx.textAlign = 'left';
           }
           // rótulo con línea guía: sube (dir -1) o baja (dir 1) desde el punto; el texto se queda dentro de la pantalla
           const call = (p, anchor, dir, len) => {
@@ -1175,12 +1175,12 @@ window.THREE = THREE;
             ctx.font = `500 ${44 * s}px "Space Grotesk"`; ctx.letterSpacing = `${0.5 * s}px`; const w2 = ctx.measureText(p.note).width;
             const tx = K.clamp(ax - 10 * s, L, W - L - Math.max(w1, w2)), end = ay + dir * len * s, top = dir < 0 ? end - 132 * s : end + 14 * s;
             ctx.globalAlpha = kn; ctx.fillStyle = '#f4f8fb'; ctx.font = `700 ${80 * s}px "Space Grotesk"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText(p.name, tx + (1 - kn) * 26 * s, top + 62 * s);
-            ctx.globalAlpha = ko; ctx.fillStyle = '#a9c7df'; ctx.font = `500 ${44 * s}px "Space Grotesk"`; ctx.letterSpacing = `${0.5 * s}px`; ctx.fillText(p.note, tx + (1 - ko) * 18 * s, top + 116 * s);
+            ctx.globalAlpha = ko; shade(22); ctx.fillStyle = '#d3e4f2'; ctx.font = `500 ${44 * s}px "Space Grotesk"`; ctx.letterSpacing = `${0.5 * s}px`; ctx.fillText(p.note, tx + (1 - ko) * 18 * s, top + 116 * s);
           };
           const sqx = SQ.g.position.x, ovx = OV.g.position.x, y = LIFT + LY;
           if (t < SWAP[0] + 0.15) {
-            if (t < CRACK[0]) call(PARTS[0], [sqx + WA, y, -WA], -1, 230);
-            const tipP = CRACK_PTS[CRACK_PTS.length - 1]; call(PARTS[1], [sqx + tipP[0], y, tipP[1]], -1, 210);
+            if (t < S0[4] + 0.2) call(PARTS[0], [sqx + WA, y, -WA], -1, 230);
+            const tipP = CRACK_PTS[CRACK_PTS.length - 1]; call(PARTS[1], [sqx + tipP[0], y, tipP[1]], -1, 150);
           }
           if (t > SWAP[1] - 0.2) call(PARTS[2], [ovx + OA + 0.02, y, 0], -1, 230);
 
