@@ -1,27 +1,40 @@
 {
   // ---------------------------------------------------------------- contenido
-  const TITLE = ['¿POR QUÉ LAS VENTANAS', 'DE LOS AVIONES SON REDONDAS?'];
+  const VO = /*@@VO@@*/;
+  const S0 = VO.lines.map((l) => l.speech[0]), E0 = VO.lines.map((l) => l.speech[1]);
+  const W_ = (i, f) => S0[i] + f * (E0[i] - S0[i]);   // un punto dentro de la frase i (0..1)
+  const TITLE = ['¿POR QUÉ LAS', 'VENTANAS DE', 'LOS AVIONES SON', 'REDONDAS?'];
   const OVERLINE = 'RAYOS X  /  PANEL DEL FUSELAJE';
-  // las partes que se encienden una a una; `at` es cuando la tensión llega a la parte y se enciende, y sale su rótulo
+  // las partes que se encienden una a una; `at` es cuando la voz las nombra
   const PARTS = [
-    { name: 'ESQUINA', note: 'la tensión se acumula aquí', at: 4.7 },
-    { name: 'GRIETA', note: 'fatiga del metal', at: 7.7 },
-    { name: 'BORDE CURVO', note: 'la tensión se reparte', at: 11.2 },
+    { name: 'ESQUINA', note: 'la tensión se acumula aquí', at: W_(2, 0.84) },
+    { name: 'GRIETA', note: 'fatiga del metal', at: W_(5, 0.74) },
+    { name: 'BORDE CURVO', note: 'la tensión se reparte', at: W_(7, 0.42) },
   ];
-  const SCAN = [0.8, 2.8];                 // el plano de escaneo recorre el panel
-  const PULL = 3.1;                        // la cabina se presuriza: el panel se estira
-  const FLOW = [3.4, 4.5];                 // las líneas de tensión recorren el panel
-  const CYCLES = [6.0, 8.9];               // ciclos de presurización (contador hasta 3.057)
-  const CRACK = [6.4, 8.6];                // la grieta crece desde la esquina
-  const SWAP = [9.3, 10.4];                // entra el panel con la ventana ovalada
-  const FLOW2 = [10.3, 11.3];
-  const DUR = 14;
+  const SCAN = [0.5, 3.0];                 // el plano de escaneo recorre el panel
+  const PULL = W_(1, 0.42);                // "se presuriza": el panel se estira
+  const FLOW = [S0[2] - 0.1, W_(2, 0.5)];  // "la tensión tiene que rodear la ventana"
+  const CYCLES = [S0[4] + 0.3, W_(5, 0.5)];// ciclos de presurización (contador hasta 3.057)
+  const CRACK = [S0[5] - 0.4, W_(5, 0.72)];// la grieta crece desde la esquina
+  const SWAP = [S0[6] - 0.2, S0[6] + 1.0]; // entra el panel con la ventana redondeada
+  const FLOW2 = [S0[7] - 0.1, W_(7, 0.38)];
+  const DUR = VO.duration;
+
+  // subtítulos: cada frase se reparte entre sus palabras según lo que se tarda en decirlas; grupos de hasta 3 palabras
+  const CAPS = (() => {
+    const words = [], weight = (w) => { const d = w.replace(/[^0-9]/g, '').length; return d >= 3 ? d * 3.2 : Math.max(2, w.replace(/[^\p{L}]/gu, '').length) + (/[,.…:!?]$/.test(w) ? 2.5 : 0); };
+    VO.lines.forEach((Ln, li) => { const ws = Ln.show.toUpperCase().split(/\s+/).filter(Boolean), tot = ws.reduce((a, w) => a + weight(w), 0); let acc = Ln.speech[0]; ws.forEach((w) => { const d = (Ln.speech[1] - Ln.speech[0]) * weight(w) / tot; words.push({ w, t0: acc, t1: acc + d, li }); acc += d; }); });
+    const groups = []; let cur = [];
+    words.forEach((x, i) => { cur.push(x); if (/[,.…:!?]$/.test(x.w) || cur.length >= 3 || i === words.length - 1 || words[i + 1].li !== x.li) { cur.line = x.li; groups.push(cur); cur = []; } });
+    groups.forEach((g, i) => { const last = g[g.length - 1]; g.t0 = g[0].t0; g.t1 = groups[i + 1] ? Math.min(groups[i + 1][0].t0, last.t1 + 0.6) : last.t1 + 0.8; });
+    return groups;
+  })();
   const COOL = '#b0d0ec', ACCENT = '#ff9a22';
 
   // ---------------------------------------------------------------- el panel (en planta: x a lo largo, z a lo ancho)
   const PW = 6.4, PD = 4.2, PT = 0.08;     // ancho, fondo y grosor de la chapa
   const WA = 0.75;                         // media anchura de la ventana cuadrada
-  const OA = 0.62, OB = 0.82;              // semiejes de la ventana ovalada (x, z)
+  const OA = 0.82, OB = 0.62;              // semiejes de la ventana ovalada (x, z): x va de abajo arriba en pantalla
   const ZM = 1.95;                         // las líneas de tensión van de -ZM a ZM
   const NL = 14;                           // número de líneas
   const LY = 0.16;                         // altura de las líneas sobre el panel
@@ -48,7 +61,7 @@
     topic: 'Por qué las ventanas de los aviones son redondas',
     duration: DUR,
     fonts: ['700 78px "Space Grotesk"', '500 44px "Space Grotesk"', '500 30px "IBM Plex Mono"'],
-    render: { samples: 48, shutter: 0.5, tone: 'neutral', exposure: 1.0, bloom: 0.5, bloomThreshold: 0.9, vignette: 0.34, grain: 0.025, fov: 22, background: '#050607' },
+    render: { samples: 48, shutter: 0.5, tone: 'neutral', exposure: 1.0, bloom: 0.5, bloomThreshold: 0.9, vignette: 0.34, grain: 0.025, fov: 24, background: '#050607' },
 
     build(S) {
       const { THREE, K, scene, camera, renderer } = S;
@@ -211,7 +224,7 @@
       for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const m = new THREE.Mesh(new THREE.CircleGeometry(0.14, 32).rotateX(-Math.PI / 2), cornerMat); m.position.set(sx * WA, LY - 0.01, sz * WA); m.renderOrder = 4; SQ.g.add(m); corners.push(m); }
 
       // ---- cámara: [azimut, elevación, distancia, objetivo x, y, z]. Un solo movimiento que no se para.
-      const camPath = K.path([[0, [-48, 20, 15.5, -0.6, 0.2, 0]], [1.4, [-42, 30, 14.5, -0.3, 0.2, 0]], [3.4, [-10, 66, 15.5, 0, 0.2, 0.1]], [6.5, [-3, 74, 15.2, 0.15, 0.2, 0.1]], [9.5, [-1, 78, 14.6, 0.1, 0.2, 0.1]], [14.5, [0.5, 82, 13.4, 0, 0.2, 0.1]]]);
+      const camPath = K.path([[0, [-58, 18, 21, -0.6, 0.2, 0]], [1.4, [-63, 27, 21.5, -0.4, 0.2, 0]], [3.4, [-80, 58, 24.5, -0.2, 0.2, 0]], [6.5, [-88, 74, 26.5, -0.3, 0.2, 0]], [14, [-90, 80, 26, -0.3, 0.2, 0]], [26, [-90, 82, 24.5, -0.3, 0.2, 0]], [DUR + 0.5, [-90, 84, 22, -0.25, 0.2, 0]]]);
       const camAt = (t) => { const [az, el, d, tx, ty, tz] = camPath(t), a = az * Math.PI / 180, e = el * Math.PI / 180; return { pos: [tx + d * Math.cos(e) * Math.sin(a), ty + d * Math.sin(e), tz + d * Math.cos(e) * Math.cos(a)], aim: [tx, ty, tz] }; };
 
       const scanX = (t) => { const k = K.seg(t, SCAN[0], SCAN[1]); return K.lerp(-PW / 2 - 0.4, PW / 2 + 0.4, 0.45 * k + 0.55 * k * k * (3 - 2 * k)); };
@@ -259,56 +272,79 @@
 
         overlay(ctx, t, W, H) {
           camera.updateMatrixWorld();
-          const s = H / 1080, P = (x, y, z) => { v3.set(x, y, z).project(camera); return [(v3.x * 0.5 + 0.5) * W, (0.5 - v3.y * 0.5) * H]; };
+          const s = W / 1080, P = (x, y, z) => { v3.set(x, y, z).project(camera); return [(v3.x * 0.5 + 0.5) * W, (0.5 - v3.y * 0.5) * H]; };
           const mix = (k) => `rgb(${Math.round(K.lerp(214, 255, k))},${Math.round(K.lerp(232, 150, k))},${Math.round(K.lerp(247, 60, k))})`;
-          ctx.textBaseline = 'alphabetic'; ctx.lineCap = 'butt';
+          const L = 72 * s, TOP = 250 * s;   // margen izquierdo y primera línea útil (por encima tapa la interfaz de Shorts)
+          ctx.textBaseline = 'alphabetic'; ctx.lineCap = 'butt'; ctx.textAlign = 'left';
+          const shade = (b = 16) => { ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = b * s; };
 
-          const ta = 1 - K.seg(t, 2.0, 2.5);
+          // el título: es la primera frase de la voz
+          const ta = 1 - K.seg(t, E0[0] + 0.15, E0[0] + 0.5);
           if (ta > 0) {
-            ctx.globalAlpha = ta; ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 18 * s;
-            ctx.fillStyle = ACCENT; ctx.font = `500 ${26 * s}px "IBM Plex Mono"`; ctx.letterSpacing = `${3 * s}px`; ctx.fillText(OVERLINE, 92 * s, 92 * s);
-            ctx.fillStyle = '#f2f6fa'; ctx.font = `700 ${68 * s}px "Space Grotesk"`; ctx.letterSpacing = `${1 * s}px`;
-            TITLE.forEach((l, i) => ctx.fillText(l, 90 * s, (170 + i * 76) * s));
+            ctx.globalAlpha = ta; shade(20);
+            ctx.fillStyle = ACCENT; ctx.font = `500 ${30 * s}px "IBM Plex Mono"`; ctx.letterSpacing = `${3 * s}px`; ctx.fillText(OVERLINE, L, TOP);
+            ctx.fillStyle = '#f2f6fa'; ctx.font = `700 ${96 * s}px "Space Grotesk"`; ctx.letterSpacing = `${1 * s}px`;
+            TITLE.forEach((l, i) => { const k = K.ease.out(K.seg(t, 0.1 + i * 0.12, 0.45 + i * 0.12)); ctx.globalAlpha = ta * k; ctx.fillText(l, L - (1 - k) * 30 * s, TOP + (100 + i * 100) * s); });
           }
           const sa = K.seg(t, SCAN[0] - 0.1, SCAN[0] + 0.2) * (1 - K.seg(t, SCAN[1] - 0.25, SCAN[1]));
           if (sa > 0) {
-            const [lx, ly] = P(scanX(t), 2.55, 1.3), pct = Math.round(K.clamp((scanX(t) + PW / 2) / PW) * 100);
-            ctx.globalAlpha = sa; ctx.fillStyle = '#d6e8f7'; ctx.font = `500 ${34 * s}px "IBM Plex Mono"`; ctx.letterSpacing = '0px'; ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 10 * s;
-            const label = 'SCAN ' + String(pct).padStart(3, '0') + ' %';
-            ctx.fillText(label, Math.min(lx + 14 * s, W - ctx.measureText(label).width - 40 * s), ly - 12 * s);
+            const pct = Math.round(K.clamp((scanX(t) + PW / 2) / PW) * 100), label = 'SCAN ' + String(pct).padStart(3, '0') + ' %';
+            ctx.globalAlpha = sa; ctx.fillStyle = '#d6e8f7'; ctx.font = `500 ${40 * s}px "IBM Plex Mono"`; ctx.letterSpacing = '0px'; shade(10);
+            ctx.textAlign = 'right'; ctx.fillText(label, W - L, H * 0.6); ctx.textAlign = 'left';
           }
-          // rótulos pequeños de contexto, arriba a la izquierda
-          const tag = (text, k, sub) => { if (k <= 0) return; ctx.globalAlpha = k; ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 12 * s; ctx.fillStyle = ACCENT; ctx.font = `500 ${28 * s}px "IBM Plex Mono"`; ctx.letterSpacing = `${3 * s}px`; ctx.fillText(text, 92 * s, 96 * s); if (sub) { ctx.fillStyle = '#d6e8f7'; ctx.font = `700 ${54 * s}px "Space Grotesk"`; ctx.letterSpacing = `${1 * s}px`; ctx.fillText(sub, 90 * s, 160 * s); } };
-          tag('PRESIÓN DE CABINA', K.seg(t, PULL, PULL + 0.3) * (1 - K.seg(t, CYCLES[0] - 0.3, CYCLES[0])), 'estira la chapa');
-          tag('1954  ·  ENSAYO DEL DH.106 COMET', K.seg(t, CYCLES[0], CYCLES[0] + 0.3) * (1 - K.seg(t, SWAP[0], SWAP[0] + 0.3)));
+          // rótulos de contexto, arriba a la izquierda
+          const tag = (text, k, sub, subSize = 64) => { if (k <= 0) return; ctx.globalAlpha = k; shade(14); ctx.fillStyle = ACCENT; ctx.font = `500 ${30 * s}px "IBM Plex Mono"`; ctx.letterSpacing = `${3 * s}px`; ctx.fillText(text, L, TOP); if (sub) { ctx.fillStyle = '#e6eff7'; ctx.font = `700 ${subSize * s}px "Space Grotesk"`; ctx.letterSpacing = `${1 * s}px`; ctx.fillText(sub, L - 2 * s, TOP + 78 * s); } };
+          const fade = (a, b) => K.seg(t, a, a + 0.3) * (1 - K.seg(t, b - 0.3, b));
+          tag('PRESIÓN DE CABINA', fade(PULL, S0[3]), 'estira la chapa');
+          tag('1954  ·  DH.106 COMET', fade(S0[3], S0[4]), 'se rompían en vuelo');
+          tag('ENSAYO EN UN TANQUE DE AGUA', fade(S0[4], SWAP[0] + 0.2));
           tag('DESPUÉS', K.seg(t, SWAP[1] - 0.2, SWAP[1] + 0.2), 'esquinas redondeadas');
-          // contador de ciclos
-          const ck = K.seg(t, CYCLES[0], CYCLES[0] + 0.3) * (1 - K.seg(t, SWAP[0], SWAP[0] + 0.3));
+          // contador de ciclos, debajo del rótulo del ensayo
+          const ck = fade(CYCLES[0], SWAP[0] + 0.2);
           if (ck > 0) {
-            const n = Math.round(3057 * K.ease.inOut(K.seg(t, CYCLES[0], CYCLES[1]))).toLocaleString('es-ES').replace(/\s/g, '.');
-            const nn = n.length === 4 ? n[0] + '.' + n.slice(1) : n;
-            ctx.globalAlpha = ck; ctx.textAlign = 'right'; ctx.fillStyle = '#f4f8fb'; ctx.font = `700 ${96 * s}px "Space Grotesk"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText(nn, W - 92 * s, H - 150 * s);
-            ctx.fillStyle = '#a9c7df'; ctx.font = `500 ${30 * s}px "IBM Plex Mono"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText('CICLOS DE PRESURIZACIÓN', W - 92 * s, H - 104 * s); ctx.textAlign = 'left';
+            const n = Math.round(3057 * K.ease.inOut(K.seg(t, CYCLES[0], CYCLES[1]))), nn = n >= 1000 ? Math.floor(n / 1000) + '.' + String(n % 1000).padStart(3, '0') : String(n);
+            ctx.globalAlpha = ck; shade(16); ctx.fillStyle = '#f4f8fb'; ctx.font = `700 ${120 * s}px "Space Grotesk"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText(nn, L - 4 * s, TOP + 124 * s);
+            ctx.fillStyle = '#a9c7df'; ctx.font = `500 ${30 * s}px "IBM Plex Mono"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText('CICLOS DE PRESURIZACIÓN', L, TOP + 172 * s);
           }
-          const call = (p, anchor, dir, len, side = 1) => {
+          // rótulo con línea guía: sube (dir -1) o baja (dir 1) desde el punto; el texto se queda dentro de la pantalla
+          const call = (p, anchor, dir, len) => {
             const k = K.seg(t, p.at - 0.08, p.at + 0.3, K.ease.out), kn = K.seg(t, p.at + 0.02, p.at + 0.35, K.ease.out), ko = K.seg(t, p.at + 0.22, p.at + 0.6, K.ease.out);
             if (k <= 0) return;
             const hot = flare(t, p.at, 0.0), [ax, ay] = P(...anchor), tip = ay + dir * len * s * k, col = mix(Math.min(1, hot * 1.3));
-            ctx.globalAlpha = 1; ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = 14 * s; ctx.strokeStyle = col; ctx.fillStyle = col;
+            ctx.globalAlpha = 1; shade(14); ctx.strokeStyle = col; ctx.fillStyle = col;
             ctx.lineWidth = 3 * s; ctx.beginPath(); ctx.moveTo(ax, ay + dir * 11 * s); ctx.lineTo(ax, tip); ctx.stroke();
             ctx.beginPath(); ctx.arc(ax, ay, 10 * s, 0, 7); ctx.stroke(); ctx.beginPath(); ctx.arc(ax, ay, 3.5 * s, 0, 7); ctx.fill();
-            const end = ay + dir * len * s, top = dir < 0 ? end : end - 126 * s; ctx.textAlign = side > 0 ? 'left' : 'right'; const tx = ax + side * 22 * s;
-            ctx.globalAlpha = kn; ctx.fillStyle = '#f4f8fb'; ctx.font = `700 ${78 * s}px "Space Grotesk"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText(p.name, tx + side * (1 - kn) * 26 * s, top + 57 * s);
-            ctx.globalAlpha = ko; ctx.fillStyle = '#a9c7df'; ctx.font = `500 ${44 * s}px "Space Grotesk"`; ctx.letterSpacing = `${0.5 * s}px`; ctx.fillText(p.note, tx + side * (1 - ko) * 18 * s, top + 114 * s);
-            ctx.textAlign = 'left';
+            ctx.beginPath(); ctx.moveTo(ax, tip); ctx.lineTo(ax + 22 * s * k, tip); ctx.stroke();
+            ctx.font = `700 ${80 * s}px "Space Grotesk"`; ctx.letterSpacing = `${2 * s}px`; const w1 = ctx.measureText(p.name).width;
+            ctx.font = `500 ${44 * s}px "Space Grotesk"`; ctx.letterSpacing = `${0.5 * s}px`; const w2 = ctx.measureText(p.note).width;
+            const tx = K.clamp(ax - 10 * s, L, W - L - Math.max(w1, w2)), end = ay + dir * len * s, top = dir < 0 ? end - 132 * s : end + 14 * s;
+            ctx.globalAlpha = kn; ctx.fillStyle = '#f4f8fb'; ctx.font = `700 ${80 * s}px "Space Grotesk"`; ctx.letterSpacing = `${2 * s}px`; ctx.fillText(p.name, tx + (1 - kn) * 26 * s, top + 62 * s);
+            ctx.globalAlpha = ko; ctx.fillStyle = '#a9c7df'; ctx.font = `500 ${44 * s}px "Space Grotesk"`; ctx.letterSpacing = `${0.5 * s}px`; ctx.fillText(p.note, tx + (1 - ko) * 18 * s, top + 116 * s);
           };
           const sqx = SQ.g.position.x, ovx = OV.g.position.x, y = LIFT + LY;
           if (t < SWAP[0] + 0.15) {
-            call(PARTS[0], [sqx - WA, y, WA], 1, 190, -1);
-            const tipP = CRACK_PTS[CRACK_PTS.length - 1]; call(PARTS[1], [sqx + tipP[0], y, tipP[1]], -1, 200, 1);
+            if (t < CRACK[0]) call(PARTS[0], [sqx + WA, y, -WA], -1, 230);
+            const tipP = CRACK_PTS[CRACK_PTS.length - 1]; call(PARTS[1], [sqx + tipP[0], y, tipP[1]], -1, 210);
           }
-          if (t > SWAP[1] - 0.2) call(PARTS[2], [ovx, y, -OB - 0.02], -1, 260, 1);
-          ctx.globalAlpha = 1; ctx.shadowBlur = 0;
+          if (t > SWAP[1] - 0.2) call(PARTS[2], [ovx + OA + 0.02, y, 0], -1, 230);
+
+          // subtítulos palabra a palabra (la primera frase ya es el título)
+          ctx.shadowBlur = 0; ctx.globalAlpha = 1;
+          const g = CAPS.find((g) => t >= g.t0 - 0.02 && t < g.t1);
+          if (g && g.line > 0) {
+            const size = Math.round(74 * s), sp = size * 0.32; ctx.font = `700 ${size}px "Space Grotesk"`; ctx.letterSpacing = '0px'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+            const text = g.map((x) => x.w), widths = text.map((w) => ctx.measureText(w).width), tw = widths.reduce((a, b) => a + b, 0) + sp * (text.length - 1);
+            let x = W / 2 - tw / 2; const cy = H * 0.73, pop = K.ease.outBack(K.seg(t, g.t0, g.t0 + 0.16));
+            text.forEach((w, i) => {
+              const on = t >= g[i].t0 && t < g[i].t1 + 0.05, sc = (on ? 1.06 : 1) * (0.88 + 0.12 * pop);
+              ctx.save(); ctx.translate(x + widths[i] / 2, cy); ctx.scale(sc, sc);
+              ctx.lineWidth = size * 0.22; ctx.strokeStyle = '#05070a'; ctx.strokeText(w, -widths[i] / 2, 0);
+              ctx.fillStyle = on ? ACCENT : '#ffffff'; ctx.fillText(w, -widths[i] / 2, 0); ctx.restore();
+              x += widths[i] + sp;
+            });
+            ctx.textBaseline = 'alphabetic';
+          }
+          ctx.globalAlpha = 1; ctx.shadowBlur = 0; ctx.letterSpacing = '0px';
         },
       };
       return api;
@@ -335,11 +371,16 @@
       // la grieta: crujidos metálicos que se aceleran, y un chasquido al aparecer el rótulo
       k.withMinor(() => { for (let t = CRACK[0] + 0.4; t < CRACK[1]; t += 0.06 + r() * 0.18 * (1 - (t - CRACK[0]) / (CRACK[1] - CRACK[0]))) k.noise(t, { dur: 0.02, filter: 'bandpass', f: 2500 + r() * 3000, q: 3, gain: 0.18, pan: 0.3 }); });
       k.play('impact', PARTS[1].at, { gain: 0.5, f: 90, pan: 0.3 }); k.play('click', PARTS[1].at + 0.06, { gain: 0.6, pan: 0.3 });
+      // 1954: los Comet se rompían en vuelo; un golpe grave y un zumbido que queda debajo
+      k.play('impact', S0[3] + 0.05, { gain: 0.45, f: 70 }); k.tone(S0[3] + 0.05, { f: [[0, 58], [4, 52]], type: 'sawtooth', dur: 4.6, gain: 0.035, a: 0.6, hold: 3.2, filter: 'lowpass', f2: 300 });
+      k.play('whoosh', S0[4] - 0.1, { gain: 0.22, dur: 0.8 });
       // cambio de panel
       k.play('whoosh', SWAP[0] + 0.1, { gain: 0.4, dur: 0.8 }); k.play('thud', SWAP[1] - 0.05, { gain: 0.35, f: 120 });
       k.play('whoosh', FLOW2[0] - 0.05, { gain: 0.25, dur: 0.9 });
       k.play('click', PARTS[2].at + 0.06, { gain: 0.6, pan: 0.2 }); k.tone(PARTS[2].at, { f: 82, dur: 0.9, gain: 0.14, a: 0.02 });
       k.play('ding', PARTS[2].at + 0.6, { gain: 0.35, f: 'D6' }); k.play('ding', PARTS[2].at + 0.7, { gain: 0.3, f: 'A6' });
+      // final: un barrido suave y un tono que se apaga
+      k.play('whoosh', S0[8] - 0.15, { gain: 0.2, dur: 1.0 }); k.play('ding', S0[8] + 0.1, { gain: 0.22, f: 'D6' }); k.tone(DUR - 2.4, { f: 147, dur: 2.4, gain: 0.05, a: 0.3, hold: 1.2 });
     },
   });
 }
