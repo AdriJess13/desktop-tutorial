@@ -29,6 +29,8 @@ Títulos y textos pensados para enganchar (curiosidad, emoción, "POV"), sin pro
 
 ## 1. La escalera
 
+**Miniatura:** usa `stick-films/youtube/miniatura-escalera-educacion-clickbait.jpg` (dinero VS libros, "¿QUIÉN GANÓ?").
+
 **YouTube: título**
 Él tenía dinero. Yo, libros. Mira quién ganó 💸
 
