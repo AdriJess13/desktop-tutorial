@@ -214,6 +214,58 @@ POV: 3 de la mañana, tercer café ☕, examen a las 8 😵 Spoiler: dormir TAMB
 
 ---
 
+## 8. Tu página uno
+
+**Miniatura:** `stick-films/youtube/miniatura-tu-pagina-uno-clickbait.jpg`
+
+**YouTube: título**
+Tu página 1 VS su página 100 📖
+
+**YouTube: descripción**
+```
+Todos parecen mejores que tú en redes… 📱 Pero solo ves su mejor momento, no sus caídas.
+¿Qué vas a escribir hoy en tu página? 👇
+#motivación #redessociales #compararse #autoestima
+```
+**YouTube: etiquetas:** compararse con otros, redes sociales, autoestima, motivación, jóvenes
+
+**YouTube Shorts: título:** NO te compares 📖 #shorts
+
+**TikTok: texto**
+```
+POV: abres el celular y todos parecen mejores que tú 📱😶 Spoiler: estás viendo su página 100 y tú vas por la 1 📖
+#motivación #autoestima #redessociales #compararse #fyp
+```
+**TikTok: texto de portada:** NO te compares ❌
+
+---
+
+## 9. La montaña
+
+**Miniatura:** `stick-films/youtube/miniatura-la-montana-clickbait.jpg`
+
+**YouTube: título**
+¿Lo dejas para mañana? MIRA esto ⛰️
+
+**YouTube: descripción**
+```
+Viernes: "mañana". Sábado: "mañana". Domingo por la noche: una montaña. ⛰️ El problema nunca fue la montaña.
+¿Qué vas a empezar hoy, aunque sea 5 minutos? 👇
+#procrastinación #productividad #estudiar #motivación
+```
+**YouTube: etiquetas:** procrastinación, dejar para mañana, hábitos de estudio, productividad, empezar
+
+**YouTube Shorts: título:** Lo dejé para mañana… 😰⛰️ #shorts
+
+**TikTok: texto**
+```
+POV: "lo hago mañana" 😌… y es domingo por la noche 😰⛰️ El problema nunca fue la montaña. Fue el primer paso.
+#procrastinación #estudiar #productividad #estudiantes #fyp
+```
+**TikTok: texto de portada:** "Lo hago mañana" 😰
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
