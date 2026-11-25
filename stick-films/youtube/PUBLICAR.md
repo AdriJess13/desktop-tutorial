@@ -318,6 +318,32 @@ POV: todos se van a saltar la clase y tú dices que NO ✋😳 Mira quién se qu
 
 ---
 
+## 12. Mariposas
+
+**Miniatura:** `stick-films/youtube/miniatura-mariposas-clickbait.jpg`
+
+**YouTube: título**
+¿Nervios antes de hablar? MIRA esto 🦋
+
+**YouTube: descripción**
+```
+Manos sudando, corazón a mil, mariposas en el estómago… 😰 Los nervios no son tu enemigo: significan que te importa.
+¿Qué vas a hacer con tus mariposas? 👇
+#nervios #ansiedad #exposición #motivación
+```
+**YouTube: etiquetas:** nervios, miedo a hablar en público, exposición en clase, calmar los nervios, estudiantes
+
+**YouTube Shorts: título:** Tus nervios no son tu enemigo 🦋 #shorts
+
+**TikTok: texto**
+```
+POV: mañana expones delante de toda la clase 😰🦋 Spoiler: los nervios significan que te importa. Respira… y ponlas en fila 🦋
+#nervios #exposición #estudiantes #escuela #fyp
+```
+**TikTok: texto de portada:** ¿Tienes nervios? 🦋
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
