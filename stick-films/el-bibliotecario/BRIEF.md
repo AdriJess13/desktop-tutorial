@@ -16,3 +16,6 @@ Narración: Kokoro `em_alex` (kokoro-onnx v1.0, Apache 2.0), frase por frase con
 
 ## Fuente de la idea
 La idea general —el sueño ayuda a consolidar lo aprendido— está respaldada por la investigación, por ejemplo: Rasch, B. y Born, J. (2013). *About sleep's role in memory*. Physiological Reviews, 93(2), 681–766. El guion no da cifras; la "biblioteca" es una metáfora.
+
+## Versión final (`el-bibliotecario_final.mp4`)
+Narración: ElevenLabs `eleven_v4`, voz Brian, generada con plan de pago (licencia comercial). Efectos de sonido regenerados con el plan de pago, salvo el golpe de libro (sintetizado). Música sintetizada (propia). Escenas reajustadas a esta toma con `warp.ts`.

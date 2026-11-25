@@ -19,3 +19,6 @@ Historia sin estadísticas: no hay cifras que verificar.
 
 ## Versión con voz gratuita (`el-mapa-del-error_voz-alex.mp4`)
 Narración: Kokoro `em_alex` (kokoro-onnx v1.0, licencia Apache 2.0, gratis y con uso comercial), generada frase por frase con pausas de 0,5 s tras "..." y 0,6 s tras cada punto. Tiempos de palabra estimados por longitud dentro de cada frase. Las escenas se reajustan a la nueva narración con `warp.ts` (los planos siguen escritos en los tiempos de la toma de ElevenLabs, guardada en `words_elevenlabs.ts`). Los efectos de sonido siguen siendo los mismos.
+
+## Versión final (`el-mapa-del-error_final.mp4`)
+Narración: ElevenLabs `eleven_v4`, voz Brian, generada con plan de pago (licencia comercial). Efectos de sonido regenerados con el plan de pago, salvo el golpe de libro (sintetizado). Música sintetizada (propia). Escenas reajustadas a esta toma con `warp.ts`.
