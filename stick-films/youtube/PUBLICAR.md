@@ -1,5 +1,7 @@
 # Guía para publicar en YouTube y TikTok
 
+Títulos y textos pensados para enganchar (curiosidad, emoción, "POV"), sin prometer nada que el video no cumpla.
+
 ## Qué archivo subir a cada sitio
 | Dónde | Archivo |
 |---|---|
@@ -28,7 +30,7 @@
 ## 1. La escalera
 
 **YouTube: título**
-Tu amigo deja la escuela y ya gana dinero… ¿quién va ganando?
+Mi amigo dejó la escuela y ganaba dinero… 20 años después pasó ESTO
 
 **YouTube: descripción**
 ```
@@ -42,14 +44,14 @@ Dato: en promedio mundial, cada año extra de estudios se asocia con un sueldo c
 ```
 **YouTube: etiquetas:** importancia de la educación, por qué estudiar, dejar la escuela, sueldo y estudios, motivación para estudiar
 
-**YouTube Shorts: título:** ¿Estudiar o ganar dinero ya? 🤔 #shorts
+**YouTube Shorts: título:** Él dejó la escuela. Yo no. Mira cómo terminó 😳 #shorts
 
 **TikTok: texto**
 ```
-Él ya gana dinero. Tú sigues estudiando con los bolsillos vacíos… ¿quién va ganando de verdad? 📚 ¿Qué escalón vas a subir hoy?
+POV: tu amigo dejó la escuela y ya tiene dinero… y tú sigues sin un peso 😶 Espera al final 👀 ¿Qué escalón vas a subir hoy?
 #educación #estudiar #motivación #estudiantes #fyp
 ```
-**TikTok: texto de portada:** ¿Estudiar o ganar dinero YA?
+**TikTok: texto de portada:** ¿Dejar la escuela por dinero? 😳
 
 ---
 
@@ -57,7 +59,7 @@ Dato: en promedio mundial, cada año extra de estudios se asocia con un sueldo c
 > ⚠️ Antes de publicar: revisa el artículo original. No pude abrirlo y las copias de su tabla dan cifras distintas (ver `stick-films/mundo-de-papel/BRIEF.md`).
 
 **YouTube: título**
-Dos amigos, el mismo libro… uno lo abre cada noche
+El hábito NOCTURNO que separa a los que leen millones de palabras de los que no
 
 **YouTube: descripción**
 ```
@@ -71,21 +73,21 @@ Fuente: Anderson, Wilson y Fielding (1988), "Growth in reading and how children 
 ```
 **YouTube: etiquetas:** hábito de lectura, leer cada día, beneficios de leer, libros, leer más
 
-**YouTube Shorts: título:** Lo que pasa si lees un poco cada noche 📚 #shorts
+**YouTube Shorts: título:** Haz esto cada noche y tu mundo crece 📚 #shorts
 
 **TikTok: texto**
 ```
-Mismo salón, mismo libro. Uno lo abre cada noche, el otro nunca 📖 Mira la diferencia. ¿Qué libro vas a abrir esta noche?
+Mismo salón. Mismo libro. Uno lo abre cada noche, el otro NUNCA 📖 La diferencia es brutal 🤯 ¿Qué libro abres esta noche?
 #lectura #leer #booktok #hábitos #fyp
 ```
-**TikTok: texto de portada:** Leer un poco cada noche…
+**TikTok: texto de portada:** 1 de cada 5 casi no lee 😳
 
 ---
 
 ## 3. Levanta la mano
 
 **YouTube: título**
-No entiendes nada en clase… ¿preguntas o te callas?
+Levanté la mano en clase y pasó algo que NO esperaba
 
 **YouTube: descripción**
 ```
@@ -97,21 +99,21 @@ El profe explica y tú no entiendes nada. Quieres preguntar… pero ¿y si se r�
 ```
 **YouTube: etiquetas:** miedo a preguntar en clase, vergüenza en clase, confianza, timidez, participar en clase
 
-**YouTube Shorts: título:** Si no entiendes, pregunta ✋ #shorts
+**YouTube Shorts: título:** Nadie entendía nada… hasta que ALGUIEN levantó la mano ✋ #shorts
 
 **TikTok: texto**
 ```
-¿Te ha pasado? No entiendes nada pero te da vergüenza preguntar 😳 Mira lo que pasa cuando por fin levantas la mano ✋
+POV: no entiendes NADA y te da pánico preguntar 😳 Espera a lo que pasa cuando levantas la mano ✋
 #escuela #clase #estudiantes #confianza #fyp
 ```
-**TikTok: texto de portada:** ¿Preguntas o te callas?
+**TikTok: texto de portada:** Levanté la mano y… 😳
 
 ---
 
 ## 4. El mapa del error
 
 **YouTube: título**
-Tu examen vuelve lleno de rojo… y eso es una buena noticia
+Mi examen volvió LLENO de rojo… y fue lo mejor que me pasó
 
 **YouTube: descripción**
 ```
@@ -123,21 +125,21 @@ El examen vuelve lleno de rojo y lo escondes en la mochila. Pero esta vez lo sac
 ```
 **YouTube: etiquetas:** aprender de los errores, mal examen, suspender un examen, mentalidad de crecimiento, cómo mejorar notas
 
-**YouTube Shorts: título:** Tus errores son un mapa 🗺️ #shorts
+**YouTube Shorts: título:** Escondí mi examen suspendido… hasta que hice esto 🗺️ #shorts
 
 **TikTok: texto**
 ```
-Ese examen lleno de rojo que escondiste en la mochila… es un mapa 🗺️ Cada error te dice exactamente qué practicar.
+POV: escondes el examen suspendido en la mochila 🫣 No lo tires: es un MAPA 🗺️ Mira hasta el final.
 #examen #errores #estudiar #estudiantes #fyp
 ```
-**TikTok: texto de portada:** Examen lleno de rojo 😬
+**TikTok: texto de portada:** Suspendí… y fue lo mejor 😬
 
 ---
 
 ## 5. Diez minutos
 
 **YouTube: título**
-El celular o el cuaderno: lo que hacen 10 minutos al día
+Cambié 10 minutos de celular por ESTO… y en un año fueron 60 horas
 
 **YouTube: descripción**
 ```
@@ -149,21 +151,21 @@ Diez minutos libres. El celular vibra: un video, otro, otro… y ya pasó una ho
 ```
 **YouTube: etiquetas:** dejar el celular, hábitos pequeños, 10 minutos al día, distracciones, disciplina
 
-**YouTube Shorts: título:** 10 minutos al día = más de 60 horas al año ⏳ #shorts
+**YouTube Shorts: título:** "Solo un video más"… y perdiste 60 horas este año ⏳ #shorts
 
 **TikTok: texto**
 ```
-"Solo un video más"… y ya pasó una hora 📱 10 minutos al día son más de 60 horas al año. ¿A qué se los vas a dar?
+"Solo un video más" 📱… ¿irónico verlo aquí? 😅 10 minutos al día son MÁS DE 60 HORAS al año. ¿A qué se los vas a dar?
 #hábitos #productividad #disciplina #estudiar #fyp
 ```
-**TikTok: texto de portada:** 10 minutos = 60 horas
+**TikTok: texto de portada:** Deja de hacer scroll 10 min 📵
 
 ---
 
 ## 6. La llave
 
 **YouTube: título**
-Una palabra al día en otro idioma: mira lo que pasa en un año
+Aprendí UNA palabra de inglés al día… mira lo que pasó en un año
 
 **YouTube: descripción**
 ```
@@ -175,21 +177,21 @@ Un libro de inglés que no entiendes. ¿Para qué? Pero aprendes una palabra al 
 ```
 **YouTube: etiquetas:** aprender inglés, aprender idiomas, una palabra al día, motivación idiomas, constancia
 
-**YouTube Shorts: título:** Cada palabra es una llave 🔑 #shorts
+**YouTube Shorts: título:** Una sola palabra al día y mira qué puertas se abren 🔑 #shorts
 
 **TikTok: texto**
 ```
-Una palabra al día. Solo una 🔑 Al principio no cambia nada… y luego empiezan a abrirse puertas. ¿Qué puerta quieres abrir?
+POV: odias el inglés 😩 pero aprendes UNA palabra al día 🔑 Al principio nada… y luego 🤯 ¿Qué puerta quieres abrir?
 #inglés #idiomas #aprenderinglés #estudiar #fyp
 ```
-**TikTok: texto de portada:** Una palabra al día 🔑
+**TikTok: texto de portada:** 1 palabra al día = 🤯
 
 ---
 
 ## 7. El bibliotecario
 
 **YouTube: título**
-Estudiar toda la noche antes del examen… ¿funciona?
+Estudié TODA la noche antes del examen… y mi mente quedó en blanco
 
 **YouTube: descripción**
 ```
@@ -203,14 +205,14 @@ Para saber más: Rasch y Born (2013), "About sleep's role in memory", Physiologi
 ```
 **YouTube: etiquetas:** estudiar de noche, dormir antes del examen, sueño y memoria, técnicas de estudio, trasnochar
 
-**YouTube Shorts: título:** Dormir también es estudiar 😴 #shorts
+**YouTube Shorts: título:** Lo que hace tu cerebro mientras duermes te va a sorprender 😴 #shorts
 
 **TikTok: texto**
 ```
-3 de la mañana, tercer café, examen mañana ☕ ¿Te suena? Mira lo que hace tu cerebro mientras duermes 😴
+POV: 3 de la mañana, tercer café ☕, examen a las 8 😵 Spoiler: dormir TAMBIÉN es estudiar 😴
 #examen #estudiar #dormir #tipsdeestudio #fyp
 ```
-**TikTok: texto de portada:** ¿Estudiar toda la noche?
+**TikTok: texto de portada:** NO estudies toda la noche ❌
 
 ---
 
