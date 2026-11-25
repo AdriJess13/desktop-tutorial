@@ -1,0 +1,95 @@
+{
+ "duration": 39.07,
+ "lines": [
+  {
+   "i": 1,
+   "file": "ventanas_01.wav",
+   "place": 0.036,
+   "speech": [
+    0.25,
+    2.735
+   ],
+   "show": "¿Por qué las ventanas de los aviones son redondas?"
+  },
+  {
+   "i": 2,
+   "file": "ventanas_02.wav",
+   "place": 3.065,
+   "speech": [
+    3.285,
+    7.387
+   ],
+   "show": "Cuando el avión sube, la cabina se presuriza… y la presión estira la chapa."
+  },
+  {
+   "i": 3,
+   "file": "ventanas_03.wav",
+   "place": 7.731,
+   "speech": [
+    7.937,
+    11.555
+   ],
+   "show": "La tensión tiene que rodear la ventana… y se acumula en las esquinas."
+  },
+  {
+   "i": 4,
+   "file": "ventanas_04.wav",
+   "place": 11.898,
+   "speech": [
+    12.105,
+    16.953
+   ],
+   "show": "En 1954, varios aviones Comet se rompieron en pleno vuelo."
+  },
+  {
+   "i": 5,
+   "file": "ventanas_05.wav",
+   "place": 17.298,
+   "speech": [
+    17.503,
+    22.136
+   ],
+   "show": "Los ingenieros metieron uno en un tanque de agua y lo presurizaron una y otra vez…"
+  },
+  {
+   "i": 6,
+   "file": "ventanas_06.wav",
+   "place": 22.081,
+   "speech": [
+    22.286,
+    26.202
+   ],
+   "show": "…hasta que, tras unos 3.000 ciclos, el metal se agrietó en una esquina."
+  },
+  {
+   "i": 7,
+   "file": "ventanas_07.wav",
+   "place": 26.545,
+   "speech": [
+    26.752,
+    30.063
+   ],
+   "show": "Desde entonces, las ventanas tienen las esquinas redondeadas."
+  },
+  {
+   "i": 8,
+   "file": "ventanas_08.wav",
+   "place": 30.407,
+   "speech": [
+    30.613,
+    34.731
+   ],
+   "show": "Así la tensión se reparte por el borde, sin amontonarse en ningún punto."
+  },
+  {
+   "i": 9,
+   "file": "ventanas_09.wav",
+   "place": 35.07,
+   "speech": [
+    35.281,
+    37.465
+   ],
+   "show": "Síguenos para más cosas que no sabías."
+  }
+ ]
+}

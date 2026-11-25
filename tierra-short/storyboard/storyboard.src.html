@@ -1,0 +1,151 @@
+<title>Storyboard: La Tierra se detiene</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+  /* Layout: a production sheet. Header, then panels in a 2-column grid (1 column on phones), then the assumptions. */
+  :root {
+    --bg: #f3ebe0; --sheet: #fffaf2; --ink: #22303c; --muted: #5d6870; --line: #e2d6c4; --accent: #d85b3f; --sea: #2e8f9c;
+    --display: "Oswald", "Arial Narrow", sans-serif; --body: "Inter", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #161d22; --sheet: #1f282e; --ink: #ece4d8; --muted: #a6adb2; --line: #34414a; --accent: #f07a5c; --sea: #5cc0c4; color-scheme: dark; } }
+  :root[data-theme="dark"] { --bg: #161d22; --sheet: #1f282e; --ink: #ece4d8; --muted: #a6adb2; --line: #34414a; --accent: #f07a5c; --sea: #5cc0c4; color-scheme: dark; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--body); }
+  .wrap { max-width: 1320px; margin: 0 auto; padding-block: 32px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  header { display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: end; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 28px; }
+  h1 { font: 700 clamp(28px, 4vw, 44px)/1.05 var(--display); letter-spacing: 0.01em; margin: 0; text-wrap: balance; }
+  .meta { font: 500 14px/1.4 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
+  .meta b { color: var(--accent); font-weight: 700; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+  @media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  .panel { background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+  .panel img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #e9dcc8; }
+  .body { padding: 16px 20px 20px; display: grid; gap: 12px; }
+  .head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  .num { font: 700 30px/1 var(--display); color: var(--accent); font-variant-numeric: tabular-nums; }
+  .name { font: 700 20px/1.1 var(--display); text-transform: uppercase; letter-spacing: 0.03em; }
+  .time { margin-left: auto; font: 500 15px/1 var(--display); letter-spacing: 0.04em; color: var(--sea); font-variant-numeric: tabular-nums; }
+  .caption { border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; font: 500 17px/1.4 var(--display); letter-spacing: 0.01em; }
+  .caption span { display: block; font: 400 12px/1.4 var(--body); color: var(--muted); letter-spacing: 0; margin-top: 2px; }
+  .caption + .caption { margin-top: -4px; }
+  dl { margin: 0; display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 6px 12px; }
+  dt { font: 500 12px/1.6 var(--display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  dd { margin: 0; }
+  section.notes { margin-top: 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+  @media (max-width: 860px) { section.notes { grid-template-columns: minmax(0, 1fr); } }
+  h2 { font: 700 22px/1.2 var(--display); text-transform: uppercase; letter-spacing: 0.04em; margin: 0 0 10px; }
+  ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+  .ask { background: var(--sheet); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 18px 20px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>¿Y si la Tierra dejara de girar?</h1>
+    <div class="meta"><span>Estilo <b>Low-Poly</b></span><span>6 viñetas</span><span><b>50 s</b> · 1920×1080 · sin voz</span></div>
+  </header>
+
+  <div class="grid">
+    <article class="panel">
+      <img src="p3.20.jpg" alt="La Tierra low-poly girando, con una flecha coral sobre el polo norte y una bandera 1.670 KM/H en Ecuador">
+      <div class="body">
+        <div class="head"><span class="num">1</span><span class="name">La Tierra se detiene</span><span class="time">0:00 – 0:05.4</span></div>
+        <p class="caption">Imagina que mañana la Tierra dejara de girar de repente.<span>0:00.4 – 0:03.5</span></p>
+        <p class="caption">Lo que ocurriría sería aterrador.<span>0:03.8 – 0:06.2</span></p>
+        <dl>
+          <dt>Qué pasa</dt><dd>El planeta facetado gira de oeste a este bajo una flecha coral sobre el polo norte. En 0:00.9 brota en Ecuador una bandera «1.670 KM/H» que entra en cuadro con el giro. En 0:03.6 la Tierra se para en seco con un tirón que se asienta; la flecha se pliega y desaparece. Las nubes siguen deslizándose hacia el este y frenan poco a poco: la inercia, ya desde el primer plano.</dd>
+          <dt>Cámara</dt><dd>Teleobjetivo, empuje lento hacia el globo; sacudida corta en la parada.</dd>
+          <dt>Sonido</dt><dd>Zumbido rotatorio grave. Pop, roce y toc en la bandera. En la parada, impacto pesado, sello y retumbo; la música se corta 1,4 s y vuelve. Papel al plegarse la flecha.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="panel">
+      <img src="p8.60.jpg" alt="Costa de Ecuador en low-poly: el Pacífico a la izquierda, palmeras, un pueblo de tejados coral y un cartel de flecha 1.670 KM/H apuntando al este">
+      <div class="body">
+        <div class="head"><span class="num">2</span><span class="name">Picado a Ecuador</span><span class="time">0:05.4 – 0:09.0</span></div>
+        <p class="caption">Todo lo que no estuviera sujeto seguiría moviéndose por la inercia.<span>0:07.0 – 0:12.6</span></p>
+        <dl>
+          <dt>Qué pasa</dt><dd>La cámara cae hacia la bandera de Ecuador; una nube cruza el objetivo (0:06.0–0:07.4) y salimos sobre la costa del Pacífico: playa, palmeras, un pueblo, una loma con pinos y volcanes en la bruma. En 0:07.4 se despliega un cartel-flecha de papel «1.670 KM/H →»: el suelo iba a esa velocidad y en esa dirección. Se pliega justo antes de la ola.</dd>
+          <dt>Cámara</dt><dd>Grúa desde arriba que baja hasta una vista de maqueta a tres cuartos.</dd>
+          <dt>Sonido</dt><dd>Dos whooshes (picado y nube), oleaje suave, papel y toc del cartel.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="panel">
+      <img src="p15.00.jpg" alt="Una ola facetada inunda el pueblo hacia la derecha; casas arrastradas, rayas de viento y tres banderas en la loma: 1 Océanos, 2 Atmósfera, 3 Objetos">
+      <div class="body">
+        <div class="head"><span class="num">3</span><span class="name">Todo sigue hacia el este</span><span class="time">0:09.0 – 0:20.0</span></div>
+        <p class="caption">Los océanos, la atmósfera y los objetos continuarían desplazándose a enormes velocidades.<span>0:12.9 – 0:19.3</span></p>
+        <dl>
+          <dt>Qué pasa</dt><dd>0:09.0: el mar se levanta en una ola facetada que corre hacia el este e inunda la tierra; bandera <b>1 OCÉANOS</b>. 0:10.6: el aire sigue: las nubes salen disparadas, rayas de viento, árboles doblados, hojas volando; bandera <b>2 ATMÓSFERA</b>. 0:12.4: la ola llega al pueblo y arrastra casas, barcas, coches y palmeras, que dan vueltas; bandera <b>3 OBJETOS</b>. Las banderas, clavadas en la loma, se quedan quietas. 0:19.3–0:20.7: una pared de agua tapa el objetivo.</dd>
+          <dt>Cámara</dt><dd>Viaja hacia el este con el agua.</dd>
+          <dt>Sonido</dt><dd>Rugido grave que crece y cruza de izquierda a derecha; aullido de viento; pop por bandera; golpes de madera y teja; impacto en 0:12.4; ola contra el objetivo.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="panel">
+      <img src="p23.20.jpg" alt="La Tierra detenida, iluminada desde la izquierda, con una bandera 6 MESES DE DÍA en el lado iluminado">
+      <div class="body">
+        <div class="head"><span class="num">4</span><span class="name">Días y noches de 6 meses</span><span class="time">0:20.0 – 0:27.4</span></div>
+        <p class="caption">Además, si dejara de girar permanentemente,<span>0:20.7 – 0:27.0</span></p>
+        <dl>
+          <dt>Qué pasa</dt><dd>De vuelta al globo, ya quieto, con el sol a la izquierda: una mitad de día y otra de noche. Bandera <b>6 MESES DE DÍA</b> (0:21.8) en el lado iluminado; la cámara cruza el terminador y aparece <b>6 MESES DE NOCHE</b> (0:25.6).</dd>
+          <dt>Cámara</dt><dd>Órbita continua del lado de día al lado de noche.</dd>
+          <dt>Sonido</dt><dd>Vuelve el pad; pop, roce y toc en cada bandera.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="panel">
+      <img src="p34.40.jpg" alt="El lado de día se tiñe de ocre y coral, el lado de noche se cubre de hielo pálido">
+      <div class="body">
+        <div class="head"><span class="num">5</span><span class="name">Calor y hielo</span><span class="time">0:27.4 – 0:40.0</span></div>
+        <p class="caption">cambiarían radicalmente nuestros días, noches y condiciones climáticas.<span>0:27.3 – 0:39.7</span></p>
+        <dl>
+          <dt>Qué pasa</dt><dd>0:27.4: el lado de día se abrasa; las facetas viran a ocre y coral desde el punto bajo el sol hacia fuera, sube vapor y las nubes se evaporan. 0:30.6: el lado de noche se congela; facetas de hielo avanzan desde el punto más oscuro hacia el borde. 0:33.6: las banderas de 6 meses se pliegan y llegan <b>CALOR EXTREMO</b> y <b>FRÍO EXTREMO</b> (0:35.0).</dd>
+          <dt>Cámara</dt><dd>Va al lado caliente, luego al frío, y sube para ver las dos mitades.</dd>
+          <dt>Sonido</dt><dd>Subida grave y cálida con siseo para el calor; crujidos cristalinos y destellos para el hielo; banderas.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="panel">
+      <img src="p47.50.jpg" alt="El globo, mitad abrasada y mitad helada, con rocas y gotas que se separan flotando de la superficie">
+      <div class="body">
+        <div class="head"><span class="num">6</span><span class="name">Lo siguiente: la gravedad</span><span class="time">0:40.0 – 0:50.0</span></div>
+        <p class="caption">¿Te gustaría descubrir qué pasaría si la Tierra perdiera su gravedad?<span>0:40.6 – 0:45.9</span></p>
+        <p class="caption">Suscríbete para descubrirlo.<span>0:46.2 – 0:50.0</span></p>
+        <dl>
+          <dt>Qué pasa</dt><dd>La cámara se aleja hasta ver el planeta entero, mitad abrasado y mitad helado. En 0:42.4 rocas sueltas y gotas empiezan a despegarse de la superficie y alejarse girando despacio: el adelanto del próximo episodio. El último segundo y medio queda quieto.</dd>
+          <dt>Cámara</dt><dd>Retroceso lento hasta el plano general.</dd>
+          <dt>Sonido</dt><dd>Riser suave, destellos al flotar, ding de dos notas en «Suscríbete».</dd>
+        </dl>
+      </div>
+    </article>
+  </div>
+
+  <section class="notes">
+    <div>
+      <h2>Datos que he supuesto</h2>
+      <ul>
+        <li><b>1.670 km/h</b> en el ecuador: 40.075 km de circunferencia entre 23 h 56 min. Hacia los polos la velocidad es menor.</li>
+        <li>«Dejar de girar» significa dejar de girar respecto a las estrellas. Entonces un día solar dura un año: unos 6 meses de día y 6 de noche en cada lugar. La animación muestra ese estado, no el lento paso del sol.</li>
+        <li>Clima de forma cualitativa: el lado de día se recalienta y el de noche se congela. No muestro temperaturas concretas.</li>
+        <li>La costa del panel 2 es la del Pacífico en Ecuador: está sobre el ecuador y tiene el mar al oeste, así que el agua avanza hacia tierra. El pueblo y los volcanes son genéricos.</li>
+        <li>La ola va a cámara lenta; la real sería mucho más rápida y alta. Océanos, aire y objetos arrancarían a la vez: las banderas siguen el orden del guion.</li>
+        <li>Los continentes son contornos simplificados, reconocibles a escala de globo.</li>
+      </ul>
+    </div>
+    <div class="ask">
+      <h2>Antes de construirlo</h2>
+      <ul>
+        <li><b>Formato.</b> Lo he planteado en 1920×1080 como pide la plantilla. Si es para YouTube Shorts, TikTok o Reels, conviene vertical (1080×1920); lo reencuadro antes de animar.</li>
+        <li><b>Duración.</b> La plantilla sugiere 7–12 s, pero tus tiempos y textos piden unos 50 s para que se lean bien. He mantenido 50 s.</li>
+        <li><b>Guion.</b> La línea «20-40 segundos» aparecía repetida con el texto del desarrollo; la he tomado como un error al pegar (desarrollo 5–20, explicación 20–40).</li>
+        <li><b>Arreglo pendiente.</b> En el panel 5 la bandera «CALOR EXTREMO» queda medio tapada por el borde del globo; la muevo al construir.</li>
+      </ul>
+    </div>
+  </section>
+</div>

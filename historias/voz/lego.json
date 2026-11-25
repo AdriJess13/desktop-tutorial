@@ -1,0 +1,105 @@
+{
+ "duration": 43.81,
+ "lines": [
+  {
+   "i": 1,
+   "file": "lego_01.wav",
+   "place": 0.045,
+   "speech": [
+    0.25,
+    5.344
+   ],
+   "show": "En 1997 cayeron al mar casi 5 millones de piezas de LEGO."
+  },
+  {
+   "i": 2,
+   "file": "lego_02.wav",
+   "place": 5.687,
+   "speech": [
+    5.894,
+    9.012
+   ],
+   "show": "Pasó el 13 de febrero, frente a la costa de Inglaterra."
+  },
+  {
+   "i": 3,
+   "file": "lego_03.wav",
+   "place": 9.357,
+   "speech": [
+    9.562,
+    12.491
+   ],
+   "show": "Una ola gigante golpeó al carguero Tokio Express…"
+  },
+  {
+   "i": 4,
+   "file": "lego_04.wav",
+   "place": 12.435,
+   "speech": [
+    12.641,
+    15.235
+   ],
+   "show": "…y lanzó 62 contenedores al agua."
+  },
+  {
+   "i": 5,
+   "file": "lego_05.wav",
+   "place": 15.579,
+   "speech": [
+    15.785,
+    22.478
+   ],
+   "show": "Uno de ellos llevaba exactamente 4.756.940 piezas de LEGO."
+  },
+  {
+   "i": 6,
+   "file": "lego_06.wav",
+   "place": 22.823,
+   "speech": [
+    23.028,
+    26.896
+   ],
+   "show": "Y muchas eran del mar: pulpos, algas, aletas de buceo… ¡y dragones!"
+  },
+  {
+   "i": 7,
+   "file": "lego_07.wav",
+   "place": 27.242,
+   "speech": [
+    27.446,
+    31.008
+   ],
+   "show": "Más de 3 millones flotaban, y el océano las fue repartiendo."
+  },
+  {
+   "i": 8,
+   "file": "lego_08.wav",
+   "place": 31.353,
+   "speech": [
+    31.558,
+    36.158
+   ],
+   "show": "Hoy, más de 25 años después, siguen apareciendo en playas de medio mundo."
+  },
+  {
+   "i": 9,
+   "file": "lego_09.wav",
+   "place": 36.489,
+   "speech": [
+    36.708,
+    39.208
+   ],
+   "show": "¿Te imaginas encontrar un dragón en la arena?"
+  },
+  {
+   "i": 10,
+   "file": "lego_10.wav",
+   "place": 39.556,
+   "speech": [
+    39.758,
+    41.659
+   ],
+   "show": "Síguenos para más historias reales."
+  }
+ ]
+}
