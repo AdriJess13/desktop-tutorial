@@ -5,7 +5,7 @@ Títulos y textos pensados para enganchar (curiosidad, emoción, "POV"), sin pro
 ## Qué archivo subir a cada sitio
 | Dónde | Archivo |
 |---|---|
-| YouTube (video normal) | `stick-films/<nombre>/out/<nombre>_final.mp4` (horizontal, 1920×1080) + miniatura `stick-films/youtube/miniatura-<nombre>.jpg` |
+| YouTube (video normal) | `stick-films/<nombre>/out/<nombre>_final.mp4` (horizontal, 1920×1080) + miniatura `stick-films/youtube/miniatura-<nombre>-clickbait.jpg` |
 | YouTube Shorts | `stick-films/youtube/shorts/<nombre>_short.mp4` (vertical, 1080×1920) |
 | TikTok | el mismo Short vertical: `stick-films/youtube/shorts/<nombre>_short.mp4` |
 
@@ -29,25 +29,18 @@ Títulos y textos pensados para enganchar (curiosidad, emoción, "POV"), sin pro
 
 ## 1. La escalera
 
-**Miniatura:** usa `stick-films/youtube/miniatura-escalera-educacion-clickbait.jpg` (dinero VS libros, "¿QUIÉN GANÓ?").
+**Miniatura:** `stick-films/youtube/miniatura-escalera-educacion-clickbait.jpg`
+
 
 **YouTube: título**
 Él tenía dinero. Yo, libros. Mira quién ganó 💸
 
 **YouTube: descripción**
 ```
-Él tenía dinero a los 15. Yo tenía libros… y los bolsillos vacíos. 💸📚
-Todos pensaban que él iba ganando. Pero cada año de estudio es un escalón, y esa escalera no deja de crecer.
-
-👀 Mira hasta el final: hay algo que NADIE te puede quitar.
-
-¿Tú qué elegirías: dinero YA o la escalera? Te leo en los comentarios 👇
-
-📊 Dato real: en promedio mundial, cada año extra de estudios se asocia con un sueldo cerca de un 9 % mayor (Psacharopoulos y Patrinos, 2018, Banco Mundial, "Returns to Investment in Education: A Decennial Review of the Global Literature").
-
-🔔 Suscríbete: cada semana una historia nueva que te hace pensar.
-
-#educación #motivación #estudiar #dinero #animación
+Él tenía dinero a los 15. Yo, libros y los bolsillos vacíos. 💸📚 Mira hasta el final.
+¿Dinero YA o la escalera? 👇
+📊 Fuente: Psacharopoulos y Patrinos (2018), Banco Mundial.
+#educación #motivación #estudiar #dinero
 ```
 **YouTube: etiquetas:** importancia de la educación, por qué estudiar, dejar la escuela, sueldo y estudios, motivación para estudiar
 
@@ -63,6 +56,8 @@ POV: tu amigo dejó la escuela y ya tiene dinero… y tú sigues sin un peso �
 ---
 
 ## 2. El mundo de papel
+
+**Miniatura:** `stick-films/youtube/miniatura-mundo-de-papel-clickbait.jpg`
 > ⚠️ Antes de publicar: revisa el artículo original. No pude abrirlo y las copias de su tabla dan cifras distintas (ver `stick-films/mundo-de-papel/BRIEF.md`).
 
 **YouTube: título**
@@ -70,12 +65,9 @@ Uno leía cada noche. El otro, NUNCA
 
 **YouTube: descripción**
 ```
-Dos amigos, mismo salón, mismo libro. Uno lo abre cada noche; el otro, nunca. Parece que no cambia nada… hasta que miras lo que leen en un año.
-
-¿Qué libro vas a abrir esta noche? 👇
-
-Fuente: Anderson, Wilson y Fielding (1988), "Growth in reading and how children spend their time outside of school", Reading Research Quarterly, 23(3).
-
+Mismo salón, mismo libro. Uno lo abre cada noche; el otro, nunca. 📖 La diferencia en un año es enorme.
+¿Qué libro abres esta noche? 👇
+📊 Fuente: Anderson, Wilson y Fielding (1988), Reading Research Quarterly.
 #lectura #leer #hábitos #motivación
 ```
 **YouTube: etiquetas:** hábito de lectura, leer cada día, beneficios de leer, libros, leer más
@@ -93,15 +85,15 @@ Mismo salón. Mismo libro. Uno lo abre cada noche, el otro NUNCA 📖 La diferen
 
 ## 3. Levanta la mano
 
+**Miniatura:** `stick-films/youtube/miniatura-levanta-la-mano-clickbait.jpg`
+
 **YouTube: título**
 Levanté la mano en clase y… 😳
 
 **YouTube: descripción**
 ```
-El profe explica y tú no entiendes nada. Quieres preguntar… pero ¿y si se ríen? Hoy respiras y levantas la mano. Lo que pasa después te va a sorprender.
-
+No entendías nada y te daba vergüenza preguntar. 😳 Hasta que levantaste la mano…
 ¿Qué pregunta te estás guardando? 👇
-
 #escuela #preguntar #confianza #motivación
 ```
 **YouTube: etiquetas:** miedo a preguntar en clase, vergüenza en clase, confianza, timidez, participar en clase
@@ -119,15 +111,15 @@ POV: no entiendes NADA y te da pánico preguntar 😳 Espera a lo que pasa cuand
 
 ## 4. El mapa del error
 
+**Miniatura:** `stick-films/youtube/miniatura-el-mapa-del-error-clickbait.jpg`
+
 **YouTube: título**
 Mi examen volvió LLENO de rojo
 
 **YouTube: descripción**
 ```
-El examen vuelve lleno de rojo y lo escondes en la mochila. Pero esta vez lo sacas y miras cada error, uno por uno. Equivocarse no es perder: es el mapa.
-
+El examen volvió lleno de rojo y lo escondiste. 🫣 Pero cada error es un mapa.
 ¿Qué error vas a mirar hoy? 👇
-
 #errores #aprender #examen #motivación
 ```
 **YouTube: etiquetas:** aprender de los errores, mal examen, suspender un examen, mentalidad de crecimiento, cómo mejorar notas
@@ -145,15 +137,15 @@ POV: escondes el examen suspendido en la mochila 🫣 No lo tires: es un MAPA �
 
 ## 5. Diez minutos
 
+**Miniatura:** `stick-films/youtube/miniatura-diez-minutos-clickbait.jpg`
+
 **YouTube: título**
 10 min de celular = 60 horas al año
 
 **YouTube: descripción**
 ```
-Diez minutos libres. El celular vibra: un video, otro, otro… y ya pasó una hora. Un día lo dejas boca abajo y abres el cuaderno. Solo diez minutos. 10 minutos × 365 días = más de 60 horas al año.
-
-¿A qué le vas a dar tus diez minutos? 👇
-
+"Solo un video más"… y se fue una hora. 📱 10 minutos al día son más de 60 horas al año.
+¿A qué se los vas a dar? 👇
 #hábitos #productividad #celular #motivación
 ```
 **YouTube: etiquetas:** dejar el celular, hábitos pequeños, 10 minutos al día, distracciones, disciplina
@@ -171,15 +163,15 @@ Diez minutos libres. El celular vibra: un video, otro, otro… y ya pasó una ho
 
 ## 6. La llave
 
+**Miniatura:** `stick-films/youtube/miniatura-la-llave-clickbait.jpg`
+
 **YouTube: título**
 1 palabra de inglés al día por 1 año
 
 **YouTube: descripción**
 ```
-Un libro de inglés que no entiendes. ¿Para qué? Pero aprendes una palabra al día. Al principio nada cambia… hasta que una puerta se abre. Y luego otra.
-
+Una palabra de inglés al día. Solo una. 🔑 Al principio nada… y luego se abren puertas.
 ¿Qué puerta quieres abrir? 👇
-
 #idiomas #inglés #aprender #motivación
 ```
 **YouTube: etiquetas:** aprender inglés, aprender idiomas, una palabra al día, motivación idiomas, constancia
@@ -197,17 +189,16 @@ POV: odias el inglés 😩 pero aprendes UNA palabra al día 🔑 Al principio n
 
 ## 7. El bibliotecario
 
+**Miniatura:** `stick-films/youtube/miniatura-el-bibliotecario-clickbait.jpg`
+
 **YouTube: título**
 Estudié TODA la noche… y me quedé en blanco
 
 **YouTube: descripción**
 ```
-Son las tres de la mañana y sigues estudiando. En el examen: la mente en blanco. La próxima vez repasas temprano y duermes. Mientras duermes, tu cerebro ordena lo que aprendiste, como un bibliotecario.
-
-¿A qué hora te vas a dormir hoy? 👇
-
-Para saber más: Rasch y Born (2013), "About sleep's role in memory", Physiological Reviews, 93(2).
-
+3 de la mañana, tercer café ☕… y en el examen, la mente en blanco. Dormir también es estudiar. 😴
+¿A qué hora te duermes hoy? 👇
+📊 Fuente: Rasch y Born (2013), Physiological Reviews.
 #dormir #examen #estudiar #memoria
 ```
 **YouTube: etiquetas:** estudiar de noche, dormir antes del examen, sueño y memoria, técnicas de estudio, trasnochar
