@@ -39,7 +39,8 @@ const FPS = 30;
   fs.writeFileSync(tmp + '.wav', Buffer.concat([hdr, pcm]));
 
   // picture: every frame is kept on disk as a JPEG, so a render that is cut off resumes where it stopped
-  const n = Math.round(D * FPS), dir = tmp + '.frames';
+  // VIDEO_FROM=<film.mp4>: keep that film's picture and only redo the sound (for a new voice)
+  const n = process.env.VIDEO_FROM ? 0 : Math.round(D * FPS), dir = tmp + '.frames', video = process.env.VIDEO_FROM || tmp + '.video.mp4';
   fs.mkdirSync(dir, { recursive: true });
   const t0 = Date.now(); let made = 0;
   for (let i = 0; i < n; i++) {
@@ -49,17 +50,17 @@ const FPS = 30;
     fs.writeFileSync(f + '.part', Buffer.from(url.split(',')[1], 'base64')); fs.renameSync(f + '.part', f); made++;
     if (i % 15 === 0) console.log(`${style} ${i}/${n} ${((Date.now() - t0) / 1000 / made).toFixed(1)}s/frame`);
   }
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(dir, '%05d.jpg'),
+  if (!process.env.VIDEO_FROM) execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(dir, '%05d.jpg'),
     '-vf', 'scale=1080:1920:flags=lanczos', '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-pix_fmt', 'yuv420p', tmp + '.video.mp4']);
   await b.close();
 
   // mux, with the sound brought to about -15 LUFS
   if (voice) {
     // the voice on top (levelled on its own), the effects score under it, then the whole mix to about -15 LUFS
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp + '.video.mp4', '-i', tmp + '.wav', '-i', path.join(ROOT, voice.file), '-filter_complex',
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', video, '-i', tmp + '.wav', '-i', path.join(ROOT, voice.file), '-filter_complex',
       '[2:a]aresample=48000,pan=stereo|c0=c0|c1=c0,loudnorm=I=-16:TP=-2[v];[1:a]volume=-5dB[f];[v][f]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-15:TP=-1.5:LRA=11,alimiter=limit=0.89:level=false[a]',
       '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out]);
-  } else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp + '.video.mp4', '-i', tmp + '.wav', '-af', 'loudnorm=I=-15:TP=-1:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out]);
-  fs.unlinkSync(tmp + '.video.mp4'); fs.unlinkSync(tmp + '.wav'); fs.rmSync(dir, { recursive: true, force: true });
+  } else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', video, '-i', tmp + '.wav', '-af', 'loudnorm=I=-15:TP=-1:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out]);
+  if (!process.env.VIDEO_FROM) fs.unlinkSync(video); fs.unlinkSync(tmp + '.wav'); fs.rmSync(dir, { recursive: true, force: true });
   console.log('done', out);
 })();

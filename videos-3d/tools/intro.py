@@ -1,5 +1,5 @@
 """Puts a short "¿Sabías que...?" opening in front of a finished film.
-python3 tools/intro.py <film.mp4> <out.mp4> "<spoken question>" "<line 2 of the title>"   (needs PIPER_VOICE)
+python3 tools/intro.py <film.mp4> <out.mp4> "<spoken question>" "<line 2 of the title>"   (voice from tools/tts.py)
 The opening is the film's first picture, softened and slowly pushed in, with a big title that pops in, the spoken
 question, and a whoosh into the film. Then the film plays as it is."""
 import os, subprocess, sys, tempfile, wave
@@ -12,10 +12,9 @@ FONT = '/usr/share/fonts/opentype/inter/InterDisplay-Black.otf'
 tmp = tempfile.mkdtemp()
 
 # the spoken question
-subprocess.run([sys.executable, '-m', 'piper', '-m', os.environ['PIPER_VOICE'], '-f', f'{tmp}/q.wav', '--length-scale', '0.92'], input=said.encode(), check=True, capture_output=True)
-with wave.open(f'{tmp}/q.wav') as w:
-    sr = w.getframerate(); v = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
-nz = np.nonzero(np.abs(v) > 0.01)[0]; v = v[max(0, nz[0] - 300): nz[-1] + 1500]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from tts import speak
+v, sr = speak(said)
 D = round(0.25 + len(v) / sr + 0.55, 2)
 
 # the picture: the film's first good frame, blurred and darkened, slowly pushed in, title popping in line by line
