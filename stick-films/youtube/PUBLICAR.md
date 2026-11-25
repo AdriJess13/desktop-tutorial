@@ -30,7 +30,7 @@ Títulos y textos pensados para enganchar (curiosidad, emoción, "POV"), sin pro
 ## 1. La escalera
 
 **YouTube: título**
-Dejó la escuela por dinero… y pasó ESTO
+Él tenía dinero. Yo, libros. Mira quién ganó 💸
 
 **YouTube: descripción**
 ```
