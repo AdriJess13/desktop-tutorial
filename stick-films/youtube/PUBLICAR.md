@@ -61,7 +61,7 @@ POV: tu amigo dejó la escuela y ya tiene dinero… y tú sigues sin un peso �
 > ⚠️ Antes de publicar: revisa el artículo original. No pude abrirlo y las copias de su tabla dan cifras distintas (ver `stick-films/mundo-de-papel/BRIEF.md`).
 
 **YouTube: título**
-Uno leía cada noche. El otro, NUNCA
+El hábito que 1 de cada 5 NO tiene 😳
 
 **YouTube: descripción**
 ```
@@ -88,7 +88,7 @@ Mismo salón. Mismo libro. Uno lo abre cada noche, el otro NUNCA 📖 La diferen
 **Miniatura:** `stick-films/youtube/miniatura-levanta-la-mano-clickbait.jpg`
 
 **YouTube: título**
-Levanté la mano en clase y… 😳
+Levanté la mano y TODA la clase… 😳
 
 **YouTube: descripción**
 ```
@@ -114,7 +114,7 @@ POV: no entiendes NADA y te da pánico preguntar 😳 Espera a lo que pasa cuand
 **Miniatura:** `stick-films/youtube/miniatura-el-mapa-del-error-clickbait.jpg`
 
 **YouTube: título**
-Mi examen volvió LLENO de rojo
+NUNCA escondas un examen suspendido ❌
 
 **YouTube: descripción**
 ```
@@ -140,7 +140,7 @@ POV: escondes el examen suspendido en la mochila 🫣 No lo tires: es un MAPA �
 **Miniatura:** `stick-films/youtube/miniatura-diez-minutos-clickbait.jpg`
 
 **YouTube: título**
-10 min de celular = 60 horas al año
+Cambia 10 MIN de celular por ESTO 📵
 
 **YouTube: descripción**
 ```
@@ -166,7 +166,7 @@ POV: escondes el examen suspendido en la mochila 🫣 No lo tires: es un MAPA �
 **Miniatura:** `stick-films/youtube/miniatura-la-llave-clickbait.jpg`
 
 **YouTube: título**
-1 palabra de inglés al día por 1 año
+1 palabra de inglés al día por 1 AÑO 🤯
 
 **YouTube: descripción**
 ```
@@ -192,7 +192,7 @@ POV: odias el inglés 😩 pero aprendes UNA palabra al día 🔑 Al principio n
 **Miniatura:** `stick-films/youtube/miniatura-el-bibliotecario-clickbait.jpg`
 
 **YouTube: título**
-Estudié TODA la noche… y me quedé en blanco
+NUNCA estudies toda la noche ❌
 
 **YouTube: descripción**
 ```
