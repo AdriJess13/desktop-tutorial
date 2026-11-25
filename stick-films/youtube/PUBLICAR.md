@@ -34,13 +34,18 @@ Títulos y textos pensados para enganchar (curiosidad, emoción, "POV"), sin pro
 
 **YouTube: descripción**
 ```
-Tienes 15 años y una decisión: tu amigo deja la escuela y ya gana dinero. Tú sigues estudiando con los bolsillos vacíos. Parece que vas perdiendo… pero cada año de estudio es un escalón.
+Él tenía dinero a los 15. Yo tenía libros… y los bolsillos vacíos. 💸📚
+Todos pensaban que él iba ganando. Pero cada año de estudio es un escalón, y esa escalera no deja de crecer.
 
-¿Qué escalón vas a subir hoy? Te leo en los comentarios 👇
+👀 Mira hasta el final: hay algo que NADIE te puede quitar.
 
-Dato: en promedio mundial, cada año extra de estudios se asocia con un sueldo cerca de un 9 % mayor (Psacharopoulos y Patrinos, 2018, Banco Mundial, "Returns to Investment in Education: A Decennial Review of the Global Literature").
+¿Tú qué elegirías: dinero YA o la escalera? Te leo en los comentarios 👇
 
-#educación #motivación #estudiar #animación
+📊 Dato real: en promedio mundial, cada año extra de estudios se asocia con un sueldo cerca de un 9 % mayor (Psacharopoulos y Patrinos, 2018, Banco Mundial, "Returns to Investment in Education: A Decennial Review of the Global Literature").
+
+🔔 Suscríbete: cada semana una historia nueva que te hace pensar.
+
+#educación #motivación #estudiar #dinero #animación
 ```
 **YouTube: etiquetas:** importancia de la educación, por qué estudiar, dejar la escuela, sueldo y estudios, motivación para estudiar
 
