@@ -266,6 +266,58 @@ POV: "lo hago mañana" 😌… y es domingo por la noche 😰⛰️ El problema 
 
 ---
 
+## 10. La mochila invisible
+
+**Miniatura:** `stick-films/youtube/miniatura-la-mochila-clickbait.jpg`
+
+**YouTube: título**
+La mochila que NADIE ve 🎒
+
+**YouTube: descripción**
+```
+Un examen. Una discusión. Un "no puedo más". 🎒 Sonríes y sigues… hasta que se lo cuentas a alguien.
+¿Con quién vas a compartir tu mochila hoy? 👇
+#pedirayuda #saludmental #amistad #motivación
+```
+**YouTube: etiquetas:** pedir ayuda, estrés, amistad, salud emocional, jóvenes
+
+**YouTube Shorts: título:** ¿Lo cargas todo SOLO? 🎒 #shorts
+
+**TikTok: texto**
+```
+POV: sonríes por fuera… y cargas una mochila que nadie ve 🎒 Pedir ayuda no te hace débil. Te hace más ligero 🤍
+#pedirayuda #amistad #estudiantes #motivación #fyp
+```
+**TikTok: texto de portada:** La mochila que nadie ve 🎒
+
+---
+
+## 11. Decir que no
+
+**Miniatura:** `stick-films/youtube/miniatura-decir-que-no-clickbait.jpg`
+
+**YouTube: título**
+Dije que NO… y pasó esto 😳
+
+**YouTube: descripción**
+```
+Todos se iban a saltar la clase. Si dices que no… ¿te quedas solo? 😶 Spoiler: no todos se van.
+¿A qué te cuesta decir que no? 👇
+#amistad #presióndegrupo #escuela #motivación
+```
+**YouTube: etiquetas:** presión de grupo, decir que no, amigos de verdad, escuela, autoestima
+
+**YouTube Shorts: título:** Los que se quedan son tus amigos ✋ #shorts
+
+**TikTok: texto**
+```
+POV: todos se van a saltar la clase y tú dices que NO ✋😳 Mira quién se queda…
+#amistad #escuela #estudiantes #presióndegrupo #fyp
+```
+**TikTok: texto de portada:** Dije que NO… ✋
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
