@@ -214,7 +214,86 @@ POV: 3 de la mañana, tercer café ☕, examen a las 8 😵 Spoiler: dormir TAMB
 
 ---
 
+## 8. La montaña
+
+**Miniatura:** `stick-films/youtube/miniatura-la-montana-clickbait.jpg`
+
+**YouTube: título**
+¿Lo dejas TODO para el último día? 😰
+
+**YouTube: descripción**
+```
+Lunes: "hay tiempo". Jueves por la noche: una montaña. 😰 El truco es partirla en trozos.
+¿Cuál es tu primer paso hoy? 👇
+#procrastinación #estudiar #organización #motivación
+```
+**YouTube: etiquetas:** procrastinar, dejar todo para el final, cómo organizarse para estudiar, tareas, gestión del tiempo
+
+**YouTube Shorts: título:** El trabajo era para el viernes… 😰 #shorts
+
+**TikTok: texto**
+```
+POV: es jueves a las 11 de la noche y el trabajo es para MAÑANA 😰 Haz esto la próxima vez 👇 ¿Cuál es tu primer paso hoy?
+#procrastinación #estudiar #tareas #estudiantes #fyp
+```
+**TikTok: texto de portada:** ¿Para el último día? 😰
+
+---
+
+## 9. Dos veces
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-veces-clickbait.jpg`
+
+**YouTube: título**
+Ayudé a mi compañero y el que aprendió fui YO 🤯
+
+**YouTube: descripción**
+```
+Tu compañero no entiende la tarea. Se la explicas… y de pronto TÚ lo entiendes mejor. 💡 Enseñar es aprender dos veces.
+¿A quién vas a ayudar mañana? 👇
+📊 Idea: aprender enseñando, p. ej. Fiorella y Mayer (2013), Contemporary Educational Psychology.
+#estudiar #aprender #compañeros #motivación
+```
+**YouTube: etiquetas:** aprender enseñando, explicar para aprender, técnicas de estudio, estudiar en grupo, ayudar a un compañero
+
+**YouTube Shorts: título:** Explícalo y lo entiendes TÚ 💡 #shorts
+
+**TikTok: texto**
+```
+POV: le explicas la tarea a tu compañero… y el que la entiende de verdad eres TÚ 🤯💡 ¿A quién vas a ayudar mañana?
+#estudiar #tipsdeestudio #escuela #estudiantes #fyp
+```
+**TikTok: texto de portada:** Aprende el DOBLE 💡
+
+---
+
+## 10. Todavía
+
+**Miniatura:** `stick-films/youtube/miniatura-todavia-clickbait.jpg`
+
+**YouTube: título**
+La palabra que cambia "no puedo" 🏀
+
+**YouTube: descripción**
+```
+"No me sale. No soy bueno en esto." Lo dices tanto que te lo crees… hasta que añades UNA palabra. 🏀
+¿Qué vas a intentar otra vez? 👇
+#motivación #nuncaterindas #mentalidad #estudiar
+```
+**YouTube: etiquetas:** no rendirse, mentalidad de crecimiento, todavía no, motivación, confianza en uno mismo
+
+**YouTube Shorts: título:** No me sale… TODAVÍA 🏀 #shorts
+
+**TikTok: texto**
+```
+"No soy bueno en esto" 😞 Espera a la palabra que lo cambia TODO 🏀 ¿Qué vas a intentar otra vez?
+#motivación #mentalidad #nuncaterindas #estudiantes #fyp
+```
+**TikTok: texto de portada:** No eres malo. Es que… 🏀
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
-- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
+- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente) → 8 La montaña → 10 Todavía → 9 Dos veces.
 - Mejores horas para estudiantes: al salir de clase (16:00–19:00) o por la noche (20:00–22:00), hora de tu país.
