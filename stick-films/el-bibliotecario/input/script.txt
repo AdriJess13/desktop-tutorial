@@ -1,4 +1,4 @@
-Mañana es el examen. Son las tres de la mañana... y sigues estudiando.
+[calm, a little suspense] Mañana es el examen. Son las tres de la mañana... y sigues estudiando.
 Un café. Otro. Los ojos se cierran.
 En el examen... la mente en blanco.
 Lo estudiaste todo. Pero no aparece.
@@ -7,4 +7,4 @@ Mientras duermes, tu cerebro ordena lo que aprendiste.
 Como un bibliotecario... guardando cada libro en su lugar.
 En el examen... sabes dónde está cada respuesta.
 Dormir también es estudiar.
-Entonces... ¿a qué hora te vas a dormir hoy?
+[quietly] Entonces... ¿a qué hora te vas a dormir hoy?

@@ -1,7 +1,8 @@
 import React from "react";
 import { AbsoluteFill, staticFile, useCurrentFrame } from "remotion";
 import { Captions, eio, eout, Figure, FigureProps, Glint, INK, keys, lerp, mix, pop, ramp, rnd, ShotDef, Shots, Sfx, Soundtrack, VH, VW, blinkAt, clamp01 } from "./kit";
-import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { CHUNKS, VOICE_END, WORDS, OLD_VOICE_END } from "./words";
+import { unwarp, warp } from "./warp";
 
 // "El bibliotecario" (16:9, Spanish): sleeping before an exam, acted out. Same cast: you (teal + tuft).
 // 3 a.m., still studying; coffee, another; eyes closing. In the exam your mind is blank: inside your head a library with books
@@ -13,7 +14,8 @@ import { CHUNKS, VOICE_END, WORDS } from "./words";
 // "examen" f346 · "blanco" f400 · "todo" f461 · "aparece" f507 · "próxima vez" f549–568 · "temprano" f610 · "duermes" f652 ·
 // "cerebro" f721 · "ordena" f734 · "bibliotecario" f813 · "libro" f885 · "lugar" f909 · "examen" f953 · "respuesta" f1027 ·
 // "Dormir" f1064 · "estudiar" f1099 · "Entonces" f1134 · "hora" f1186 · "dormir" f1213 · end f1233.
-export const FILM_FRAMES = VOICE_END + 100;
+export const FILM_FRAMES = OLD_VOICE_END + 100; // shot time (the ElevenLabs timing)
+export const COMP_FRAMES = VOICE_END + 100; // composition length with the current narration
 
 const SFX: Sfx[] = [
   [96, "sfx_clock_tick", 0.3], [209, "sfx_coin", 0.25], [240, "sfx_coin", 0.25], [299, "sfx_whoosh", 0.12],
@@ -306,11 +308,12 @@ const SHOTS: ShotDef[] = [
 
 export const BiblioFilm: React.FC = () => {
   const f = useCurrentFrame();
-  const fade = Math.max(1 - ramp(f, 0, 9), ramp(f, FILM_FRAMES - 18, FILM_FRAMES - 1));
+  const g = warp(f);
+  const fade = Math.max(1 - ramp(f, 0, 9), ramp(f, COMP_FRAMES - 18, COMP_FRAMES - 1));
   return (
     <AbsoluteFill style={{ backgroundColor: "#191624" }}>
-      <Soundtrack total={FILM_FRAMES} voice={staticFile("projects/el-bibliotecario/narration.wav")} voiceEnd={VOICE_END}
-        music="music_hope" musicLen={FILM_FRAMES} amb="amb_room_tone" ambVol={0.5} sfx={SFX} />
+      <Soundtrack total={COMP_FRAMES} voice={staticFile("projects/el-bibliotecario/narration.wav")} voiceEnd={VOICE_END}
+        music="music_hope" musicLen={COMP_FRAMES} amb="amb_room_tone" ambVol={0.5} sfx={SFX.map(([a, n, v]) => [unwarp(a), n, v] as Sfx)} />
       <svg width={0} height={0} style={{ position: "absolute" }}>
         <defs>
           <filter id="dof"><feGaussianBlur stdDeviation="8" /></filter>
@@ -322,7 +325,7 @@ export const BiblioFilm: React.FC = () => {
           <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.55" stopColor="#05070d" stopOpacity="0" /><stop offset="1" stopColor="#05070d" stopOpacity="0.6" /></radialGradient>
         </defs>
       </svg>
-      <Shots f={f} shots={SHOTS} />
+      <Shots f={g} shots={SHOTS} />
       <svg width={VW} height={VH} style={{ position: "absolute", inset: 0 }}><rect width={VW} height={VH} fill="url(#vig)" /></svg>
       <Captions f={f} words={WORDS} chunks={CHUNKS} />
       <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />

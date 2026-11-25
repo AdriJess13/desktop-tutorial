@@ -1,7 +1,8 @@
 import React from "react";
 import { AbsoluteFill, staticFile, useCurrentFrame } from "remotion";
 import { Captions, eio, eout, Figure, FigureProps, Glint, INK, keys, lerp, mix, pop, ramp, rnd, ShotDef, Shots, Sfx, Soundtrack, VH, VW, blinkAt, clamp01 } from "./kit";
-import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { CHUNKS, VOICE_END, WORDS, OLD_VOICE_END } from "./words";
+import { unwarp, warp } from "./warp";
 
 // "La llave" (16:9, Spanish): learning a language, acted out. Same cast: you (teal + tuft).
 // An English book you don't understand (its lines are squiggles that float off the page). You wonder what for.
@@ -13,7 +14,8 @@ import { CHUNKS, VOICE_END, WORDS } from "./words";
 // Key frames: "inglés" f98 · "entiendes" f120 · "preguntas" f160 · "qué" f206 · "aprendes" f242 · "palabra" f266 · "Solo una" f313–326 ·
 // "hoy" f379 · "mañana" f419 · "principio" f463 · "nada cambia" f501–512 · "mes" f554 · "canción" f627 · "año" f671 ·
 // "conversas" f715 · "país" f771 · "llave" f840 · "abre una puerta" f919–938 · "Entonces" f970 · "puerta" f1018 · "abrir" f1046 · end f1057.
-export const FILM_FRAMES = VOICE_END + 100;
+export const FILM_FRAMES = OLD_VOICE_END + 100; // shot time (the ElevenLabs timing)
+export const COMP_FRAMES = VOICE_END + 100; // composition length with the current narration
 
 const SFX: Sfx[] = [
   [120, "sfx_page", 0.35], [206, "sfx_whoosh", 0.12],
@@ -320,11 +322,12 @@ const SHOTS: ShotDef[] = [
 
 export const LlaveFilm: React.FC = () => {
   const f = useCurrentFrame();
-  const fade = Math.max(1 - ramp(f, 0, 9), ramp(f, FILM_FRAMES - 18, FILM_FRAMES - 1));
+  const g = warp(f);
+  const fade = Math.max(1 - ramp(f, 0, 9), ramp(f, COMP_FRAMES - 18, COMP_FRAMES - 1));
   return (
     <AbsoluteFill style={{ backgroundColor: "#1f2338" }}>
-      <Soundtrack total={FILM_FRAMES} voice={staticFile("projects/la-llave/narration.wav")} voiceEnd={VOICE_END}
-        music="music_hope" musicLen={FILM_FRAMES} amb="amb_room_tone" ambVol={0.5} sfx={SFX} />
+      <Soundtrack total={COMP_FRAMES} voice={staticFile("projects/la-llave/narration.wav")} voiceEnd={VOICE_END}
+        music="music_hope" musicLen={COMP_FRAMES} amb="amb_room_tone" ambVol={0.5} sfx={SFX.map(([a, n, v]) => [unwarp(a), n, v] as Sfx)} />
       <svg width={0} height={0} style={{ position: "absolute" }}>
         <defs>
           <filter id="dof"><feGaussianBlur stdDeviation="8" /></filter>
@@ -335,7 +338,7 @@ export const LlaveFilm: React.FC = () => {
           <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.55" stopColor="#05070d" stopOpacity="0" /><stop offset="1" stopColor="#05070d" stopOpacity="0.6" /></radialGradient>
         </defs>
       </svg>
-      <Shots f={f} shots={SHOTS} />
+      <Shots f={g} shots={SHOTS} />
       <svg width={VW} height={VH} style={{ position: "absolute", inset: 0 }}><rect width={VW} height={VH} fill="url(#vig)" /></svg>
       <Captions f={f} words={WORDS} chunks={CHUNKS} />
       <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />
