@@ -321,7 +321,35 @@ Tenía 12 años, se reían de su acento y lloraba cada noche 😢 Ese niño es C
 
 ---
 
+## 12. Real Madrid
+
+**Miniatura:** `stick-films/youtube/miniatura-real-madrid-clickbait.jpg`
+
+**YouTube: título**
+Minuto 93… perdían la final 😱⚽
+
+**YouTube: descripción**
+```
+1902: unos amigos y un balón. 2014: final de la Champions, pierden 1-0 y el reloj marca el 93. ⏱️ Lo que pasó después lo explica todo.
+¿Tú te rindes antes del final? 👇
+#realmadrid #champions #fútbol #motivación
+```
+**YouTube: etiquetas:** Real Madrid, historia del Real Madrid, final de Lisboa 2014, minuto 93, remontada, motivación, no rendirse
+
+**YouTube Shorts: título:** Perdían en el minuto 93… 😱 #shorts
+
+**TikTok: texto**
+```
+Final de la Champions. Minuto 93. Van perdiendo 1-0 😱 Un córner, un salto y… ⚽🔥 ¿Tú te rindes antes del final?
+#realmadrid #futbol #champions #motivacion #fyp
+```
+**TikTok: texto de portada:** Minuto 93… ⏱️😱
+
+> Video divulgativo con dibujos propios: sin escudo ni logos. No lo presentes como "oficial" ni digas que el club lo apoya.
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
-- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente) → 8 La montaña → 10 Todavía → 9 Dos veces. El 11 Cristiano puede ir antes: es el que más búsquedas tiene.
+- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente) → 8 La montaña → 10 Todavía → 9 Dos veces. El 11 Cristiano y el 12 Real Madrid pueden ir antes: son los que más búsquedas tienen (mejor separados una semana).
 - Mejores horas para estudiantes: al salir de clase (16:00–19:00) o por la noche (20:00–22:00), hora de tu país.
