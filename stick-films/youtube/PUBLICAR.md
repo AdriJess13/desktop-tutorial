@@ -293,7 +293,35 @@ La palabra que cambia "no puedo" 🏀
 
 ---
 
+## 11. Cristiano
+
+**Miniatura:** `stick-films/youtube/miniatura-cristiano-clickbait.jpg`
+
+**YouTube: título**
+Lloraba cada noche… hoy es Cristiano Ronaldo ⚽
+
+**YouTube: descripción**
+```
+12 años, una isla y una maleta. Se reían de su acento y a los 15 su corazón falló. ⚽ La historia de Cristiano Ronaldo antes de ser leyenda.
+¿Qué vas a practicar tú hoy? 👇
+#cristianoronaldo #cr7 #fútbol #motivación
+```
+**YouTube: etiquetas:** Cristiano Ronaldo, CR7, historia de Cristiano Ronaldo, motivación fútbol, disciplina, entrenar duro
+
+**YouTube Shorts: título:** Se reían de él… hoy es CR7 ⚽ #shorts
+
+**TikTok: texto**
+```
+Tenía 12 años, se reían de su acento y lloraba cada noche 😢 Ese niño es Cristiano Ronaldo ⚽🔥 ¿Qué vas a practicar tú hoy?
+#cristianoronaldo #cr7 #futbol #motivacion #fyp
+```
+**TikTok: texto de portada:** Lloraba cada noche… 😢⚽
+
+> Este video lleva el nombre de una persona real: es un relato biográfico y educativo con dibujos propios, sin su imagen real ni escudos. No digas en el título ni en la descripción que es "oficial" o que él lo apoya.
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
-- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente) → 8 La montaña → 10 Todavía → 9 Dos veces.
+- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente) → 8 La montaña → 10 Todavía → 9 Dos veces. El 11 Cristiano puede ir antes: es el que más búsquedas tiene.
 - Mejores horas para estudiantes: al salir de clase (16:00–19:00) o por la noche (20:00–22:00), hora de tu país.
