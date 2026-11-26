@@ -349,7 +349,87 @@ Final de la Champions. Minuto 93. Van perdiendo 1-0 😱 Un córner, un salto y�
 
 ---
 
+## 13. Messi
+
+**Miniatura:** `stick-films/youtube/miniatura-messi-clickbait.jpg`
+
+**YouTube: título**
+Le dijeron "demasiado bajito"… hoy es Messi ⚽
+
+**YouTube: descripción**
+```
+11 años, un cuerpo que no crecía y un tratamiento que su familia no podía pagar. 💉 La historia de Lionel Messi antes de ser leyenda.
+¿Qué te dicen que no puedes hacer? 👇
+#messi #fútbol #motivación #superación
+```
+**YouTube: etiquetas:** Lionel Messi, historia de Messi, Messi de niño, hormona del crecimiento, motivación, superación
+
+**YouTube Shorts: título:** "Demasiado bajito"… hoy es Messi 🐐 #shorts
+
+**TikTok: texto**
+```
+Le dijeron que era demasiado bajito para el fútbol 😔 Cada noche se ponía una inyección… Ese niño es Messi ⚽🐐 ¿Qué te dicen que no puedes hacer?
+#messi #futbol #motivacion #superacion #fyp
+```
+**TikTok: texto de portada:** "Demasiado bajito" 😔⚽
+
+---
+
+## 14. Jordan
+
+**Miniatura:** `stick-films/youtube/miniatura-jordan-clickbait.jpg`
+
+**YouTube: título**
+No estaba en la lista… hoy es Michael Jordan 🏀
+
+**YouTube: descripción**
+```
+15 años. Busca su nombre en la lista del equipo… y no está. 😢 Lo que hizo después lo convirtió en Michael Jordan.
+¿De qué lista te dejaron fuera a ti? 👇
+#michaeljordan #baloncesto #nba #motivación
+```
+**YouTube: etiquetas:** Michael Jordan, historia de Michael Jordan, Jordan instituto, motivación baloncesto, no rendirse, disciplina
+
+**YouTube Shorts: título:** Su nombre no estaba en la lista… 🏀 #shorts
+
+**TikTok: texto**
+```
+A los 15 su nombre NO estaba en la lista del equipo 😢 Lloró… y volvió a la cancha. Ese chico es Michael Jordan 🏀🔥 ¿De qué lista te dejaron fuera?
+#michaeljordan #basketball #nba #motivacion #fyp
+```
+**TikTok: texto de portada:** No estaba en la lista 😢🏀
+
+---
+
+## 15. Rowling
+
+**Miniatura:** `stick-films/youtube/miniatura-rowling-clickbait.jpg`
+
+**YouTube: título**
+12 editoriales dijeron NO a Harry Potter 📚
+
+**YouTube: descripción**
+```
+Madre sola, sin trabajo, escribiendo en cafeterías mientras su hija dormía. ☕ Doce editoriales le dijeron que no… 📚
+¿Cuántos "no" estás dispuesto a escuchar? 👇
+#harrypotter #libros #motivación #escritura
+```
+**YouTube: etiquetas:** J.K. Rowling, Harry Potter rechazado, historia de Harry Potter, escritores, motivación, no rendirse
+
+**YouTube Shorts: título:** Le dijeron NO 12 veces 📚 #shorts
+
+**TikTok: texto**
+```
+Doce editoriales le dijeron que NO a su libro 😶 La número trece dijo que sí… y ese libro era Harry Potter ⚡📚 ¿Cuántos "no" estás dispuesto a escuchar?
+#harrypotter #booktok #libros #motivacion #fyp
+```
+**TikTok: texto de portada:** 12 veces "NO" 📚
+
+> Los videos 11–15 hablan de personas, clubes u obras reales: son relatos divulgativos con dibujos propios, sin imágenes, escudos ni logos. No los presentes como "oficiales".
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
-- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente) → 8 La montaña → 10 Todavía → 9 Dos veces. El 11 Cristiano y el 12 Real Madrid pueden ir antes: son los que más búsquedas tienen (mejor separados una semana).
+- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente) → 8 La montaña → 10 Todavía → 9 Dos veces. Los de personas famosas (11 Cristiano, 12 Real Madrid, 13 Messi, 14 Jordan, 15 Rowling) son los que más búsquedas tienen: puedes adelantarlos, alternándolos con los demás.
 - Mejores horas para estudiantes: al salir de clase (16:00–19:00) o por la noche (20:00–22:00), hora de tu país.
