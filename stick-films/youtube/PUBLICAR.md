@@ -344,6 +344,58 @@ POV: mañana expones delante de toda la clase 😰🦋 Spoiler: los nervios sign
 
 ---
 
+## 13. Un hola
+
+**Miniatura:** `stick-films/youtube/miniatura-un-hola-clickbait.jpg`
+
+**YouTube: título**
+Siempre comía SOLO… hasta que 👋
+
+**YouTube: descripción**
+```
+Alguien nuevo en clase. Nadie le habla. Come solo cada día… 😶 Hasta que alguien dice "hola".
+¿Quién necesita tu hola mañana? 👇
+#amistad #empatía #escuela #motivación
+```
+**YouTube: etiquetas:** amistad, compañero nuevo, empatía, soledad en el colegio, estudiantes
+
+**YouTube Shorts: título:** Un "hola" lo cambió todo 👋 #shorts
+
+**TikTok: texto**
+```
+POV: hay alguien nuevo en clase y siempre come solo 😶 Un "hola" puede cambiarle el curso entero 👋
+#amistad #escuela #estudiantes #empatía #fyp
+```
+**TikTok: texto de portada:** Siempre comía solo… 😶
+
+---
+
+## 14. Lo siento
+
+**Miniatura:** `stick-films/youtube/miniatura-lo-siento-clickbait.jpg`
+
+**YouTube: título**
+Mi mejor amigo YA NO me habla… 💔
+
+**YouTube: descripción**
+```
+Una discusión. Algo que duele. Días de silencio… 💔 Tú esperas su mensaje y tu amigo espera el tuyo.
+¿A quién le debes un "lo siento"? 👇
+#amistad #perdón #mejoramigo #motivación
+```
+**YouTube: etiquetas:** pedir perdón, amistad, discusión con amigo, lo siento, estudiantes
+
+**YouTube Shorts: título:** Solo dos palabras 💔➡️❤️ #shorts
+
+**TikTok: texto**
+```
+POV: discutiste con tu mejor amigo y ninguno escribe primero 📱💔 Dos palabras lo arreglan todo…
+#amistad #perdón #mejoramigo #estudiantes #fyp
+```
+**TikTok: texto de portada:** Ya no me habla… 💔
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
