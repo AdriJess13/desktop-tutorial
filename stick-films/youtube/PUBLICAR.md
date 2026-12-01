@@ -1,0 +1,714 @@
+# Guía para publicar en YouTube y TikTok
+
+Títulos y textos pensados para enganchar (curiosidad, emoción, "POV"), sin prometer nada que el video no cumpla.
+
+## Qué archivo subir a cada sitio
+| Dónde | Archivo |
+|---|---|
+| YouTube (video normal) | `stick-films/<nombre>/out/<nombre>_final.mp4` (horizontal, 1920×1080) + miniatura `stick-films/youtube/miniatura-<nombre>-clickbait.jpg` |
+| YouTube Shorts | `stick-films/youtube/shorts/<nombre>_short.mp4` (vertical, 1080×1920) |
+| TikTok | el mismo Short vertical: `stick-films/youtube/shorts/<nombre>_short.mp4` |
+
+## Ajustes para todas las subidas
+**YouTube Studio**
+- Público: "No, no es contenido creado para niños".
+- Categoría: Educación. Idioma: español.
+- Contenido alterado o sintético: no hace falta, porque los dibujos animados no parecen reales. Si dudas, márcalo; no penaliza.
+- Después de publicar, fija un comentario con la pregunta final del video.
+
+**TikTok**
+- Usa el sonido original del video (ya lleva voz, música y efectos); no le añadas otra canción encima.
+- Portada: elige el fotograma del final, donde el personaje mira a cámara, y escribe en la portada el "Texto de portada" de cada video.
+- Si TikTok te ofrece "Contenido generado por IA", actívalo: la voz es sintética (ElevenLabs).
+- Activa los comentarios y contesta los primeros: eso ayuda al alcance.
+
+**Etiquetas comunes de YouTube** (añádelas a las de cada video):
+`motivación, educación, estudiar, estudiantes, animación, historia corta, reflexión, consejos para estudiar, crecimiento personal`
+
+---
+
+## 1. La escalera
+
+**Miniatura:** `stick-films/youtube/miniatura-escalera-educacion-clickbait.jpg`
+
+
+**YouTube: título**
+Él tenía dinero. Yo, libros. Mira quién ganó 💸
+
+**YouTube: descripción**
+```
+Él tenía dinero a los 15. Yo, libros y los bolsillos vacíos. 💸📚 Mira hasta el final.
+¿Dinero YA o la escalera? 👇
+📊 Fuente: Psacharopoulos y Patrinos (2018), Banco Mundial.
+#educación #motivación #estudiar #dinero
+```
+**YouTube: etiquetas:** importancia de la educación, por qué estudiar, dejar la escuela, sueldo y estudios, motivación para estudiar
+
+**YouTube Shorts: título:** Él dejó la escuela. Yo no 😳 #shorts
+
+**TikTok: texto**
+```
+POV: tu amigo dejó la escuela y ya tiene dinero… y tú sigues sin un peso 😶 Espera al final 👀 ¿Qué escalón vas a subir hoy?
+#educación #estudiar #motivación #estudiantes #fyp
+```
+**TikTok: texto de portada:** ¿Dejar la escuela por dinero? 😳
+
+---
+
+## 2. El mundo de papel
+
+**Miniatura:** `stick-films/youtube/miniatura-mundo-de-papel-clickbait.jpg`
+> ⚠️ Antes de publicar: revisa el artículo original. No pude abrirlo y las copias de su tabla dan cifras distintas (ver `stick-films/mundo-de-papel/BRIEF.md`).
+
+**YouTube: título**
+El hábito que 1 de cada 5 NO tiene 😳
+
+**YouTube: descripción**
+```
+Mismo salón, mismo libro. Uno lo abre cada noche; el otro, nunca. 📖 La diferencia en un año es enorme.
+¿Qué libro abres esta noche? 👇
+📊 Fuente: Anderson, Wilson y Fielding (1988), Reading Research Quarterly.
+#lectura #leer #hábitos #motivación
+```
+**YouTube: etiquetas:** hábito de lectura, leer cada día, beneficios de leer, libros, leer más
+
+**YouTube Shorts: título:** Lee cada noche 📚 #shorts
+
+**TikTok: texto**
+```
+Mismo salón. Mismo libro. Uno lo abre cada noche, el otro NUNCA 📖 La diferencia es brutal 🤯 ¿Qué libro abres esta noche?
+#lectura #leer #booktok #hábitos #fyp
+```
+**TikTok: texto de portada:** 1 de cada 5 casi no lee 😳
+
+---
+
+## 3. Levanta la mano
+
+**Miniatura:** `stick-films/youtube/miniatura-levanta-la-mano-clickbait.jpg`
+
+**YouTube: título**
+Levanté la mano y TODA la clase… 😳
+
+**YouTube: descripción**
+```
+No entendías nada y te daba vergüenza preguntar. 😳 Hasta que levantaste la mano…
+¿Qué pregunta te estás guardando? 👇
+#escuela #preguntar #confianza #motivación
+```
+**YouTube: etiquetas:** miedo a preguntar en clase, vergüenza en clase, confianza, timidez, participar en clase
+
+**YouTube Shorts: título:** Nadie entendía nada… ✋ #shorts
+
+**TikTok: texto**
+```
+POV: no entiendes NADA y te da pánico preguntar 😳 Espera a lo que pasa cuando levantas la mano ✋
+#escuela #clase #estudiantes #confianza #fyp
+```
+**TikTok: texto de portada:** Levanté la mano y… 😳
+
+---
+
+## 4. El mapa del error
+
+**Miniatura:** `stick-films/youtube/miniatura-el-mapa-del-error-clickbait.jpg`
+
+**YouTube: título**
+NUNCA escondas un examen suspendido ❌
+
+**YouTube: descripción**
+```
+El examen volvió lleno de rojo y lo escondiste. 🫣 Pero cada error es un mapa.
+¿Qué error vas a mirar hoy? 👇
+#errores #aprender #examen #motivación
+```
+**YouTube: etiquetas:** aprender de los errores, mal examen, suspender un examen, mentalidad de crecimiento, cómo mejorar notas
+
+**YouTube Shorts: título:** No escondas tu examen 🗺️ #shorts
+
+**TikTok: texto**
+```
+POV: escondes el examen suspendido en la mochila 🫣 No lo tires: es un MAPA 🗺️ Mira hasta el final.
+#examen #errores #estudiar #estudiantes #fyp
+```
+**TikTok: texto de portada:** Suspendí… y fue lo mejor 😬
+
+---
+
+## 5. Diez minutos
+
+**Miniatura:** `stick-films/youtube/miniatura-diez-minutos-clickbait.jpg`
+
+**YouTube: título**
+Cambia 10 MIN de celular por ESTO 📵
+
+**YouTube: descripción**
+```
+"Solo un video más"… y se fue una hora. 📱 10 minutos al día son más de 60 horas al año.
+¿A qué se los vas a dar? 👇
+#hábitos #productividad #celular #motivación
+```
+**YouTube: etiquetas:** dejar el celular, hábitos pequeños, 10 minutos al día, distracciones, disciplina
+
+**YouTube Shorts: título:** "Solo un video más"… ⏳ #shorts
+
+**TikTok: texto**
+```
+"Solo un video más" 📱… ¿irónico verlo aquí? 😅 10 minutos al día son MÁS DE 60 HORAS al año. ¿A qué se los vas a dar?
+#hábitos #productividad #disciplina #estudiar #fyp
+```
+**TikTok: texto de portada:** Deja de hacer scroll 10 min 📵
+
+---
+
+## 6. La llave
+
+**Miniatura:** `stick-films/youtube/miniatura-la-llave-clickbait.jpg`
+
+**YouTube: título**
+1 palabra de inglés al día por 1 AÑO 🤯
+
+**YouTube: descripción**
+```
+Una palabra de inglés al día. Solo una. 🔑 Al principio nada… y luego se abren puertas.
+¿Qué puerta quieres abrir? 👇
+#idiomas #inglés #aprender #motivación
+```
+**YouTube: etiquetas:** aprender inglés, aprender idiomas, una palabra al día, motivación idiomas, constancia
+
+**YouTube Shorts: título:** 1 palabra al día 🔑 #shorts
+
+**TikTok: texto**
+```
+POV: odias el inglés 😩 pero aprendes UNA palabra al día 🔑 Al principio nada… y luego 🤯 ¿Qué puerta quieres abrir?
+#inglés #idiomas #aprenderinglés #estudiar #fyp
+```
+**TikTok: texto de portada:** 1 palabra al día = 🤯
+
+---
+
+## 7. El bibliotecario
+
+**Miniatura:** `stick-films/youtube/miniatura-el-bibliotecario-clickbait.jpg`
+
+**YouTube: título**
+NUNCA estudies toda la noche ❌
+
+**YouTube: descripción**
+```
+3 de la mañana, tercer café ☕… y en el examen, la mente en blanco. Dormir también es estudiar. 😴
+¿A qué hora te duermes hoy? 👇
+📊 Fuente: Rasch y Born (2013), Physiological Reviews.
+#dormir #examen #estudiar #memoria
+```
+**YouTube: etiquetas:** estudiar de noche, dormir antes del examen, sueño y memoria, técnicas de estudio, trasnochar
+
+**YouTube Shorts: título:** Dormir también es estudiar 😴 #shorts
+
+**TikTok: texto**
+```
+POV: 3 de la mañana, tercer café ☕, examen a las 8 😵 Spoiler: dormir TAMBIÉN es estudiar 😴
+#examen #estudiar #dormir #tipsdeestudio #fyp
+```
+**TikTok: texto de portada:** NO estudies toda la noche ❌
+
+---
+
+## 8. Tu página uno
+
+**Miniatura:** `stick-films/youtube/miniatura-tu-pagina-uno-clickbait.jpg`
+
+**YouTube: título**
+Tu página 1 VS su página 100 📖
+
+**YouTube: descripción**
+```
+Todos parecen mejores que tú en redes… 📱 Pero solo ves su mejor momento, no sus caídas.
+¿Qué vas a escribir hoy en tu página? 👇
+#motivación #redessociales #compararse #autoestima
+```
+**YouTube: etiquetas:** compararse con otros, redes sociales, autoestima, motivación, jóvenes
+
+**YouTube Shorts: título:** NO te compares 📖 #shorts
+
+**TikTok: texto**
+```
+POV: abres el celular y todos parecen mejores que tú 📱😶 Spoiler: estás viendo su página 100 y tú vas por la 1 📖
+#motivación #autoestima #redessociales #compararse #fyp
+```
+**TikTok: texto de portada:** NO te compares ❌
+
+---
+
+## 9. La montaña
+
+**Miniatura:** `stick-films/youtube/miniatura-la-montana-clickbait.jpg`
+
+**YouTube: título**
+¿Lo dejas para mañana? MIRA esto ⛰️
+
+**YouTube: descripción**
+```
+Viernes: "mañana". Sábado: "mañana". Domingo por la noche: una montaña. ⛰️ El problema nunca fue la montaña.
+¿Qué vas a empezar hoy, aunque sea 5 minutos? 👇
+#procrastinación #productividad #estudiar #motivación
+```
+**YouTube: etiquetas:** procrastinación, dejar para mañana, hábitos de estudio, productividad, empezar
+
+**YouTube Shorts: título:** Lo dejé para mañana… 😰⛰️ #shorts
+
+**TikTok: texto**
+```
+POV: "lo hago mañana" 😌… y es domingo por la noche 😰⛰️ El problema nunca fue la montaña. Fue el primer paso.
+#procrastinación #estudiar #productividad #estudiantes #fyp
+```
+**TikTok: texto de portada:** "Lo hago mañana" 😰
+
+---
+
+## 10. La mochila invisible
+
+**Miniatura:** `stick-films/youtube/miniatura-la-mochila-clickbait.jpg`
+
+**YouTube: título**
+La mochila que NADIE ve 🎒
+
+**YouTube: descripción**
+```
+Un examen. Una discusión. Un "no puedo más". 🎒 Sonríes y sigues… hasta que se lo cuentas a alguien.
+¿Con quién vas a compartir tu mochila hoy? 👇
+#pedirayuda #saludmental #amistad #motivación
+```
+**YouTube: etiquetas:** pedir ayuda, estrés, amistad, salud emocional, jóvenes
+
+**YouTube Shorts: título:** ¿Lo cargas todo SOLO? 🎒 #shorts
+
+**TikTok: texto**
+```
+POV: sonríes por fuera… y cargas una mochila que nadie ve 🎒 Pedir ayuda no te hace débil. Te hace más ligero 🤍
+#pedirayuda #amistad #estudiantes #motivación #fyp
+```
+**TikTok: texto de portada:** La mochila que nadie ve 🎒
+
+---
+
+## 11. Decir que no
+
+**Miniatura:** `stick-films/youtube/miniatura-decir-que-no-clickbait.jpg`
+
+**YouTube: título**
+Dije que NO… y pasó esto 😳
+
+**YouTube: descripción**
+```
+Todos se iban a saltar la clase. Si dices que no… ¿te quedas solo? 😶 Spoiler: no todos se van.
+¿A qué te cuesta decir que no? 👇
+#amistad #presióndegrupo #escuela #motivación
+```
+**YouTube: etiquetas:** presión de grupo, decir que no, amigos de verdad, escuela, autoestima
+
+**YouTube Shorts: título:** Los que se quedan son tus amigos ✋ #shorts
+
+**TikTok: texto**
+```
+POV: todos se van a saltar la clase y tú dices que NO ✋😳 Mira quién se queda…
+#amistad #escuela #estudiantes #presióndegrupo #fyp
+```
+**TikTok: texto de portada:** Dije que NO… ✋
+
+---
+
+## 12. Mariposas
+
+**Miniatura:** `stick-films/youtube/miniatura-mariposas-clickbait.jpg`
+
+**YouTube: título**
+¿Nervios antes de hablar? MIRA esto 🦋
+
+**YouTube: descripción**
+```
+Manos sudando, corazón a mil, mariposas en el estómago… 😰 Los nervios no son tu enemigo: significan que te importa.
+¿Qué vas a hacer con tus mariposas? 👇
+#nervios #ansiedad #exposición #motivación
+```
+**YouTube: etiquetas:** nervios, miedo a hablar en público, exposición en clase, calmar los nervios, estudiantes
+
+**YouTube Shorts: título:** Tus nervios no son tu enemigo 🦋 #shorts
+
+**TikTok: texto**
+```
+POV: mañana expones delante de toda la clase 😰🦋 Spoiler: los nervios significan que te importa. Respira… y ponlas en fila 🦋
+#nervios #exposición #estudiantes #escuela #fyp
+```
+**TikTok: texto de portada:** ¿Tienes nervios? 🦋
+
+---
+
+## 13. Un hola
+
+**Miniatura:** `stick-films/youtube/miniatura-un-hola-clickbait.jpg`
+
+**YouTube: título**
+Siempre comía SOLO… hasta que 👋
+
+**YouTube: descripción**
+```
+Alguien nuevo en clase. Nadie le habla. Come solo cada día… 😶 Hasta que alguien dice "hola".
+¿Quién necesita tu hola mañana? 👇
+#amistad #empatía #escuela #motivación
+```
+**YouTube: etiquetas:** amistad, compañero nuevo, empatía, soledad en el colegio, estudiantes
+
+**YouTube Shorts: título:** Un "hola" lo cambió todo 👋 #shorts
+
+**TikTok: texto**
+```
+POV: hay alguien nuevo en clase y siempre come solo 😶 Un "hola" puede cambiarle el curso entero 👋
+#amistad #escuela #estudiantes #empatía #fyp
+```
+**TikTok: texto de portada:** Siempre comía solo… 😶
+
+---
+
+## 14. Lo siento
+
+**Miniatura:** `stick-films/youtube/miniatura-lo-siento-clickbait.jpg`
+
+**YouTube: título**
+Mi mejor amigo YA NO me habla… 💔
+
+**YouTube: descripción**
+```
+Una discusión. Algo que duele. Días de silencio… 💔 Tú esperas su mensaje y tu amigo espera el tuyo.
+¿A quién le debes un "lo siento"? 👇
+#amistad #perdón #mejoramigo #motivación
+```
+**YouTube: etiquetas:** pedir perdón, amistad, discusión con amigo, lo siento, estudiantes
+
+**YouTube Shorts: título:** Solo dos palabras 💔➡️❤️ #shorts
+
+**TikTok: texto**
+```
+POV: discutiste con tu mejor amigo y ninguno escribe primero 📱💔 Dos palabras lo arreglan todo…
+#amistad #perdón #mejoramigo #estudiantes #fyp
+```
+**TikTok: texto de portada:** Ya no me habla… 💔
+
+---
+
+## 15. Tu cerebro
+
+**Miniatura:** `stick-films/youtube/miniatura-tu-cerebro-clickbait.jpg`
+
+**YouTube: título**
+¿La IA está pensando POR TI? 🧠
+
+**YouTube: descripción**
+```
+Copias. Pegas. Listo en un minuto… hasta que llega el examen y no hay pantalla 😶 La IA puede ayudarte a entender, pero si piensa por ti, tu cerebro se apaga.
+¿Quién piensa hoy, tú o la máquina? 👇
+#inteligenciaartificial #ia #estudiar #deberes
+```
+**YouTube: etiquetas:** inteligencia artificial, IA para estudiar, deberes con IA, examen, estudiantes
+
+**YouTube Shorts: título:** ¿Quién piensa, tú o la IA? 🧠 #shorts
+
+**TikTok: texto**
+```
+POV: haces todos los deberes con la IA 🤖✅… y llega el examen sin pantalla 😶🧠
+#ia #inteligenciaartificial #estudiar #examen #fyp
+```
+**TikTok: texto de portada:** ¿La IA piensa por ti? 🧠
+
+---
+
+## 16. Día 100
+
+**Miniatura:** `stick-films/youtube/miniatura-dia-100-clickbait.jpg`
+
+**YouTube: título**
+Día 1 vs Día 100 🎸 (nadie ve esto)
+
+**YouTube: descripción**
+```
+Día 1: suena fatal. Día 10: quieres dejarlo. Día 100: te piden otra 🎸 Nadie ve los días feos… pero sin ellos no existe el día 100.
+¿Qué vas a empezar hoy? 👇
+#dia1vsdia100 #disciplina #motivación #guitarra
+```
+**YouTube: etiquetas:** día 1 vs día 100, aprender guitarra, disciplina, constancia, motivación
+
+**YouTube Shorts: título:** Día 1 vs Día 100 🎸 #shorts
+
+**TikTok: texto**
+```
+Día 1 vs Día 100 🎸 Nadie ve los días feos… pero sin ellos no hay día 100 💪
+#dia1vsdia100 #guitarra #disciplina #motivación #fyp
+```
+**TikTok: texto de portada:** Día 1 vs Día 100 🎸
+
+---
+
+## 17. Una partida más
+
+**Miniatura:** `stick-films/youtube/miniatura-una-partida-mas-clickbait.jpg`
+
+**YouTube: título**
+Son las 3 AM y sigo jugando… 🎮
+
+**YouTube: descripción**
+```
+Una partida más. Solo una… y son las 3 de la mañana 😵 El juego no tiene final. Tú sí necesitas uno.
+¿Quién juega con quién? 👇
+#videojuegos #gaming #dormir #estudiantes
+```
+**YouTube: etiquetas:** videojuegos, gaming, dormir poco, adicción al móvil, estudiantes
+
+**YouTube Shorts: título:** Una partida más… 😵🎮 #shorts
+
+**TikTok: texto**
+```
+POV: "una partida más" 🎮… y son las 3 AM 😵 Mañana hay clase.
+#gaming #videojuegos #estudiantes #dormir #fyp
+```
+**TikTok: texto de portada:** Son las 3 AM… 🎮
+
+---
+
+## 18. El comentario
+
+**Miniatura:** `stick-films/youtube/miniatura-el-comentario-clickbait.jpg`
+
+**YouTube: título**
+Escribí esto… y no durmió 💔
+
+**YouTube: descripción**
+```
+Un comentario "gracioso". Otros se ríen y añaden más… y al otro lado alguien lo lee todo 💔 Detrás de cada perfil hay una persona.
+¿Se lo dirías a la cara? 👇
+#ciberacoso #redessociales #empatía #bullying
+```
+**YouTube: etiquetas:** ciberacoso, bullying, redes sociales, empatía, comentarios
+
+**YouTube Shorts: título:** Lo leyó todo… 💔 #shorts
+
+**TikTok: texto**
+```
+POV: escribes algo "gracioso" 😏… y al otro lado alguien lo lee todo 💔
+#ciberacoso #empatía #redessociales #bullying #fyp
+```
+**TikTok: texto de portada:** Lo leyó todo… 💔
+
+---
+
+## 19. La hucha
+
+**Miniatura:** `stick-films/youtube/miniatura-la-hucha-clickbait.jpg`
+
+**YouTube: título**
+¿Por qué SIEMPRE me quedo sin dinero? 💸
+
+**YouTube: descripción**
+```
+Te dan dinero y desaparece 💸 Un capricho, otro… y a final de mes, bolsillos vacíos. Hasta que guardas una moneda. Solo una.
+¿Cuál es tu primera moneda? 👇
+#ahorrar #dinero #finanzas #estudiantes
+```
+**YouTube: etiquetas:** ahorrar dinero, finanzas para jóvenes, hucha, consejos de dinero, estudiantes
+
+**YouTube Shorts: título:** Una moneda al día 🐷 #shorts
+
+**TikTok: texto**
+```
+POV: te dan la paga y a los 3 días ya no queda nada 💸 Una moneda al día lo cambia todo 🐷
+#ahorrar #dinero #finanzas #estudiantes #fyp
+```
+**TikTok: texto de portada:** ¿Siempre sin dinero? 💸
+
+---
+
+## 20. Gracias
+
+**Miniatura:** `stick-films/youtube/miniatura-gracias-clickbait.jpg`
+
+**YouTube: título**
+¿Cuándo fue la última vez que dijiste esto? 🥹
+
+**YouTube: descripción**
+```
+El desayuno listo, la ropa limpia, alguien que te espera… y tú respondes "bien" sin mirar 🥹 Detrás de cada cosa hay alguien.
+¿A quién le debes un gracias? 👇
+#gracias #familia #navidad #valores
+```
+**YouTube: etiquetas:** dar las gracias, familia, gratitud, navidad, valores
+
+**YouTube Shorts: título:** Dile esta palabra hoy 🥹 #shorts
+
+**TikTok: texto**
+```
+POV: tu madre te pregunta qué tal y tú ni levantas la vista del móvil 📱🥹 Hoy dile gracias.
+#gracias #familia #navidad #gratitud #fyp
+```
+**TikTok: texto de portada:** ¿Le diste las gracias? 🥹
+
+---
+
+## 21. Enero
+
+**Miniatura:** `stick-films/youtube/miniatura-enero-clickbait.jpg`
+
+**YouTube: título**
+Por qué tus propósitos mueren en febrero 📉
+
+**YouTube: descripción**
+```
+Gimnasio, inglés, leer, dormir pronto… y en febrero la lista está en un cajón 📉 No fallaste tú: la lista era demasiado grande.
+¿Cuál es tu único propósito? 👇
+#propósitos #añonuevo #hábitos #motivación
+```
+**YouTube: etiquetas:** propósitos de año nuevo, hábitos, motivación, constancia, enero
+
+**YouTube Shorts: título:** Elige UNO solo ☝️ #shorts
+
+**TikTok: texto**
+```
+POV: 1 de enero y apuntas 10 propósitos 📝… en febrero, ninguno 😅 Elige UNO.
+#propósitos #añonuevo #hábitos #motivación #fyp
+```
+**TikTok: texto de portada:** ¿Otra vez en febrero? 📉
+
+---
+
+## 22. Dos estudiantes
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-estudiantes-clickbait.jpg`
+
+**YouTube: título**
+Uno estudió 20 min al día. El otro no 📚
+
+**YouTube: descripción**
+```
+Dos estudiantes. Mismo examen en un mes. Uno dice "queda mucho tiempo". El otro, 20 minutos al día 📚 Mira el final.
+¿Cuál de los dos eres hoy? 👇
+#estudiar #examen #motivación #disciplina
+```
+**YouTube: etiquetas:** estudiar, examen, motivación, disciplina, estudiantes
+
+**YouTube Shorts: título:** Uno estudió, el otro no 📚 #shorts
+
+**TikTok: texto**
+```
+Dos estudiantes, mismo examen 📚 Uno: "queda mucho tiempo" 😏 El otro: 20 min al día… mira el final 👀
+#estudiar #examen #motivación #estudiantes #fyp
+```
+**TikTok: texto de portada:** ¿Cuál eres tú? 📚
+
+---
+
+## 23. Dos despertadores
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-despertadores-clickbait.jpg`
+
+**YouTube: título**
+6:00 AM: uno apaga la alarma, el otro… ⏰
+
+**YouTube: descripción**
+```
+Seis de la mañana. Suenan dos despertadores ⏰ Uno: "cinco minutos más". El otro sale a correr. Un año después…
+¿Qué harás mañana a las seis? 👇
+#madrugar #disciplina #hábitos #motivación
+```
+**YouTube: etiquetas:** madrugar, disciplina, rutina de mañana, hábitos, motivación
+
+**YouTube Shorts: título:** 5 min más vs 6:00 AM ⏰ #shorts
+
+**TikTok: texto**
+```
+POV: suena la alarma a las 6 ⏰ Uno: "5 minutos más" 😴 El otro: agua fría y a correr 🏃 Un año después…
+#madrugar #disciplina #hábitos #motivación #fyp
+```
+**TikTok: texto de portada:** 5 min más vs 6:00 AM ⏰
+
+---
+
+## 24. Dos pagas
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-pagas-clickbait.jpg`
+
+**YouTube: título**
+Misma paga. 5 años después… 💸
+
+**YouTube: descripción**
+```
+Dos amigos, la misma paga 💸 Uno se lo gasta todo el primer finde. El otro guarda una parte. Cinco años después, la diferencia es brutal.
+¿Qué harás con tu próxima paga? 👇
+#ahorrar #dinero #finanzas #hábitos
+```
+**YouTube: etiquetas:** ahorrar, dinero, finanzas para jóvenes, paga, hábitos
+
+**YouTube Shorts: título:** Lo gasta vs lo guarda 💸 #shorts
+
+**TikTok: texto**
+```
+Misma paga 💸 Uno se la gasta en un finde 🛍️ El otro guarda una parte 🐷 Mira cómo acaban 5 años después 👀
+#ahorrar #dinero #finanzas #estudiantes #fyp
+```
+**TikTok: texto de portada:** Lo gasta vs lo guarda 💸
+
+---
+
+## 25. Dos excusas
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-excusas-clickbait.jpg`
+
+**YouTube: título**
+"No tengo tiempo" vs 10 minutos al día 🇬🇧
+
+**YouTube: descripción**
+```
+Dos personas quieren aprender inglés. Una dice "no tengo tiempo". La otra aprende diez palabras en el autobús 🚌 Seis meses después…
+¿Qué no tienes: tiempo o ganas? 👇
+#inglés #aprenderinglés #idiomas #motivación
+```
+**YouTube: etiquetas:** aprender inglés, idiomas, excusas, motivación, constancia
+
+**YouTube Shorts: título:** Sin tiempo vs 10 min al día 🇬🇧 #shorts
+
+**TikTok: texto**
+```
+"No tengo tiempo" 😮‍💨 vs 10 palabras en el bus 🚌 Seis meses después una pide café en Londres ☕🇬🇧
+#inglés #idiomas #aprenderinglés #motivación #fyp
+```
+**TikTok: texto de portada:** Sin tiempo vs 10 min 🇬🇧
+
+---
+
+## 26. Dos lunes
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-lunes-clickbait.jpg`
+
+**YouTube: título**
+"El lunes empiezo"… y nunca empezó 💪
+
+**YouTube: descripción**
+```
+Dos amigos quieren ponerse en forma. Uno: "el lunes empiezo". El otro hace 10 flexiones HOY 💪 Pasa un lunes. Y otro. Y otro…
+¿Cuál es tu lunes? 👇
+#gym #disciplina #motivación #hábitos
+```
+**YouTube: etiquetas:** ponerse en forma, gimnasio, empezar hoy, disciplina, motivación
+
+**YouTube Shorts: título:** El lunes… vs HOY 💪 #shorts
+
+**TikTok: texto**
+```
+Uno: "el lunes empiezo" 🗓️ El otro: 10 flexiones HOY 💪 Adivina quién sube las escaleras sin cansarse 👀
+#gym #disciplina #motivación #hábitos #fyp
+```
+**TikTok: texto de portada:** El lunes… vs HOY 💪
+
+---
+
+## Calendario sugerido
+- Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
+- Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
+- Mejores horas para estudiantes: al salir de clase (16:00–19:00) o por la noche (20:00–22:00), hora de tu país.
