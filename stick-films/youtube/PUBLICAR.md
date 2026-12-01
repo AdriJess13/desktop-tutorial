@@ -396,6 +396,58 @@ POV: discutiste con tu mejor amigo y ninguno escribe primero 📱💔 Dos palabr
 
 ---
 
+## 15. Tu cerebro
+
+**Miniatura:** `stick-films/youtube/miniatura-tu-cerebro-clickbait.jpg`
+
+**YouTube: título**
+¿La IA está pensando POR TI? 🧠
+
+**YouTube: descripción**
+```
+Copias. Pegas. Listo en un minuto… hasta que llega el examen y no hay pantalla 😶 La IA puede ayudarte a entender, pero si piensa por ti, tu cerebro se apaga.
+¿Quién piensa hoy, tú o la máquina? 👇
+#inteligenciaartificial #ia #estudiar #deberes
+```
+**YouTube: etiquetas:** inteligencia artificial, IA para estudiar, deberes con IA, examen, estudiantes
+
+**YouTube Shorts: título:** ¿Quién piensa, tú o la IA? 🧠 #shorts
+
+**TikTok: texto**
+```
+POV: haces todos los deberes con la IA 🤖✅… y llega el examen sin pantalla 😶🧠
+#ia #inteligenciaartificial #estudiar #examen #fyp
+```
+**TikTok: texto de portada:** ¿La IA piensa por ti? 🧠
+
+---
+
+## 16. Día 100
+
+**Miniatura:** `stick-films/youtube/miniatura-dia-100-clickbait.jpg`
+
+**YouTube: título**
+Día 1 vs Día 100 🎸 (nadie ve esto)
+
+**YouTube: descripción**
+```
+Día 1: suena fatal. Día 10: quieres dejarlo. Día 100: te piden otra 🎸 Nadie ve los días feos… pero sin ellos no existe el día 100.
+¿Qué vas a empezar hoy? 👇
+#dia1vsdia100 #disciplina #motivación #guitarra
+```
+**YouTube: etiquetas:** día 1 vs día 100, aprender guitarra, disciplina, constancia, motivación
+
+**YouTube Shorts: título:** Día 1 vs Día 100 🎸 #shorts
+
+**TikTok: texto**
+```
+Día 1 vs Día 100 🎸 Nadie ve los días feos… pero sin ellos no hay día 100 💪
+#dia1vsdia100 #guitarra #disciplina #motivación #fyp
+```
+**TikTok: texto de portada:** Día 1 vs Día 100 🎸
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
