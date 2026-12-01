@@ -448,6 +448,136 @@ Día 1 vs Día 100 🎸 Nadie ve los días feos… pero sin ellos no hay día 10
 
 ---
 
+## 17. Una partida más
+
+**Miniatura:** `stick-films/youtube/miniatura-una-partida-mas-clickbait.jpg`
+
+**YouTube: título**
+Son las 3 AM y sigo jugando… 🎮
+
+**YouTube: descripción**
+```
+Una partida más. Solo una… y son las 3 de la mañana 😵 El juego no tiene final. Tú sí necesitas uno.
+¿Quién juega con quién? 👇
+#videojuegos #gaming #dormir #estudiantes
+```
+**YouTube: etiquetas:** videojuegos, gaming, dormir poco, adicción al móvil, estudiantes
+
+**YouTube Shorts: título:** Una partida más… 😵🎮 #shorts
+
+**TikTok: texto**
+```
+POV: "una partida más" 🎮… y son las 3 AM 😵 Mañana hay clase.
+#gaming #videojuegos #estudiantes #dormir #fyp
+```
+**TikTok: texto de portada:** Son las 3 AM… 🎮
+
+---
+
+## 18. El comentario
+
+**Miniatura:** `stick-films/youtube/miniatura-el-comentario-clickbait.jpg`
+
+**YouTube: título**
+Escribí esto… y no durmió 💔
+
+**YouTube: descripción**
+```
+Un comentario "gracioso". Otros se ríen y añaden más… y al otro lado alguien lo lee todo 💔 Detrás de cada perfil hay una persona.
+¿Se lo dirías a la cara? 👇
+#ciberacoso #redessociales #empatía #bullying
+```
+**YouTube: etiquetas:** ciberacoso, bullying, redes sociales, empatía, comentarios
+
+**YouTube Shorts: título:** Lo leyó todo… 💔 #shorts
+
+**TikTok: texto**
+```
+POV: escribes algo "gracioso" 😏… y al otro lado alguien lo lee todo 💔
+#ciberacoso #empatía #redessociales #bullying #fyp
+```
+**TikTok: texto de portada:** Lo leyó todo… 💔
+
+---
+
+## 19. La hucha
+
+**Miniatura:** `stick-films/youtube/miniatura-la-hucha-clickbait.jpg`
+
+**YouTube: título**
+¿Por qué SIEMPRE me quedo sin dinero? 💸
+
+**YouTube: descripción**
+```
+Te dan dinero y desaparece 💸 Un capricho, otro… y a final de mes, bolsillos vacíos. Hasta que guardas una moneda. Solo una.
+¿Cuál es tu primera moneda? 👇
+#ahorrar #dinero #finanzas #estudiantes
+```
+**YouTube: etiquetas:** ahorrar dinero, finanzas para jóvenes, hucha, consejos de dinero, estudiantes
+
+**YouTube Shorts: título:** Una moneda al día 🐷 #shorts
+
+**TikTok: texto**
+```
+POV: te dan la paga y a los 3 días ya no queda nada 💸 Una moneda al día lo cambia todo 🐷
+#ahorrar #dinero #finanzas #estudiantes #fyp
+```
+**TikTok: texto de portada:** ¿Siempre sin dinero? 💸
+
+---
+
+## 20. Gracias
+
+**Miniatura:** `stick-films/youtube/miniatura-gracias-clickbait.jpg`
+
+**YouTube: título**
+¿Cuándo fue la última vez que dijiste esto? 🥹
+
+**YouTube: descripción**
+```
+El desayuno listo, la ropa limpia, alguien que te espera… y tú respondes "bien" sin mirar 🥹 Detrás de cada cosa hay alguien.
+¿A quién le debes un gracias? 👇
+#gracias #familia #navidad #valores
+```
+**YouTube: etiquetas:** dar las gracias, familia, gratitud, navidad, valores
+
+**YouTube Shorts: título:** Dile esta palabra hoy 🥹 #shorts
+
+**TikTok: texto**
+```
+POV: tu madre te pregunta qué tal y tú ni levantas la vista del móvil 📱🥹 Hoy dile gracias.
+#gracias #familia #navidad #gratitud #fyp
+```
+**TikTok: texto de portada:** ¿Le diste las gracias? 🥹
+
+---
+
+## 21. Enero
+
+**Miniatura:** `stick-films/youtube/miniatura-enero-clickbait.jpg`
+
+**YouTube: título**
+Por qué tus propósitos mueren en febrero 📉
+
+**YouTube: descripción**
+```
+Gimnasio, inglés, leer, dormir pronto… y en febrero la lista está en un cajón 📉 No fallaste tú: la lista era demasiado grande.
+¿Cuál es tu único propósito? 👇
+#propósitos #añonuevo #hábitos #motivación
+```
+**YouTube: etiquetas:** propósitos de año nuevo, hábitos, motivación, constancia, enero
+
+**YouTube Shorts: título:** Elige UNO solo ☝️ #shorts
+
+**TikTok: texto**
+```
+POV: 1 de enero y apuntas 10 propósitos 📝… en febrero, ninguno 😅 Elige UNO.
+#propósitos #añonuevo #hábitos #motivación #fyp
+```
+**TikTok: texto de portada:** ¿Otra vez en febrero? 📉
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
