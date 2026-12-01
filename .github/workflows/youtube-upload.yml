@@ -2,8 +2,10 @@ name: Subir Shorts a YouTube
 
 on:
   workflow_dispatch: {}          # botón "Run workflow" para subir uno ya
-  schedule:
-    - cron: "37 18 * * *"        # cada día a las 19:37 (hora de España en invierno)
+  schedule:                      # horas en UTC; en España (invierno) son 13:07, 17:07 y 20:37
+    - cron: "7 12 * * *"
+    - cron: "7 16 * * *"
+    - cron: "37 19 * * *"
 
 permissions:
   contents: write                # para marcar el vídeo como subido en youtube-queue.json
