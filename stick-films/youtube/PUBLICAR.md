@@ -578,6 +578,136 @@ POV: 1 de enero y apuntas 10 propósitos 📝… en febrero, ninguno 😅 Elige 
 
 ---
 
+## 22. Dos estudiantes
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-estudiantes-clickbait.jpg`
+
+**YouTube: título**
+Uno estudió 20 min al día. El otro no 📚
+
+**YouTube: descripción**
+```
+Dos estudiantes. Mismo examen en un mes. Uno dice "queda mucho tiempo". El otro, 20 minutos al día 📚 Mira el final.
+¿Cuál de los dos eres hoy? 👇
+#estudiar #examen #motivación #disciplina
+```
+**YouTube: etiquetas:** estudiar, examen, motivación, disciplina, estudiantes
+
+**YouTube Shorts: título:** Uno estudió, el otro no 📚 #shorts
+
+**TikTok: texto**
+```
+Dos estudiantes, mismo examen 📚 Uno: "queda mucho tiempo" 😏 El otro: 20 min al día… mira el final 👀
+#estudiar #examen #motivación #estudiantes #fyp
+```
+**TikTok: texto de portada:** ¿Cuál eres tú? 📚
+
+---
+
+## 23. Dos despertadores
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-despertadores-clickbait.jpg`
+
+**YouTube: título**
+6:00 AM: uno apaga la alarma, el otro… ⏰
+
+**YouTube: descripción**
+```
+Seis de la mañana. Suenan dos despertadores ⏰ Uno: "cinco minutos más". El otro sale a correr. Un año después…
+¿Qué harás mañana a las seis? 👇
+#madrugar #disciplina #hábitos #motivación
+```
+**YouTube: etiquetas:** madrugar, disciplina, rutina de mañana, hábitos, motivación
+
+**YouTube Shorts: título:** 5 min más vs 6:00 AM ⏰ #shorts
+
+**TikTok: texto**
+```
+POV: suena la alarma a las 6 ⏰ Uno: "5 minutos más" 😴 El otro: agua fría y a correr 🏃 Un año después…
+#madrugar #disciplina #hábitos #motivación #fyp
+```
+**TikTok: texto de portada:** 5 min más vs 6:00 AM ⏰
+
+---
+
+## 24. Dos pagas
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-pagas-clickbait.jpg`
+
+**YouTube: título**
+Misma paga. 5 años después… 💸
+
+**YouTube: descripción**
+```
+Dos amigos, la misma paga 💸 Uno se lo gasta todo el primer finde. El otro guarda una parte. Cinco años después, la diferencia es brutal.
+¿Qué harás con tu próxima paga? 👇
+#ahorrar #dinero #finanzas #hábitos
+```
+**YouTube: etiquetas:** ahorrar, dinero, finanzas para jóvenes, paga, hábitos
+
+**YouTube Shorts: título:** Lo gasta vs lo guarda 💸 #shorts
+
+**TikTok: texto**
+```
+Misma paga 💸 Uno se la gasta en un finde 🛍️ El otro guarda una parte 🐷 Mira cómo acaban 5 años después 👀
+#ahorrar #dinero #finanzas #estudiantes #fyp
+```
+**TikTok: texto de portada:** Lo gasta vs lo guarda 💸
+
+---
+
+## 25. Dos excusas
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-excusas-clickbait.jpg`
+
+**YouTube: título**
+"No tengo tiempo" vs 10 minutos al día 🇬🇧
+
+**YouTube: descripción**
+```
+Dos personas quieren aprender inglés. Una dice "no tengo tiempo". La otra aprende diez palabras en el autobús 🚌 Seis meses después…
+¿Qué no tienes: tiempo o ganas? 👇
+#inglés #aprenderinglés #idiomas #motivación
+```
+**YouTube: etiquetas:** aprender inglés, idiomas, excusas, motivación, constancia
+
+**YouTube Shorts: título:** Sin tiempo vs 10 min al día 🇬🇧 #shorts
+
+**TikTok: texto**
+```
+"No tengo tiempo" 😮‍💨 vs 10 palabras en el bus 🚌 Seis meses después una pide café en Londres ☕🇬🇧
+#inglés #idiomas #aprenderinglés #motivación #fyp
+```
+**TikTok: texto de portada:** Sin tiempo vs 10 min 🇬🇧
+
+---
+
+## 26. Dos lunes
+
+**Miniatura:** `stick-films/youtube/miniatura-dos-lunes-clickbait.jpg`
+
+**YouTube: título**
+"El lunes empiezo"… y nunca empezó 💪
+
+**YouTube: descripción**
+```
+Dos amigos quieren ponerse en forma. Uno: "el lunes empiezo". El otro hace 10 flexiones HOY 💪 Pasa un lunes. Y otro. Y otro…
+¿Cuál es tu lunes? 👇
+#gym #disciplina #motivación #hábitos
+```
+**YouTube: etiquetas:** ponerse en forma, gimnasio, empezar hoy, disciplina, motivación
+
+**YouTube Shorts: título:** El lunes… vs HOY 💪 #shorts
+
+**TikTok: texto**
+```
+Uno: "el lunes empiezo" 🗓️ El otro: 10 flexiones HOY 💪 Adivina quién sube las escaleras sin cansarse 👀
+#gym #disciplina #motivación #hábitos #fyp
+```
+**TikTok: texto de portada:** El lunes… vs HOY 💪
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
