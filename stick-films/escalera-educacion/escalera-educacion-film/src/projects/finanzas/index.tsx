@@ -8,6 +8,7 @@ import { MIO_FRAMES, MioquimiaFilm } from "./MioquimiaFilm";
 import { SEMILLA_FRAMES, SemillaFilm } from "./SemillaFilm";
 import { PLAZOS_FRAMES, PlazosFilm } from "./PlazosFilm";
 import { SUELDO_FRAMES, SueldoFilm } from "./SueldoFilm";
+import { MISMO_FRAMES, MismoSueldoFilm } from "./MismoSueldoFilm";
 export const FinanzasRoot: React.FC = () => (
   <Folder name="finanzas">
     <Composition id="bola-de-nieve-SHORT" component={BolaFilm} width={1440} height={2560} fps={30} durationInFrames={BOLA_FRAMES} />
@@ -17,6 +18,7 @@ export const FinanzasRoot: React.FC = () => (
     <Composition id="la-semilla-SHORT" component={SemillaFilm} width={1440} height={2560} fps={30} durationInFrames={SEMILLA_FRAMES} />
     <Composition id="plazos-SHORT" component={PlazosFilm} width={1440} height={2560} fps={30} durationInFrames={PLAZOS_FRAMES} />
     <Composition id="sueldo-en-tres-SHORT" component={SueldoFilm} width={1440} height={2560} fps={30} durationInFrames={SUELDO_FRAMES} />
+    <Composition id="mismo-sueldo-SHORT" component={MismoSueldoFilm} width={1440} height={2560} fps={30} durationInFrames={MISMO_FRAMES} />
     <Composition id="SUSCRIBETE-END" component={EndCard} width={1440} height={2560} fps={30} durationInFrames={END_FRAMES} />
   </Folder>
 );

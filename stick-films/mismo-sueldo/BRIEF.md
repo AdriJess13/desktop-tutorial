@@ -1,0 +1,3 @@
+# Mismo sueldo — pantalla partida (9:16 nativo, español)
+Formato de comparación arriba/abajo con contador de meses en el centro y subtítulos arriba con la palabra clave recuadrada. Dos personas, mismo sueldo, una diferencia: 50 € al mes. Arriba los aparta al cobrar; abajo «ahorra lo que sobre». En el mes 8 se rompe la lavadora: arriba la paga con el bote y sigue tranquila; abajo, tarjeta e intereses. Final: paseo nocturno, una ligera y otra arrastrando una bola con %. Estética monocroma con acentos dorado/rojo.
+Voz Brian (eleven_v4), música `music_hope`. Cierre «¡Suscríbete para más!». Código: `escalera-educacion-film/src/projects/finanzas/MismoSueldoFilm.tsx`.

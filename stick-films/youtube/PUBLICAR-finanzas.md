@@ -115,3 +115,21 @@ POV: cobras y a los 10 días no sabes en qué se te fue 😶 Prueba esto 👇
 ```
 **Texto de portada:** Tu sueldo en 3 trozos 🥧
 **Comentario fijado:** ¿Tu reparto real se parece al 50/30/20?
+
+---
+
+## 7. Mismo sueldo (pantalla partida)
+**Shorts: título:** Mismo sueldo. Una diferencia: 50 € 😳 #shorts
+**Descripción:**
+```
+Dos personas, mismo sueldo. Una aparta 50 € al cobrar; la otra "ahorra lo que sobre". En el mes 8 se rompe la lavadora… 🧺💸
+50 € no te hacen rico. Te dan calma. ¿Eres el de arriba o el de abajo? 👇
+#ahorro #finanzaspersonales #fondodeemergencia #dinero #shorts
+```
+**TikTok:**
+```
+Arriba: aparta 50 € al cobrar. Abajo: "ya ahorraré lo que sobre" 😬 Mira el mes 8 👀 ¿Arriba o abajo?
+#ahorro #finanzas #dinero #fyp
+```
+**Texto de portada:** Mismo sueldo. 50 € de diferencia
+**Comentario fijado:** Sé sincero: ¿arriba o abajo? 👇
