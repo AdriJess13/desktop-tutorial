@@ -1,0 +1,36 @@
+name: Subir Shorts a YouTube
+
+on:
+  workflow_dispatch: {}          # botón "Run workflow" para subir uno ya
+  schedule:                      # horas en UTC; en España (invierno) son 13:07, 17:07 y 20:37
+    - cron: "7 12 * * *"
+    - cron: "7 16 * * *"
+    - cron: "37 19 * * *"
+
+permissions:
+  contents: write                # para marcar el vídeo como subido en youtube-queue.json
+
+concurrency: youtube-upload
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-api-python-client==2.151.0 google-auth==2.36.0
+      - name: Subir el siguiente Short
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          UPLOADS_PER_RUN: "1"
+        run: python scripts/youtube_upload.py
+      - name: Guardar la cola
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add youtube-queue.json
+          git diff --cached --quiet || (git commit -m "Cola de YouTube: vídeo subido" && git push)

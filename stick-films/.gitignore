@@ -1,0 +1,4 @@
+node_modules/
+*.tmp.mp4
+*_raw.mp4
+*.tmp_sheet.jpg
