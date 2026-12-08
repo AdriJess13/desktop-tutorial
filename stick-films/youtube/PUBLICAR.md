@@ -708,6 +708,84 @@ Uno: "el lunes empiezo" 🗓️ El otro: 10 flexiones HOY 💪 Adivina quién su
 
 ---
 
+## 27. El 1% (3D)
+
+**Miniatura:** `stick-films/youtube/miniatura-uno-por-ciento-clickbait.jpg`
+
+**YouTube: título**
+Mejora 1% al día y mira lo que pasa 📈
+
+**YouTube: descripción**
+```
+1% al día parece nada… pero en un año eres 37 veces mejor 📈 (1,01³⁶⁵ ≈ 37,8). Y si empeoras 1% al día, casi desapareces.
+¿Qué 1% vas a sumar hoy? 👇
+#motivación #hábitos #disciplina #mejoracontinua
+```
+**YouTube: etiquetas:** mejorar 1 por ciento, hábitos, disciplina, motivación, crecimiento personal
+
+**YouTube Shorts: título:** 1% al día = x37 📈 #shorts
+
+**TikTok: texto**
+```
+1% al día parece NADA… hasta que haces las cuentas 🤯📈 365 días después eres 37 veces mejor.
+#motivación #hábitos #disciplina #3d #fyp
+```
+**TikTok: texto de portada:** 1% al día = x37 📈
+
+---
+
+## 28. A un metro (3D)
+
+**Miniatura:** `stick-films/youtube/miniatura-a-un-metro-clickbait.jpg`
+
+**YouTube: título**
+Se rindió a 1 metro del diamante 💎
+
+**YouTube: descripción**
+```
+Dos mineros. Cavan y cavan… uno se rinde y se da la vuelta. Estaba a un metro 💎 Muchas veces no fallas: solo paras demasiado pronto.
+¿Cuánto te falta para tu diamante? 👇
+#nuncaterindas #motivación #disciplina #éxito
+```
+**YouTube: etiquetas:** no rendirse, motivación, perseverancia, éxito, disciplina
+
+**YouTube Shorts: título:** Estaba a 1 metro… 💎 #shorts
+
+**TikTok: texto**
+```
+POV: te rindes justo antes de conseguirlo 😩💎 Estaba a UN metro…
+#nuncaterindas #motivación #disciplina #3d #fyp
+```
+**TikTok: texto de portada:** ¡A 1 metro! 💎
+
+---
+
+## 29. Zona de confort (3D)
+
+**Miniatura:** `stick-films/youtube/miniatura-zona-de-confort-clickbait.jpg`
+
+**YouTube: título**
+Sal de aquí… y mira lo que pasa 🔥
+
+**YouTube: descripción**
+```
+Tu círculo: todo fácil, nada da miedo… y no pasa nada 🛋️ Fuera: hablar en público, empezar algo nuevo, equivocarte. Da un paso.
+¿Cuál va a ser tu primer paso fuera? 👇
+#zonadeconfort #motivación #crecimientopersonal #miedo
+```
+**YouTube: etiquetas:** zona de confort, salir de la zona de confort, miedo, crecimiento personal, motivación
+
+**YouTube Shorts: título:** Sal de tu círculo 🔥 #shorts
+
+**TikTok: texto**
+```
+POV: llevas meses en tu zona de confort 🛋️ Da un paso fuera… y mira lo que pasa 🔥
+#zonadeconfort #motivación #crecimientopersonal #3d #fyp
+```
+**TikTok: texto de portada:** Sal de aquí 🔥
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
