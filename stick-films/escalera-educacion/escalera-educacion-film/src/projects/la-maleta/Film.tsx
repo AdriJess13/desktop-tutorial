@@ -7,6 +7,7 @@ import { Box, Glow } from "../_3d/props3d";
 import { Film3D, Shot3D } from "../_3d/shell";
 import { Car, Chair, City, Fedora, Hall, HangLamp, MoneyStack, Rain, Street, StreetLamp, Suitcase, SUIT, SUIT2, RED, GOLD, Table } from "../_3d/mafia";
 import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { WORDS as OLD_WORDS } from "./words_old";
 
 // "La maleta" (9:16, 3D noir, Spanish): an original mafia-style parable about loyalty. Rainy city at night; the boss, who trusts no
 // one, hands the new guy a suitcase: "keep it till tomorrow". The kid imagines it full of money (gold glow, bills floating). That
@@ -172,7 +173,7 @@ const SHOTS: Shot3D[] = [
   } },
 ];
 
-export const LaMaletaFilm: React.FC = () => <Film3D slug="la-maleta" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} music="music_noir" amb="amb_city_night" />;
+export const LaMaletaFilm: React.FC = () => <Film3D slug="la-maleta" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} oldWords={OLD_WORDS} music="music_noir" amb="amb_city_night" />;
 
 export const LaMaletaThumb: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#0b090f" }}>

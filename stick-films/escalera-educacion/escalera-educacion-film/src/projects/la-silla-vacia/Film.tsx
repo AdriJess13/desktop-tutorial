@@ -7,6 +7,7 @@ import { Box, Glow } from "../_3d/props3d";
 import { Cake, Car, Chair, City, Fedora, Hall, Rain, Street, Table, GOLD } from "../_3d/mafia";
 import { Film3D, Shot3D } from "../_3d/shell";
 import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { WORDS as OLD_WORDS } from "./words_old";
 
 // "La silla vacía" (9:16, 3D noir, Spanish): an original parable about fear vs respect. The most powerful man in the city (white suit,
 // gold hatband) looks over the skyline from his rooftop. Cars, suits, a mansion with a hundred lit windows. Everyone fears him; his men
@@ -185,7 +186,7 @@ const SHOTS: Shot3D[] = [
   ) },
 ];
 
-export const LaSillaVaciaFilm: React.FC = () => <Film3D slug="la-silla-vacia" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} music="music_noir" amb="amb_room_tone" />;
+export const LaSillaVaciaFilm: React.FC = () => <Film3D slug="la-silla-vacia" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} oldWords={OLD_WORDS} music="music_noir" amb="amb_room_tone" />;
 
 export const LaSillaVaciaThumb: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#0e0a0c" }}>

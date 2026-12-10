@@ -7,6 +7,7 @@ import { Box, Glow } from "../_3d/props3d";
 import { Film3D, Shot3D } from "../_3d/shell";
 import { Car, City, Fedora, Hall, Rain, Street, StreetLamp, GOLD, MONEY } from "../_3d/mafia";
 import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { WORDS as OLD_WORDS } from "./words_old";
 
 // "El niño que no se vendió" (9:16, 3D noir, Spanish): an original story with a twist. A ten-year-old (teal scarf) sees men in a rainy
 // alley loading crates into a black car. The man in the white suit crouches and presses a bill into his hand: "you saw nothing". The
@@ -183,7 +184,7 @@ const SHOTS: Shot3D[] = [
   ) },
 ];
 
-export const ElNinoYElJuezFilm: React.FC = () => <Film3D slug="el-nino-y-el-juez" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} music="music_noir" amb="amb_city_night" />;
+export const ElNinoYElJuezFilm: React.FC = () => <Film3D slug="el-nino-y-el-juez" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} oldWords={OLD_WORDS} music="music_noir" amb="amb_city_night" />;
 
 // thumbnail: left — the man in the white suit holding a bill out to the boy; right — the old man in cuffs before the judge; "EL JUEZ ERA…"
 export const ElNinoYElJuezThumb: React.FC = () => (

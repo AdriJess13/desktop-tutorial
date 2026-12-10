@@ -7,6 +7,7 @@ import { Box, Glow } from "../_3d/props3d";
 import { Film3D, Shot3D } from "../_3d/shell";
 import { Bars, Car, City, Fedora, MoneyStack, PizzaBox, Rain, Sirens, Street, StreetLamp, SUIT, RED, GOLD } from "../_3d/mafia";
 import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { WORDS as OLD_WORDS } from "./words_old";
 
 // "Dinero fácil" (9:16, 3D noir, Spanish): an original street parable. Two brothers, same block, same need, under one street lamp.
 // One joins the gang: a dark suit and hat, a shiny car, cash in hand, goons nodding. The other delivers pizzas in the rain while the
@@ -146,7 +147,7 @@ const SHOTS: Shot3D[] = [
   ) },
 ];
 
-export const DineroFacilFilm: React.FC = () => <Film3D slug="dinero-facil" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} music="music_noir" amb="amb_city_night" />;
+export const DineroFacilFilm: React.FC = () => <Film3D slug="dinero-facil" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} oldWords={OLD_WORDS} music="music_noir" amb="amb_city_night" />;
 
 export const DineroFacilThumb: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#07060c" }}>
