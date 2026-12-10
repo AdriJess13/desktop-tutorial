@@ -56,7 +56,7 @@ export type FigProps = {
   coat: string; mood?: Mood; blink?: number; look?: [number, number];
   armL?: number; armR?: number; elbowL?: number; elbowR?: number; spreadL?: number; spreadR?: number;
   walk?: number; bob?: number; tilt?: number; lean?: number;
-  holdR?: React.ReactNode; hair?: string; hat?: React.ReactNode; sit?: boolean;
+  holdR?: React.ReactNode; hair?: string; hat?: React.ReactNode; sit?: boolean; tie?: string;
 };
 // one arm or leg: upper segment from the joint, lower segment from the elbow/knee; angles in degrees, + = forward
 const Limb: React.FC<{ a: number; b: number; spread?: number; len?: number; end: React.ReactNode; side: 1 | -1 }> = ({ a, b, spread = 0, len = 0.34, end, side }) => (
@@ -69,7 +69,7 @@ const Limb: React.FC<{ a: number; b: number; spread?: number; len?: number; end:
   </group>
 );
 export const Fig: React.FC<FigProps> = ({ x = 0, z = 0, y = 0, yaw = 0, s = 1, coat, mood = "neutral", blink = 1, look = [0, 0],
-  armL = 8, armR = 8, elbowL = 0, elbowR = 0, spreadL = 8, spreadR = 8, walk = 0, bob = 0, tilt = 0, lean = 0, holdR, hair = "#16161d", hat, sit = false }) => {
+  armL = 8, armR = 8, elbowL = 0, elbowR = 0, spreadL = 8, spreadR = 8, walk = 0, bob = 0, tilt = 0, lean = 0, holdR, hair = "#16161d", hat, sit = false, tie }) => {
   const coatMat = useMemo(() => new THREE.MeshPhysicalMaterial({ color: coat, roughness: 0.55, clearcoat: 0.25 }), [coat]);
   const sw = walk ? Math.sin(walk) : 0;
   const legA = sit ? 85 : sw * 32, legB = sit ? 85 : -sw * 32;
@@ -89,7 +89,7 @@ export const Fig: React.FC<FigProps> = ({ x = 0, z = 0, y = 0, yaw = 0, s = 1, c
         ))}
         {/* coat */}
         <Outlined geo={G.coat} mat={coatMat} position={[0, 1.08, 0]} scale={[1, 1, 0.78]} w={0.04} />
-        <mesh position={[0, 1.08, 0.175]}><boxGeometry args={[0.012, 0.5, 0.01]} /><meshBasicMaterial color={INK} /></mesh>
+        {tie ? <group><mesh position={[0, 1.2, 0.18]}><boxGeometry args={[0.16, 0.28, 0.01]} /><meshStandardMaterial color="#f2efe6" /></mesh><mesh position={[0, 1.17, 0.19]} rotation={[0, 0, Math.PI / 4]}><boxGeometry args={[0.06, 0.06, 0.012]} /><meshStandardMaterial color={tie} /></mesh><mesh position={[0, 1.08, 0.19]}><boxGeometry args={[0.05, 0.18, 0.012]} /><meshStandardMaterial color={tie} /></mesh></group> : <mesh position={[0, 1.08, 0.175]}><boxGeometry args={[0.012, 0.5, 0.01]} /><meshBasicMaterial color={INK} /></mesh>}
         {/* arms from shoulders */}
         <group position={[-0.25, 1.34, 0]}><Limb a={armL} b={elbowL} spread={spreadL} len={0.3} side={-1} end={<Outlined geo={G.hand} mat={white} />} /></group>
         <group position={[0.25, 1.34, 0]}><Limb a={armR} b={elbowR} spread={spreadR} len={0.3} side={1} end={<group><Outlined geo={G.hand} mat={white} />{holdR}</group>} /></group>
