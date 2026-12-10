@@ -786,6 +786,110 @@ POV: llevas meses en tu zona de confort 🛋️ Da un paso fuera… y mira lo qu
 
 ---
 
+## 30. La maleta (3D mafia)
+
+**Miniatura:** `stick-films/youtube/miniatura-la-maleta-clickbait.jpg`
+
+**YouTube: título**
+El jefe le dio una maleta… y pasó esto 💼
+
+**YouTube: descripción**
+```
+El jefe no confiaba en nadie. Le dio al nuevo una maleta: "guárdala hasta mañana". Todos apostaban a que desaparecería… 💼 Mira el final.
+La lealtad no se compra. Se demuestra. 👇
+#historias #lealtad #mafia #motivación
+```
+**YouTube: etiquetas:** historias de mafia, lealtad, historia con moraleja, animación 3d, motivación
+
+**YouTube Shorts: título:** La prueba del jefe 💼 #shorts
+
+**TikTok: texto**
+```
+El jefe le da una maleta al nuevo y le dice "guárdala hasta mañana" 💼 Todos apuestan a que huye… 😳 Mira el final
+#historias #mafia #lealtad #3d #fyp
+```
+**TikTok: texto de portada:** El jefe le puso a prueba…
+
+---
+
+## 31. Dinero fácil (3D mafia)
+
+**Miniatura:** `stick-films/youtube/miniatura-dinero-facil-clickbait.jpg`
+
+**YouTube: título**
+Uno eligió el dinero fácil… mira cómo acabó 💸
+
+**YouTube: descripción**
+```
+Dos hermanos, mismo barrio, misma necesidad. Uno entró en la banda; el otro repartía pizzas bajo la lluvia 🍕 Un año después…
+El dinero fácil sale caro. Siempre. ¿Qué camino eliges? 👇
+#historias #dinerofacil #decisiones #motivación
+```
+**YouTube: etiquetas:** dinero fácil, historias con moraleja, decisiones, mafia, animación 3d
+
+**YouTube Shorts: título:** Dinero fácil… sale caro 💸 #shorts
+
+**TikTok: texto**
+```
+Dos hermanos: uno se une a la banda 😎💸 el otro reparte pizzas bajo la lluvia 🍕 Un año después… 🚨
+#historias #dinerofacil #mafia #3d #fyp
+```
+**TikTok: texto de portada:** Dinero fácil…
+
+---
+
+## 32. La silla vacía (3D mafia)
+
+**Miniatura:** `stick-films/youtube/miniatura-la-silla-vacia-clickbait.jpg`
+
+**YouTube: título**
+Lo tenía TODO… menos esto 🪑
+
+**YouTube: descripción**
+```
+El hombre más poderoso de la ciudad preparó una mesa enorme para su cumpleaños. Esperó una hora. Dos… 🪑 Las sillas seguían vacías.
+El miedo da poder. El respeto da gente. ¿A quién tienes en tu mesa? 👇
+#historias #respeto #reflexión #mafia
+```
+**YouTube: etiquetas:** historias con moraleja, respeto, poder, soledad, animación 3d
+
+**YouTube Shorts: título:** Nadie vino… 🪑 #shorts
+
+**TikTok: texto**
+```
+El jefe más temido de la ciudad prepara su cumpleaños 🎂… y nadie viene 🪑 El miedo da poder, pero no gente.
+#historias #reflexion #mafia #3d #fyp
+```
+**TikTok: texto de portada:** Nadie vino…
+
+---
+
+## 33. El niño que no se vendió (3D mafia)
+
+**Miniatura:** `stick-films/youtube/miniatura-el-nino-y-el-juez-clickbait.jpg`
+
+**YouTube: título**
+Le dieron dinero para callar… 20 años después ⚖️
+
+**YouTube: descripción**
+```
+Tenía diez años cuando lo vio todo. El hombre del traje blanco le puso un billete en la mano: "tú no has visto nada". El niño lo dejó caer… ⚖️ Mira el final.
+Hay cosas que el dinero no compra. 👇
+#historias #integridad #justicia #motivación
+```
+**YouTube: etiquetas:** historias con giro, integridad, justicia, mafia, animación 3d
+
+**YouTube Shorts: título:** El juez era aquel niño ⚖️ #shorts
+
+**TikTok: texto**
+```
+Un mafioso le da dinero a un niño para que calle 💵🤫 El niño lo tira al suelo… 20 años después ⚖️😳
+#historias #justicia #mafia #3d #fyp
+```
+**TikTok: texto de portada:** El juez era aquel niño…
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
