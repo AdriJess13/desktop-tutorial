@@ -890,6 +890,32 @@ Un mafioso le da dinero a un niño para que calle 💵🤫 El niño lo tira al s
 
 ---
 
+## 34. Cayó por un contable (historia real, 3D)
+
+**Miniatura:** `stick-films/youtube/miniatura-capone-y-el-contable-clickbait.jpg`
+
+**YouTube: título**
+No lo atrapó la policía… sino un contable 📒 (historia real)
+
+**YouTube: descripción**
+```
+Chicago, años veinte. Al Capone controlaba la ciudad y nunca dejaba pruebas. Pero un agente de Hacienda, Frank J. Wilson, no buscaba armas: buscaba números. En 1930 encontró un viejo libro de cuentas… y en 1931 Capone fue condenado a once años de cárcel. No por sus crímenes: por no pagar impuestos. 📒
+Los grandes también caen por los detalles. 👇
+#historiareal #alcapone #historia #curiosidades
+```
+**YouTube: etiquetas:** historia real, al capone, frank wilson, evasión de impuestos, chicago años 20, animación 3d
+
+**YouTube Shorts: título:** Capone no cayó por la policía… sino por esto 📒 #shorts
+
+**TikTok: texto**
+```
+El gánster más temido de Chicago 🎩 no cayó por la policía… sino por un contable con un libro de cuentas 📒😳 HISTORIA REAL
+#historiareal #alcapone #historia #3d #fyp
+```
+**TikTok: texto de portada:** Cayó por un contable…
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
