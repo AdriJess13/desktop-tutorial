@@ -7,6 +7,7 @@ import { Box, Glow } from "../_3d/props3d";
 import { Film3D, Shot3D } from "../_3d/shell";
 import { Bars, Car, City, Fedora, Hall, HangLamp, MoneyStack, Rain, Street, StreetLamp, GOLD } from "../_3d/mafia";
 import { CHUNKS, VOICE_END, WORDS } from "./words";
+import { WORDS as OLD_WORDS } from "./words_old";
 
 // "Capone y el contable" (9:16, 3D noir, Spanish) — a TRUE story, kept to verified facts: Al Capone ran Chicago in the 1920s and kept
 // himself off paper; IRS Special Agent Frank J. Wilson spent months on financial records; in 1930 he found a ledger of a gambling
@@ -189,7 +190,7 @@ const Vintage: React.FC<{ f: number }> = ({ f }) => (
   </>
 );
 
-export const CaponeYElContableFilm: React.FC = () => <Film3D slug="capone-y-el-contable" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} music="music_noir" amb="amb_city_night" overlay={(f) => <Vintage f={f} />} />;
+export const CaponeYElContableFilm: React.FC = () => <Film3D slug="capone-y-el-contable" total={FILM_FRAMES} voiceEnd={VOICE_END} words={WORDS} chunks={CHUNKS} sfx={SFX} shots={SHOTS} oldWords={OLD_WORDS} music="music_noir" amb="amb_city_night" overlay={(f) => <Vintage f={f} />} />;
 
 export const CaponeYElContableThumb: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#120c08" }}>
