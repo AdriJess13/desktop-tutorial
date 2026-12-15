@@ -916,6 +916,58 @@ El gánster más temido de Chicago 🎩 no cayó por la policía… sino por un 
 
 ---
 
+## 35. La torre vendida (historia real, 3D)
+
+**Miniatura:** `stick-films/youtube/miniatura-la-torre-vendida-clickbait.jpg`
+
+**YouTube: título**
+Vendió la Torre Eiffel… y el comprador no dijo nada 🗼 (historia real)
+
+**YouTube: descripción**
+```
+París, 1925. Victor Lustig se hizo pasar por funcionario, reunió a varios chatarreros en un hotel de lujo y les "vendió" la Torre Eiffel como chatarra. El comprador pagó… y le dio tanta vergüenza que nunca lo denunció. Meses después, Lustig volvió a intentarlo. 🗼
+Ningún engaño dura para siempre. 👇
+#historiareal #torreeiffel #estafa #curiosidades
+```
+**YouTube: etiquetas:** historia real, victor lustig, torre eiffel, estafador, curiosidades, animación 3d
+
+**YouTube Shorts: título:** El hombre que vendió la Torre Eiffel 🗼 #shorts
+
+**TikTok: texto**
+```
+Un estafador vendió la Torre Eiffel como chatarra 🗼💰 y el comprador nunca lo denunció 😳 HISTORIA REAL
+#historiareal #torreeiffel #estafa #3d #fyp
+```
+**TikTok: texto de portada:** Vendió la Torre Eiffel…
+
+---
+
+## 36. El samurái (2D)
+
+**Miniatura:** `stick-films/youtube/miniatura-el-samurai-clickbait.jpg`
+
+**YouTube: título**
+Le preguntó al monje qué es el infierno… y casi lo mata ⚔️
+
+**YouTube: descripción**
+```
+Un samurái temido por todos le pide a un viejo monje que le explique el cielo y el infierno. El monje se ríe de él… y el samurái desenvaina su espada. Lo que pasa después es una lección que no olvidarás. ⚔️
+¿Cuántas veces dejas que la ira decida por ti? 👇
+#samurai #reflexión #ira #historias
+```
+**YouTube: etiquetas:** samurái, monje, cielo e infierno, parábola zen, reflexión, control de la ira, animación
+
+**YouTube Shorts: título:** El samurái y el monje ⚔️ #shorts
+
+**TikTok: texto**
+```
+Un samurái levanta su espada sobre un monje ⚔️ y el monje le da la mayor lección de su vida 🙏 ¿Cielo o infierno?
+#samurai #reflexion #historias #zen #fyp
+```
+**TikTok: texto de portada:** ¿Cielo o infierno?
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
