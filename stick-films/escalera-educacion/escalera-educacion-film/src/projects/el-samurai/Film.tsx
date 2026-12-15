@@ -20,30 +20,30 @@ const SFX: Sfx[] = [
   [899, "sfx_reveal_hit", 0.35], [984, "sfx_zip", 0.35], [1001, "sfx_hand", 0.35], [1196, "sfx_heart_chime", 0.35],
 ];
 
-const RED = "#b3262e", ROBE = "#d98a2a", GOLD = "#ffcf5a", HELL = "#ff3a2a";
-const GROUND = 1180;
+export const RED = "#b3262e", ROBE = "#d98a2a", GOLD = "#ffcf5a", HELL = "#ff3a2a";
+export const GROUND = 1180;
 
-const hand = (F: number, a = 6) =>
+export const hand = (F: number, a = 6) =>
   `translate(${Math.sin(F * 0.051) * a + Math.sin(F * 0.131 + 1) * a * 0.4} ${Math.cos(F * 0.043) * a * 0.6 + Math.sin(F * 0.097) * a * 0.3})`;
 const shake = (F: number, at: number, a = 14, d = 10) => { const t = ramp(F, at, at + d); return t > 0 && t < 1 ? `translate(${Math.sin(F * 3.1) * a * (1 - t)} ${Math.cos(F * 2.7) * a * (1 - t)})` : ""; };
-const Scaled: React.FC<{ k: number; cx: number; cy: number; children: React.ReactNode }> = ({ k, cx, cy, children }) => (
+export const Scaled: React.FC<{ k: number; cx: number; cy: number; children: React.ReactNode }> = ({ k, cx, cy, children }) => (
   <g transform={`translate(${VW / 2} ${VH / 2}) scale(${k}) translate(${-cx} ${-cy})`}>{children}</g>
 );
 
 // ---------- cast ----------
 // samurai: dark red kimono top, black topknot (bun), a sheathed katana at the hip
-const Samurai: React.FC<Omit<FigureProps, "coat"> & { sheath?: boolean }> = ({ sheath = true, ...p }) => (
+export const Samurai: React.FC<Omit<FigureProps, "coat"> & { sheath?: boolean }> = ({ sheath = true, ...p }) => (
   <g>
     {sheath && <g transform={`translate(${p.x} ${p.y}) scale(${(p.s ?? 1) * (p.facing ?? 1)} ${p.s ?? 1})`}><Saya /></g>}
     <Figure {...p} coat={RED} hair="bun" hairColor="#16161d" />
   </g>
 );
 // old monk: bald, saffron robe
-const Monk: React.FC<Omit<FigureProps, "coat">> = (p) => <Figure {...p} coat={ROBE} hair="none" />;
+export const Monk: React.FC<Omit<FigureProps, "coat">> = (p) => <Figure {...p} coat={ROBE} hair="none" />;
 
 // ---------- props ----------
 // sheath at the hip (figure-local space)
-const Saya: React.FC = () => (
+export const Saya: React.FC = () => (
   <g>
     <path d="M 70,-160 L -170,-92" stroke={INK} strokeWidth={22} strokeLinecap="round" />
     <path d="M 70,-160 L -170,-92" stroke="#2a1a1a" strokeWidth={12} strokeLinecap="round" />
@@ -53,7 +53,7 @@ const Saya: React.FC = () => (
   </g>
 );
 // katana in hand-local space; rot = blade direction in degrees (0 = straight up); out = how much blade shows (0..1)
-const Katana: React.FC<{ rot: number; out?: number; s?: number; glint?: number }> = ({ rot, out = 1, s = 1, glint = 0 }) => (
+export const Katana: React.FC<{ rot: number; out?: number; s?: number; glint?: number }> = ({ rot, out = 1, s = 1, glint = 0 }) => (
   <g transform={`rotate(${rot}) scale(${s})`}>
     <path d="M 0,40 L 0,-46" stroke={INK} strokeWidth={22} strokeLinecap="round" />
     <path d="M 0,36 L 0,-42" stroke="#e8e0cc" strokeWidth={10} strokeDasharray="8 7" />
@@ -63,14 +63,14 @@ const Katana: React.FC<{ rot: number; out?: number; s?: number; glint?: number }
   </g>
 );
 // cherry petals drifting through the frame
-const Petals: React.FC<{ f: number; n?: number; c?: string }> = ({ f, n = 26, c = "#f6b8c8" }) => (
+export const Petals: React.FC<{ f: number; n?: number; c?: string }> = ({ f, n = 26, c = "#f6b8c8" }) => (
   <g>{Array.from({ length: n }, (_, i) => {
     const sp = 1.2 + (i % 5) * 0.35, x = ((i * 397 + f * sp * 3) % (VW + 200)) - 100, y = ((i * 211 + f * sp * 1.6) % (VH + 100)) - 50 + Math.sin(f * 0.05 + i) * 30;
     return <ellipse key={i} cx={x} cy={y} rx={11} ry={6} fill={c} stroke={INK} strokeWidth={2} transform={`rotate(${(f * 3 + i * 40) % 360} ${x} ${y})`} opacity={0.85} />;
   })}</g>
 );
 // mountains at dusk + the temple on a hill
-const Outside: React.FC<{ f: number; tint?: number }> = ({ f, tint = 0 }) => (
+export const Outside: React.FC<{ f: number; tint?: number }> = ({ f, tint = 0 }) => (
   <g>
     <rect width={VW} height={VH} fill="url(#dusk)" />
     <circle cx={1900} cy={430} r={130} fill="#ffd9a0" opacity={0.85} />
@@ -83,7 +83,7 @@ const Outside: React.FC<{ f: number; tint?: number }> = ({ f, tint = 0 }) => (
     <Petals f={f} />
   </g>
 );
-const Temple: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Temple: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-340} y={-30} width={680} height={30} fill="#3a2a22" stroke={INK} strokeWidth={6} />
     <rect x={-280} y={-330} width={560} height={300} fill="#6a3a2a" stroke={INK} strokeWidth={7} />
@@ -95,7 +95,7 @@ const Temple: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 })
   </g>
 );
 // temple interior: wooden floor, shoji screens, a hanging lantern
-const Inside: React.FC<{ f: number; hell?: number; heaven?: number; lamp?: number }> = ({ f, hell = 0, heaven = 0, lamp = 1 }) => (
+export const Inside: React.FC<{ f: number; hell?: number; heaven?: number; lamp?: number }> = ({ f, hell = 0, heaven = 0, lamp = 1 }) => (
   <g>
     <rect width={VW} height={VH} fill={mix("#3a2c26", "#2a0c0c", hell)} />
     {Array.from({ length: 6 }, (_, k) => (
@@ -121,13 +121,13 @@ const Inside: React.FC<{ f: number; hell?: number; heaven?: number; lamp?: numbe
   </g>
 );
 // thought orbs for "cielo" (gold cloud) and "infierno" (red ember), acted out above the samurai's head
-const Cloud: React.FC<{ x: number; y: number; k: number }> = ({ x, y, k }) => k < 0.01 ? null : (
+export const Cloud: React.FC<{ x: number; y: number; k: number }> = ({ x, y, k }) => k < 0.01 ? null : (
   <g transform={`translate(${x} ${y}) scale(${k})`}>
     <path d="M -90,20 a 40,40 0 0 1 20,-70 a 55,55 0 0 1 100,-10 a 40,40 0 0 1 60,70 Z" fill="#fff6d8" stroke={INK} strokeWidth={6} />
     <circle cx={0} cy={-10} r={120} fill="url(#heavenPool)" opacity={0.7} />
   </g>
 );
-const Ember: React.FC<{ x: number; y: number; k: number; f: number }> = ({ x, y, k, f }) => k < 0.01 ? null : (
+export const Ember: React.FC<{ x: number; y: number; k: number; f: number }> = ({ x, y, k, f }) => k < 0.01 ? null : (
   <g transform={`translate(${x} ${y}) scale(${k})`}>
     <path d={`M 0,40 Q -50,0 -20,-40 Q -10,-10 0,-70 Q 10,-20 30,-40 Q 55,${-4 + Math.sin(f * 0.6) * 6} 0,40 Z`} fill="#ff5a2a" stroke={INK} strokeWidth={6} />
     <path d="M 0,30 Q -18,6 -6,-16 Q 4,-2 10,-20 Q 22,10 0,30 Z" fill="#ffcf5a" />

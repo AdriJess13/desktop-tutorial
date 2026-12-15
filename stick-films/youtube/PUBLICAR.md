@@ -968,6 +968,32 @@ Un samurái levanta su espada sobre un monje ⚔️ y el monje le da la mayor le
 
 ---
 
+## 37. La taza de té (2D, samurái ep. 2)
+
+**Miniatura:** `stick-films/youtube/miniatura-la-taza-de-te-clickbait.jpg`
+
+**YouTube: título**
+El monje no paraba de servir té… y el samurái entendió ☕
+
+**YouTube: descripción**
+```
+El samurái vuelve al templo: "ya sé luchar, ya sé mandar, enséñame algo nuevo". El monje le sirve té… y no deja de servir. La taza se desborda por la mesa y por el suelo. Su respuesta te va a hacer pensar. ☕
+¿Y tú… qué necesitas vaciar? 👇
+#samurai #reflexión #zen #historias
+```
+**YouTube: etiquetas:** samurái, monje, taza de té, parábola zen, humildad, reflexión, animación
+
+**YouTube Shorts: título:** La taza de té ☕ #shorts
+
+**TikTok: texto**
+```
+El monje no deja de servir té aunque la taza ya está llena ☕😳 La lección del samurái, parte 2
+#samurai #zen #reflexion #historias #fyp
+```
+**TikTok: texto de portada:** ¿Por qué no para?
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
