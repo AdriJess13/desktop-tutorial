@@ -994,6 +994,32 @@ El monje no deja de servir té aunque la taza ya está llena ☕😳 La lección
 
 ---
 
+## 38. El regalo (2D, samurái ep. 3)
+
+**Miniatura:** `stick-films/youtube/miniatura-el-regalo-clickbait.jpg`
+
+**YouTube: título**
+Lo insultó durante horas… y el monje no dijo NADA 🎁
+
+**YouTube: descripción**
+```
+Un guerrero arrogante insulta al viejo monje durante horas. El monje no responde ni una sola palabra. Cuando el guerrero se marcha, el samurái le pregunta por qué no se defendió… y la respuesta te cambia la forma de ver los insultos. 🎁
+¿Y tú… qué regalos aceptas cada día? 👇
+#samurai #reflexión #insultos #historias
+```
+**YouTube: etiquetas:** samurái, monje, el regalo, insultos, parábola, autocontrol, reflexión, animación
+
+**YouTube Shorts: título:** El regalo que nadie aceptó 🎁 #shorts
+
+**TikTok: texto**
+```
+Lo insultó durante horas y el monje no dijo nada 😶 Su respuesta después es brutal 🎁 Samurái parte 3
+#samurai #reflexion #historias #zen #fyp
+```
+**TikTok: texto de portada:** No dijo ni una palabra
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
