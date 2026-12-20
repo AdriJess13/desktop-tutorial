@@ -1020,6 +1020,32 @@ Lo insultó durante horas y el monje no dijo nada 😶 Su respuesta después es 
 
 ---
 
+## 39. El pescador (2D, samurái ep. 4)
+
+**Miniatura:** `stick-films/youtube/miniatura-el-pescador-clickbait.jpg`
+
+**YouTube: título**
+Alzó la espada en la oscuridad… y entonces recordó ⚔️
+
+**YouTube: descripción**
+```
+Un pescador no puede pagar su deuda y el samurái desenvaina la espada. "Cuando tu mano se levante… calma tu ira", le dice. Esa misma noche, al llegar a casa, el samurái ve una sombra junto a su esposa dormida… y esas palabras lo cambian todo. ⚔️
+¿Cuántas veces la ira te ha hecho perder algo? 👇
+#samurai #ira #reflexión #historias
+```
+**YouTube: etiquetas:** samurái, pescador, calma tu ira, cuento japonés, control de la ira, reflexión, animación
+
+**YouTube Shorts: título:** Calma tu ira ⚔️ #shorts
+
+**TikTok: texto**
+```
+Alzó la espada contra una sombra en la oscuridad 😨 pero recordó lo que le dijo un pescador… Samurái parte 4
+#samurai #reflexion #historias #ira #fyp
+```
+**TikTok: texto de portada:** ¿Quién es la sombra?
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
