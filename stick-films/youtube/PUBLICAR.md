@@ -1150,6 +1150,37 @@ El error que hace que nadie vea tus vídeos 🚀 Paso 4: publicar (y programar e
 
 ---
 
+## 44. Vídeos con IA · guía completa (4 pasos juntos, 2D)
+
+**Miniatura:** `stick-films/youtube/miniatura-videos-con-ia-completo-clickbait.jpg`  ·  **Horizontal (YouTube normal):** `stick-films/videos-con-ia-completo/out/videos-con-ia-completo_final.mp4`  ·  **Vertical:** `youtube/shorts/videos-con-ia-completo_short.mp4`
+
+**YouTube: título**
+Cómo hago vídeos con IA sin cámara: la guía completa en 2 minutos 🎬
+
+**YouTube: descripción**
+```
+Los 4 pasos en un solo vídeo:
+1️⃣ La idea y el guion (ChatGPT o Claude)
+2️⃣ La voz (de pago como ElevenLabs, o gratis: Kokoro, Piper, Chatterbox)
+3️⃣ Animar y subtitular (muñecos sencillos + CapCut)
+4️⃣ Publicar y programar (Buffer en TikTok, YouTube e Instagram)
+Y lo más importante: publicar aunque no sea perfecto. 🚀
+¿Cuál será tu primer vídeo? 👇
+#ia #crearvideos #tutorial #contenido
+```
+**YouTube: etiquetas:** vídeos con ia, crear vídeos con ia, tutorial completo, guion con ia, voz con ia gratis, animar vídeos, publicar shorts
+
+**YouTube Shorts: título:** Vídeos con IA: guía completa en 2 min 🎬 #shorts
+
+**TikTok: texto**
+```
+Cómo hago vídeos con IA sin cámara 🎬 Los 4 pasos en 2 minutos: guion, voz, animación y publicar 🚀
+#ia #tutorial #crearcontenido #fyp
+```
+**TikTok: texto de portada:** Guía completa · 4 pasos
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
