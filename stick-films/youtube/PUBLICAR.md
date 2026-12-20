@@ -1046,6 +1046,110 @@ Alzó la espada contra una sombra en la oscuridad 😨 pero recordó lo que le d
 
 ---
 
+## 40. Vídeos con IA · 1: la idea y el guion (2D)
+
+**Miniatura:** `stick-films/youtube/miniatura-ia-1-guion-clickbait.jpg`
+
+**YouTube: título**
+Cómo hago vídeos con IA sin cámara (paso 1: el guion) 🎬
+
+**YouTube: descripción**
+```
+Así empiezo cada vídeo: le pido a una IA (ChatGPT o Claude) diez ideas, me quedo con la que yo querría ver y le pido un guion de 40 segundos con gancho, frases cortas y un final que deje pensando. Luego lo reescribo para que suene a mí. ✍️
+Parte 1 de 4. 👇
+#ia #crearvideos #tutorial #contenido
+```
+**YouTube: etiquetas:** vídeos con ia, crear vídeos con ia, guion con ia, chatgpt, claude, tutorial, youtube shorts
+
+**YouTube Shorts: título:** Vídeos con IA sin cámara · Paso 1 🎬 #shorts
+
+**TikTok: texto**
+```
+Cómo hago estos vídeos con IA 🎬 Paso 1: la idea y el guion ✍️ (sin cámara y sin saber dibujar)
+#ia #tutorial #crearcontenido #fyp
+```
+**TikTok: texto de portada:** Paso 1: el guion
+
+---
+
+## 41. Vídeos con IA · 2: la voz (2D)
+
+**Miniatura:** `stick-films/youtube/miniatura-ia-2-voz-clickbait.jpg`
+
+**YouTube: título**
+Voces con IA GRATIS para tus vídeos (paso 2) 🎙️
+
+**YouTube: descripción**
+```
+Hay voces de IA de pago muy realistas, como ElevenLabs, pero también gratis: Kokoro, Piper o Chatterbox, que funcionan en tu ordenador. El truco: genera la voz frase por frase, repite las que salgan raras, usa "..." para las pausas y escúchala entera. 🎙️
+Parte 2 de 4. 👇
+#ia #voz #tutorial #contenido
+```
+**YouTube: etiquetas:** voz con ia gratis, kokoro, piper, chatterbox, elevenlabs, tutorial, crear vídeos
+
+**YouTube Shorts: título:** Voces con IA gratis · Paso 2 🎙️ #shorts
+
+**TikTok: texto**
+```
+Voces con IA GRATIS para tus vídeos 🎙️ El truco que nadie te cuenta: frase por frase 😉 Paso 2
+#ia #voz #tutorial #fyp
+```
+**TikTok: texto de portada:** Paso 2: la voz
+
+---
+
+## 42. Vídeos con IA · 3: animar y subtitular (2D)
+
+**Miniatura:** `stick-films/youtube/miniatura-ia-3-animar-clickbait.jpg`
+
+**YouTube: título**
+Así animo mis vídeos sin saber dibujar (paso 3) ✏️
+
+**YouTube: descripción**
+```
+Puedes generar clips con IA de vídeo… o hacer como yo: muñecos sencillos animados. Cada frase es una escena, cambia de plano cada pocos segundos y que se entienda sin sonido. Después, subtítulos: una línea, grandes, al ritmo de la voz (CapCut los pone automáticamente). ✏️
+Parte 3 de 4. 👇
+#animacion #ia #tutorial #subtitulos
+```
+**YouTube: etiquetas:** animar vídeos, stickman, subtítulos, capcut, vídeos con ia, tutorial, shorts
+
+**YouTube Shorts: título:** Animar sin saber dibujar · Paso 3 ✏️ #shorts
+
+**TikTok: texto**
+```
+Así animo mis vídeos sin saber dibujar ✏️ + el truco de los subtítulos. Paso 3
+#animacion #ia #tutorial #capcut #fyp
+```
+**TikTok: texto de portada:** Paso 3: animar
+
+---
+
+## 43. Vídeos con IA · 4: publicar (2D)
+
+**Miniatura:** `stick-films/youtube/miniatura-ia-4-publicar-clickbait.jpg`
+
+**YouTube: título**
+El error que hace que nadie vea tus vídeos (paso 4) 🚀
+
+**YouTube: descripción**
+```
+Formato vertical, menos de un minuto, una portada que dé intriga y un título corto con una pregunta o un número. Publica a la misma hora varios días seguidos: herramientas como Buffer lo programan en TikTok, YouTube e Instagram a la vez. Y lo más importante: publicar, aunque no sea perfecto. 🚀
+¿Cuál será tu primer vídeo? 👇
+#ia #crearcontenido #tutorial #youtube
+```
+**YouTube: etiquetas:** publicar vídeos, crecer en youtube, shorts, tiktok, buffer, vídeos con ia, tutorial
+
+**YouTube Shorts: título:** Publica aunque no sea perfecto · Paso 4 🚀 #shorts
+
+**TikTok: texto**
+```
+El error que hace que nadie vea tus vídeos 🚀 Paso 4: publicar (y programar en todas las redes a la vez)
+#ia #crearcontenido #tutorial #fyp
+```
+**TikTok: texto de portada:** Paso 4: publicar
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
