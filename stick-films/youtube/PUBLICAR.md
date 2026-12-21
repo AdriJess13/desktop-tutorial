@@ -1181,6 +1181,32 @@ Cómo hago vídeos con IA sin cámara 🎬 Los 4 pasos en 2 minutos: guion, voz,
 
 ---
 
+## 45. Cómo conseguir skills de stickman (2D)
+
+**Miniatura:** `stick-films/youtube/miniatura-skill-stickman-clickbait.jpg`
+
+**YouTube: título**
+Así Claude aprende a hacer vídeos de stickman (skills) 🤖
+
+**YouTube: descripción**
+```
+El secreto de estos vídeos se llama skill: una carpeta con instrucciones (cómo dibujar los muñecos, qué voz usar, cómo animar). Puedes pedirle a Claude que te cree una o descargar una ya hecha de GitHub. Después, en Claude: Personalizar › Skills, sube el .zip y actívala. A partir de ahí solo dices: "hazme un vídeo". 🤖
+¿Qué skill crearías tú? 👇
+#claude #ia #skills #stickman
+```
+**YouTube: etiquetas:** claude skills, skill stickman, claude ia, crear vídeos con ia, skill.md, tutorial, stickman
+
+**YouTube Shorts: título:** Skills de stickman: cómo conseguirlas 🤖 #shorts
+
+**TikTok: texto**
+```
+Así consigo que la IA haga vídeos de stickman 🤖 El secreto: una skill 📁
+#claude #ia #stickman #tutorial #fyp
+```
+**TikTok: texto de portada:** Skills de stickman
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
