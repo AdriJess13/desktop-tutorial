@@ -1207,6 +1207,58 @@ Así consigo que la IA haga vídeos de stickman 🤖 El secreto: una skill 📁
 
 ---
 
+## 46. El camino (2D, samurái ep. 5)
+
+**Miniatura:** `stick-films/youtube/miniatura-el-camino-clickbait.jpg`
+
+**YouTube: título**
+¿Cuánto tardaré en ser el mejor? La respuesta del monje 🗡️
+
+**YouTube: descripción**
+```
+El samurái quiere ser el mejor espadachín de Japón. "Maestro, ¿cuánto tardaré?" "Diez años." "¿Y si entreno el doble?" "Veinte." "¿Y día y noche?" "Treinta." La explicación del monje te va a hacer pensar. 🗡️
+¿Y tú… miras el camino, o solo la meta? 👇
+#samurai #reflexión #paciencia #historias
+```
+**YouTube: etiquetas:** samurái, monje, paciencia, el camino, la meta, cuento zen, reflexión, animación
+
+**YouTube Shorts: título:** ¿Cuánto tardaré? 🗡️ #shorts
+
+**TikTok: texto**
+```
+"Si entreno el doble, ¿tardaré menos?" 🗡️ La respuesta del monje te va a sorprender 😳 Samurái parte 5
+#samurai #zen #reflexion #historias #fyp
+```
+**TikTok: texto de portada:** ¿30 años?
+
+---
+
+## 47. La luna (2D, samurái ep. 6)
+
+**Miniatura:** `stick-films/youtube/miniatura-la-luna-clickbait.jpg`
+
+**YouTube: título**
+Un ladrón entró en su casa… y el monje le dio más 🌕
+
+**YouTube: descripción**
+```
+Un ladrón entra de noche en la cabaña del viejo monje y no encuentra nada que robar. El monje despierta y, como ha venido de tan lejos, le regala su propia ropa. El samurái no da crédito… y el monje solo mira la luna. 🌕
+¿Y tú… qué das cuando no tienes nada? 👇
+#samurai #reflexión #generosidad #historias
+```
+**YouTube: etiquetas:** samurái, monje, ladrón, la luna, ryokan, cuento zen, generosidad, reflexión, animación
+
+**YouTube Shorts: título:** Le robó… y le dio más 🌕 #shorts
+
+**TikTok: texto**
+```
+Un ladrón entra en casa del monje y no hay nada que robar 🌕 Lo que hace el monje después… Samurái parte 6
+#samurai #zen #reflexion #historias #fyp
+```
+**TikTok: texto de portada:** Le robó… y le dio más
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
