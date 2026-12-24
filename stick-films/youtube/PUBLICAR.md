@@ -1259,6 +1259,32 @@ Un ladrón entra en casa del monje y no hay nada que robar 🌕 Lo que hace el m
 
 ---
 
+## 48. El maestro del té (3D, historia de samuráis)
+
+**Miniatura:** `stick-films/youtube/miniatura-el-maestro-del-te-clickbait.jpg`
+
+**YouTube: título**
+Nunca había usado una espada… y ganó el duelo sin luchar ⚔️🍵
+
+**YouTube: descripción**
+```
+Un humilde maestro del té es retado a un duelo por un ronin. Nunca ha empuñado una espada. Esa noche, un maestro de esgrima solo le pide una cosa: "prepárame un té, como siempre". Al amanecer, sucede algo que nadie esperaba. ⚔️🍵
+La calma también es un arma. 👇
+#samurai #historias #calma #reflexión
+```
+**YouTube: etiquetas:** samurái, maestro del té, ronin, duelo, leyenda japonesa, calma, reflexión, animación 3d
+
+**YouTube Shorts: título:** El maestro del té ⚔️🍵 #shorts
+
+**TikTok: texto**
+```
+Un maestro del té que nunca había usado una espada es retado a un duelo ⚔️ Lo que pasa al amanecer… 🍵
+#samurai #historias #3d #reflexion #fyp
+```
+**TikTok: texto de portada:** Nunca había usado una espada
+
+---
+
 ## Calendario sugerido
 - Un video por semana. Publica el mismo día el video horizontal en YouTube y el vertical en TikTok, y el Short de YouTube 2-3 días después.
 - Orden: 1 La escalera → 3 Levanta la mano → 5 Diez minutos → 4 El mapa del error → 6 La llave → 7 El bibliotecario → 2 El mundo de papel (cuando hayas revisado su fuente).
